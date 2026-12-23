@@ -153,3 +153,15 @@
 - Bij het verplaatsen van de tekstband verdween de sluit-div van de
   home-view, waardoor alle andere pagina's erin genest zaten en
   verborgen werden. Sluit-div hersteld.
+
+## 24 december 2026 — ICM-testworkspace (Mother-test, optie A)
+- Stage 00 inventarisatie als eerste test van Ben -> Mother -> ICM.
+  Bevinding: dubbele bron naast datalabcoach, verouderde README/STATUS,
+  geen ICM-structuur. Alleen rapport, niets gedeployd.
+- Op Bens keuze A ingericht als ICM-testworkspace: AGENTS.md,
+  CONTEXT.md, SPEC.md, _config/regels-bbss.md + procedure.md,
+  stages 00-05 met contracten, .gitignore tegen secrets.
+- README/STATUS bijgewerkt: 42 stackTools, content.json via fetch,
+  datalabcoach blijft hoofdbron voor live. index.html, content.json
+  en llms.txt inhoudelijk ongemoeid gelaten in deze ronde.
+
