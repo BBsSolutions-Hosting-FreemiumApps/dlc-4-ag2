@@ -1,5 +1,11 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 18: assistent 90vh
+- Alleen Assistent: linkerkant 90vh met alle tekst in een
+  scherm, voorbeeldblokken rechts in 2 kolommen.
+- Alleen index.html.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 17: witruimte kop
 - Meer witruimte tussen de twee zinnen in de paginakop,
   onder meer onder 'slaapt.' op Assistent.
