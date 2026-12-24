@@ -1,5 +1,8 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — live op Cloudflare
+- Stand ronde 43 geupload naar dlc-4-ag2.bbss.pro op Bens go.
+
 ## 24 dec 2026 — ronde 43: EN afmaken
 - Volledige Engelse versie, incl. formulier en knoppen.
 - Niet gemerged, niet geupload naar Cloudflare.
