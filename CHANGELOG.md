@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 40: tekstband zelf scrollen/swipen
+- Handmatig horizontaal bewegen, daarna soepel verder.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 39: tekstband alfabetisch
 - Woorden in de tekstband op alfabetische volgorde.
 - Niet gemerged, niet geupload naar Cloudflare.

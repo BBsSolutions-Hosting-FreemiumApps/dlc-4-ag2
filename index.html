@@ -485,6 +485,14 @@ border-bottom:0!important;margin-top:8px;color:var(--accent)}
 #ddLang .dd__menu{right:0;left:auto}
 body.dlc-scrolled .top__in{height:auto;padding-top:6px;padding-bottom:6px}
 }
+/* Ronde 40: tekstband handmatig horizontaal bewegen,
+   geen zichtbare scrollbar, geen pagina-overflow. */
+.strip{overflow:hidden;touch-action:pan-y;cursor:grab;
+scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip:active{cursor:grabbing}
+.strip__track{animation:none;will-change:transform}
+.strip a{-webkit-user-drag:none;user-select:none}
 </style>
 </head>
 <body>
@@ -990,26 +998,68 @@ requestAnimationFrame(dlcUpdateLogo); setTimeout(dlcUpdateLogo,60);
 });
 window.addEventListener('resize',dlcUpdateLogo);
 dlcUpdateLogo();
-/* Ronde 37: tekstband halve snelheid na klik in de band.
-   playbackRate i.p.v. duration-wissel: geen verspringen.
-   Home (#top) weer normaal. Reduced-motion: animatie
-   staat al stil via CSS, dit verandert daar niets aan. */
-var dlcStripSlow=false;
+/* Ronde 37+40: tekstband loopt via JS-offset.
+   Halve snelheid na klik in de band, Home weer normaal.
+   Handmatig swipen/slepen/wheel: pauzeert tijdens de
+   beweging, loopt daarna verder vanaf die positie.
+   Sleep >6px onderdrukt de klik. Reduced-motion:
+   geen automatisch lopen, handmatig blijft werken. */
+var dlcStripSlow=false, dlcStripOffset=0, dlcStripLast=null;
+var dlcStripDrag=null, dlcStripMoved=false, dlcStripHover=false;
+var dlcReduced=window.matchMedia('(prefers-reduced-motion: reduce)');
 function dlcStripRate(){
-var track=document.querySelector('#strip .strip__track');
-if(!track || !track.getAnimations) return;
 var name=(location.hash||'').replace('#','')||'top';
 if(name==='top') dlcStripSlow=false;
-var rate=dlcStripSlow?0.5:1;
-track.getAnimations().forEach(function(a){ a.playbackRate=rate; });
 }
+function dlcStripStep(ts){
+var track=document.querySelector('#strip .strip__track');
+if(track){
+var group=track.querySelector('.strip__group');
+var gw=group?group.getBoundingClientRect().width:0;
+if(gw>0){
+if(dlcStripLast!==null && !dlcStripDrag && !dlcStripHover && !dlcReduced.matches){
+var dur=document.documentElement.dataset.theme==='ai'?18000:
+(window.innerWidth<=720?26000:34000);
+dlcStripOffset+=(ts-dlcStripLast)*(gw/dur)*(dlcStripSlow?0.5:1);
+}
+dlcStripOffset=((dlcStripOffset%gw)+gw)%gw;
+track.style.transform='translateX('+(-dlcStripOffset)+'px)';
+}}
+dlcStripLast=ts;
+requestAnimationFrame(dlcStripStep);
+}
+requestAnimationFrame(dlcStripStep);
 var dlcStrip=document.getElementById('strip');
-if(dlcStrip) dlcStrip.addEventListener('click',function(ev){
+if(dlcStrip){
+dlcStrip.addEventListener('pointerdown',function(ev){
+dlcStripDrag={x:ev.clientX,offset:dlcStripOffset,id:ev.pointerId};
+dlcStripMoved=false;
+});
+dlcStrip.addEventListener('pointermove',function(ev){
+if(!dlcStripDrag || ev.pointerId!==dlcStripDrag.id) return;
+var dx=ev.clientX-dlcStripDrag.x;
+if(Math.abs(dx)>6) dlcStripMoved=true;
+if(dlcStripMoved) dlcStripOffset=dlcStripDrag.offset-dx;
+});
+function dlcStripEnd(ev){
+if(dlcStripDrag && ev.pointerId===dlcStripDrag.id) dlcStripDrag=null;
+}
+dlcStrip.addEventListener('pointerup',dlcStripEnd);
+dlcStrip.addEventListener('pointercancel',dlcStripEnd);
+dlcStrip.addEventListener('wheel',function(ev){
+var d=Math.abs(ev.deltaX)>Math.abs(ev.deltaY)?ev.deltaX:
+(ev.shiftKey?ev.deltaY:0);
+if(d){ ev.preventDefault(); dlcStripOffset+=d; }
+},{passive:false});
+dlcStrip.addEventListener('click',function(ev){
+if(dlcStripMoved){ ev.preventDefault(); ev.stopPropagation();
+dlcStripMoved=false; return; }
 if(ev.target.closest && ev.target.closest('a')){
 dlcStripSlow=true;
 requestAnimationFrame(dlcStripRate); setTimeout(dlcStripRate,60);
 }
-});
+},true);
+}
 window.addEventListener('hashchange',function(){
 requestAnimationFrame(dlcStripRate); setTimeout(dlcStripRate,60);
 });
