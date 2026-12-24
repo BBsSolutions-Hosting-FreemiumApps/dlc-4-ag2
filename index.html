@@ -538,6 +538,43 @@ font:500 var(--fs-xs)/1 var(--font-mono);letter-spacing:.08em}
 .fsize{position:fixed;right:12px;bottom:54px;z-index:45;
 height:44px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
 .fsize button{width:44px}}
+/* Ronde 48: mobiele 3-koloms header op alle formaten.
+   Links thema (+tekstgrootte), midden logo+hamburger,
+   rechts taal. Navigatie alleen via hamburgermenu. */
+.top__in{display:grid;grid-template-columns:1fr auto 1fr;
+align-items:center;gap:8px;height:auto;min-height:62px;
+padding:8px clamp(12px,4vw,64px);flex-wrap:nowrap}
+.ctrls{display:contents}
+#ddTheme{grid-column:1;grid-row:1;justify-self:start}
+.fsize{grid-column:1;grid-row:1;justify-self:start;margin-left:56px}
+#ddLang{grid-column:3;grid-row:1;justify-self:end}
+.brandwrap{display:inline-flex;grid-column:2;grid-row:1;
+align-items:center;gap:2px;border:1px solid var(--line);
+border-radius:999px;padding:0 4px 0 10px;min-height:44px}
+.brandwrap .mark{display:inline-flex;align-items:center;min-height:44px}
+.brandwrap .logo1{height:30px;width:68px}
+.burger{display:inline-flex;flex-direction:column;justify-content:center;
+gap:4px;width:44px;height:44px;padding:12px;background:transparent;
+border:0;border-radius:999px;cursor:pointer;margin:0}
+.burger span{display:block;height:2px;background:var(--fg)}
+.nav{display:none}
+body.nav-open .nav{grid-column:1/-1;grid-row:2;display:flex;
+flex-direction:column;width:min(560px,100%);justify-self:center;
+overflow:visible;padding:8px 0 14px;gap:2px}
+body.nav-open .nav a{padding:12px 2px;border-bottom:1px solid var(--line);
+font-size:var(--fs-sm)}
+body.nav-open .nav a .n{display:inline}
+.nav__home{display:block;border-top:2px solid var(--accent);
+border-bottom:0!important;margin-top:8px;color:var(--accent)}
+.dd__btn{min-width:44px;min-height:44px;justify-content:center}
+#ddTheme .dd__menu{left:0;right:auto}
+#ddLang .dd__menu{right:0;left:auto}
+body.dlc-scrolled .top__in{min-height:52px;padding-top:4px;padding-bottom:4px}
+body.dlc-scrolled .brandwrap{min-height:40px}
+body.dlc-scrolled .burger{width:40px;height:40px}
+@media (max-width:768px){
+.fsize{margin-left:0}
+.top__in{padding:8px 12px}}
 </style>
 </head>
 <body>
@@ -1055,27 +1092,39 @@ var dlcApp=document.getElementById('app');
 function dlcPastTop(){
 return dlcApp.scrollTop>4;
 }
-function dlcLogoAction(){
-var name=(location.hash||'').replace('#','')||'top';
-if(dlcPastTop()) return 'top';
-if(name==='top') return 'contact';
-return dlcVisitCount>=2 ? 'contact' : 'home';
+/* Ronde 48: bovenaan openen logo en hamburger het menu;
+   gescrold gaat logo naar Contact, hamburger blijft menu. */
+function dlcToggleNav(opener){
+var open=document.body.classList.toggle('nav-open');
+var b=document.getElementById('burger');
+if(b){ b.setAttribute('aria-expanded',open?'true':'false');
+b.setAttribute('aria-label',open?'Menu sluiten':'Menu openen'); }
+if(dlcBrand && dlcApp.scrollTop<=24){
+dlcBrand.setAttribute('aria-expanded',open?'true':'false');
+dlcBrand.setAttribute('aria-label',open?'Menu sluiten':'Menu openen'); }
+window.dlcNavOpener=open?opener:null;
+return open;
 }
 function dlcUpdateLogo(){
 document.body.classList.toggle('dlc-scrolled',dlcApp.scrollTop>24);
 if(!dlcBrand) return;
-var a=dlcLogoAction();
-dlcBrand.dataset.action=a;
-if(a==='contact'){ dlcBrand.setAttribute('href','#contact'); dlcBrand.setAttribute('aria-label','Naar contact'); }
-else if(a==='top'){ var nm=(location.hash||'').replace('#','')||'top'; dlcBrand.setAttribute('href','#'+nm); dlcBrand.setAttribute('aria-label','Terug naar boven'); }
-else{ dlcBrand.setAttribute('href','#top'); dlcBrand.setAttribute('aria-label','Naar home'); }
+var open=document.body.classList.contains('nav-open');
+if(dlcApp.scrollTop>24){
+dlcBrand.dataset.action='contact';
+dlcBrand.setAttribute('href','#contact');
+dlcBrand.setAttribute('aria-label','Naar contact');
+dlcBrand.removeAttribute('aria-expanded');
+}else{
+dlcBrand.dataset.action='menu';
+dlcBrand.setAttribute('href','#top');
+dlcBrand.setAttribute('aria-label',open?'Menu sluiten':'Menu openen');
+dlcBrand.setAttribute('aria-expanded',open?'true':'false');
+}
 }
 if(dlcBrand) dlcBrand.addEventListener('click',function(ev){
 dlcUpdateLogo();
-if(dlcBrand.dataset.action==='top'){
-ev.preventDefault();
-var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-dlcApp.scrollTo({top:0,behavior:reduced?'auto':'smooth'});
+if(dlcBrand.dataset.action==='menu'){
+ev.preventDefault(); dlcToggleNav(dlcBrand); dlcUpdateLogo();
 }
 });
 var dlcScrollTick=false;
@@ -1157,25 +1206,26 @@ requestAnimationFrame(dlcStripRate); setTimeout(dlcStripRate,60);
 /* Mobiel hamburgermenu: Home staat onderin (laatste link in nav). */
 var dlcBurger=document.getElementById('burger');
 var dlcNav=document.getElementById('nav');
-function dlcCloseNav(){
+function dlcCloseNav(restoreFocus){
 document.body.classList.remove('nav-open');
 if(dlcBurger){ dlcBurger.setAttribute('aria-expanded','false');
 dlcBurger.setAttribute('aria-label','Menu openen'); }
+if(typeof dlcUpdateLogo==='function') dlcUpdateLogo();
+if(restoreFocus && window.dlcNavOpener) window.dlcNavOpener.focus();
+window.dlcNavOpener=null;
 }
 if(dlcBurger) dlcBurger.addEventListener('click',function(){
-var open=document.body.classList.toggle('nav-open');
-dlcBurger.setAttribute('aria-expanded',open?'true':'false');
-dlcBurger.setAttribute('aria-label',open?'Menu sluiten':'Menu openen');
+dlcToggleNav(dlcBurger); dlcUpdateLogo();
 });
 if(dlcNav) dlcNav.addEventListener('click',function(ev){
 if(ev.target.closest('a')) dlcCloseNav();
 });
 document.addEventListener('click',function(ev){
 if(document.body.classList.contains('nav-open') &&
-!ev.target.closest('#nav') && !ev.target.closest('#burger')) dlcCloseNav();
+!ev.target.closest('#nav') && !ev.target.closest('#burger') && !ev.target.closest('#brand')) dlcCloseNav();
 });
 document.addEventListener('keydown',function(ev){
-if(ev.key==='Escape') dlcCloseNav();
+if(ev.key==='Escape' && document.body.classList.contains('nav-open')) dlcCloseNav(true);
 });
 
 var resizeT;

@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 46 tekstgrootte-knop
+Laatst bijgewerkt: 24 december 2026, ronde 48 header alle formaten
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -97,7 +97,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 46 tekstgrootte-knop
 - [x] Ronde 43 squash-gemerged (main 6d0000f)
 - [x] Upload Cloudflare 24 dec 2026 op Bens go (deployment 715127d8), live byte-identiek gecontroleerd
 - [x] Ronde 45 squash-gemerged (main af74c82) en geupload
-- [ ] Ronde 46: tekstgrootte-knop; PR, Ben akkoord
+- [x] Ronde 46+47 squash-gemerged en geupload
+- [ ] Ronde 48: header alle formaten; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -483,4 +484,10 @@ Laatst bijgewerkt: 24 december 2026, ronde 46 tekstgrootte-knop
 - Standaard +2+, localStorage, aria-labels NL/EN.
 - Header desktop/tablet, mobiel pil rechtsonder.
 - Getest 3 viewports incl ++IV++ overflow: pass.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 48 — header alle formaten (24 dec 2026)
+- 3 kolommen overal, nav alleen via hamburger, Home onderin.
+- Bovenaan logo+hamburger menu; gescrold logo Contact.
+- Getest 4 viewports: 48 checks pass.
 - Niet gemerged of geupload; wacht op akkoord.
