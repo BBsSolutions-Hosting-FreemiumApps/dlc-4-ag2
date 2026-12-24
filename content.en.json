@@ -9,7 +9,7 @@
     "navigation": [
       {
         "code": "01",
-        "label": "Work",
+        "label": "Learn",
         "href": "#werk"
       },
       {
@@ -19,7 +19,7 @@
       },
       {
         "code": "03",
-        "label": "Plain English",
+        "label": "Jargon",
         "href": "#mensentaal"
       },
       {
@@ -180,7 +180,7 @@
       "intro": "From domain and DNS to your own VPS, GitHub, Cloudflare, WordPress or headless Astro with Payload CMS. Click any block for a clear explanation."
     },
     "mensentaalSection": {
-      "eyebrow": "03 · Plain English",
+      "eyebrow": "03 · Jargon",
       "headline": "Expensive words. Simple things.",
       "intro": "DIY, DNS, VPS, CMS, CRM and headless explained without jargon. Click any term for the full story."
     },

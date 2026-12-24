@@ -696,7 +696,7 @@ var emailHtml = esc(S.email).replace('@','<i>@</i>');
 
 var termViews = (C.glossary||[]).slice().sort(byOrder).map(function(g){
 return '<section class="sec view" id="term-'+esc(g.slug)+'" data-view="term-'+esc(g.slug)+'" hidden>'
-+ '<div class="sec__head"><span class="label">Mensentaal · '+esc(g.plainName)+'</span>'
++ '<div class="sec__head"><span class="label">Jargon · '+esc(g.plainName)+'</span>'
 + '<h2>'+esc(g.term)+'.</h2>'
 + '<p class="sec__intro rise">'+linkify(g.summary,'term-'+g.slug)+'</p></div>'
 + '<div class="assist__grid">'

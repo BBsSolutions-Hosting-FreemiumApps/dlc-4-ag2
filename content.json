@@ -9,7 +9,7 @@
     "navigation": [
       {
         "code": "01",
-        "label": "Werk",
+        "label": "Leer",
         "href": "#werk"
       },
       {
@@ -19,7 +19,7 @@
       },
       {
         "code": "03",
-        "label": "Mensentaal",
+        "label": "Jargon",
         "href": "#mensentaal"
       },
       {
@@ -175,12 +175,12 @@
       "trustNote": "Geen abonnement · online met scherm delen · altijd op jouw eigen project"
     },
     "werkSection": {
-      "eyebrow": "01 — Werk",
+      "eyebrow": "01 — Leer",
       "headline": "Zes dingen die je leert. In volgorde van pijn.",
       "intro": "Je hoeft ze niet alle zes te doen. We beginnen precies waar jouw project nu stilstaat."
     },
     "mensentaalSection": {
-      "eyebrow": "03 — Mensentaal",
+      "eyebrow": "03 — Jargon",
       "headline": "Dure woorden, gewone dingen.",
       "intro": "Geen dikke handleiding en geen jargon om indruk te maken. Zo leg ik elke term uit als we beginnen."
     },
