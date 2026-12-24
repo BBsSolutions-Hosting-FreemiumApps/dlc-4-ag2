@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 33: tarief-intro nieuwe regel
+- Tweede zin van tarief-intro op nieuwe regel.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 32: voetnoot + menunummers
 - Tarief-voetnoot echt volle breedte gecentreerd.
 - Menunummers 02 Jargon en 03 Assistent hersteld.
