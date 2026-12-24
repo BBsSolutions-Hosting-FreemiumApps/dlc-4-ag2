@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 29 footer bij scrollen
+Laatst bijgewerkt: 24 december 2026, ronde 30 labels aanpak tarief weg
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -80,7 +80,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 29 footer bij scrollen
 - [x] Ronde 26 squash-gemerged (main 3ac1ed2)
 - [x] Ronde 27 squash-gemerged (main 081a4af)
 - [x] Ronde 28 squash-gemerged (main 31ac85c)
-- [ ] Ronde 29: footer bij scrollen; PR, Ben akkoord
+- [x] Ronde 29 squash-gemerged (main adaa212)
+- [ ] Ronde 30: labels aanpak tarief weg; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -347,4 +348,10 @@ Laatst bijgewerkt: 24 december 2026, ronde 29 footer bij scrollen
 - Footer verborgen bovenin, schuift in zodra #app
   scrollt; header 62 naar 46px, logo kleiner.
 - Tekstband blijft altijd zichtbaar.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 30 — labels aanpak tarief weg (24 dec 2026)
+- Ben: '04 — Aanpak' en '05 — Tarief' bovenin weg,
+  neemt te veel ruimte in.
+- Alleen die twee labels verborgen, rest ongewijzigd.
 - Niet gemerged of geupload; wacht op akkoord.
