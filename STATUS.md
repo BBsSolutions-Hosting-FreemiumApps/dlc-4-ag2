@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 45 witruimte Assistent
+Laatst bijgewerkt: 24 december 2026, ronde 46 tekstgrootte-knop
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -96,7 +96,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 45 witruimte Assistent
 - [x] Ronde 42 squash-gemerged (main 0de74d9)
 - [x] Ronde 43 squash-gemerged (main 6d0000f)
 - [x] Upload Cloudflare 24 dec 2026 op Bens go (deployment 715127d8), live byte-identiek gecontroleerd
-- [ ] Ronde 45: witruimte Assistent; PR, Ben akkoord
+- [x] Ronde 45 squash-gemerged (main af74c82) en geupload
+- [ ] Ronde 46: tekstgrootte-knop; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -475,4 +476,11 @@ Laatst bijgewerkt: 24 december 2026, ronde 45 witruimte Assistent
 - Kop beslaat alle rijen desktop, rechterkolom doorlopend.
 - Gap kaarten-subkopje 421/480 naar 32px; Mensentaal 84 naar 32px.
 - Getest NL+EN 4 viewports: 16 checks pass.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 46 — tekstgrootte-knop (24 dec 2026)
+- -/+ met 5 standen 0/+1/+2+/+3++/++IV++ (88-125%).
+- Standaard +2+, localStorage, aria-labels NL/EN.
+- Header desktop/tablet, mobiel pil rechtsonder.
+- Getest 3 viewports incl ++IV++ overflow: pass.
 - Niet gemerged of geupload; wacht op akkoord.
