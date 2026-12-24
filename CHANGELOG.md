@@ -1,5 +1,19 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 3: mobiel mensentaal, lange pagina's, contrast
+- Termenindex op Mensentaal loopt over de volle gridbreedte
+  (grid-column 1/-1). Was op mobiel een kolom van 7,3px met
+  letter-voor-letter afbrekende woorden en 22.285px paginahoogte;
+  op desktop gaf dezelfde plaatsing horizontale overflow.
+- fitView schaalt werk, mensentaal en stack niet meer, ook niet
+  op tablet/desktop: normaal verticaal scrollen op leesbare
+  tekstgrootte in plaats van 6-9px geschaalde tekst.
+- Grijs thema: muted en band-muted donkerder (#1B1916), intro- en
+  kaarttekst op Werk van 3,88:1 naar 4,69:1; veldplaceholders
+  expliciet op muted met volle dekking (was 1,23:1 in Grijs).
+- Alleen index.html; inhoud en tekst ongewijzigd. Niet geupload
+  naar Cloudflare, dat wacht op Bens go na zijn Chrome-check.
+
 ## 23 dec 2026 — fase 0, inhoud als enige bron
 - Originele HTML omgebouwd: alle copy komt nu uit de aangeleverde JSON
   (`siteSettings`, `homePage`, `services`, `glossary`, `processSteps`, `pricingTiers`),
