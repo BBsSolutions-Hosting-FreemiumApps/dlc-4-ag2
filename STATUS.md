@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 39 tekstband alfabetisch
+Laatst bijgewerkt: 24 december 2026, ronde 40 tekstband zelf scrollen/swipen
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -90,7 +90,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 39 tekstband alfabetisch
 - [x] Ronde 36 squash-gemerged (main b761f80)
 - [x] Ronde 37 squash-gemerged (main 5043653)
 - [x] Ronde 38 squash-gemerged (main cb5df92)
-- [ ] Ronde 39: tekstband alfabetisch; PR, Ben akkoord
+- [x] Ronde 39 squash-gemerged (main b6cd8f1)
+- [ ] Ronde 40: tekstband zelf scrollen/swipen; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -431,4 +432,11 @@ Laatst bijgewerkt: 24 december 2026, ronde 39 tekstband alfabetisch
 
 ## Ronde 39 — tekstband alfabetisch (24 dec 2026)
 - Marquee-woorden sorteren op label (nl) bij render.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 40 — tekstband zelf bewegen (24 dec 2026)
+- JS-offset i.p.v. CSS-animatie; swipe/sleep/wheel.
+- Pauze tijdens beweging, verder vanaf positie.
+- Sleep >6px onderdrukt klik; geen scrollbar/overflow.
+- Getest Chromium desktop+mobiel: 18 checks pass.
 - Niet gemerged of geupload; wacht op akkoord.
