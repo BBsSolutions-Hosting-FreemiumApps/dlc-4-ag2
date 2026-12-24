@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 40 tekstband zelf scrollen/swipen
+Laatst bijgewerkt: 24 december 2026, ronde 41 brekende punten Devin-audit
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -91,7 +91,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 40 tekstband zelf scrollen/swipen
 - [x] Ronde 37 squash-gemerged (main 5043653)
 - [x] Ronde 38 squash-gemerged (main cb5df92)
 - [x] Ronde 39 squash-gemerged (main b6cd8f1)
-- [ ] Ronde 40: tekstband zelf scrollen/swipen; PR, Ben akkoord
+- [x] Ronde 40 squash-gemerged (main 2cf11d8)
+- [ ] Ronde 41: brekende punten Devin-audit; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -439,4 +440,12 @@ Laatst bijgewerkt: 24 december 2026, ronde 40 tekstband zelf scrollen/swipen
 - Pauze tijdens beweging, verder vanaf positie.
 - Sleep >6px onderdrukt klik; geen scrollbar/overflow.
 - Getest Chromium desktop+mobiel: 18 checks pass.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 41 — brekende punten Devin-audit (24 dec 2026)
+- fitView uit op detailpagina's, tablet-header krimpt.
+- Scrollruimte tot footer op korte routes.
+- Tekstband pointer-capture, Lessen heel klikbaar,
+  logo-href in scrollstand = huidige route.
+- Getest Chromium: 24 checks pass.
 - Niet gemerged of geupload; wacht op akkoord.
