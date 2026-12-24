@@ -1,5 +1,10 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 19: menu Leer + Jargon
+- 01 Werk wordt Leer (Learn), 03 Mensentaal wordt Jargon.
+- Routes ongewijzigd.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 18: assistent 90vh
 - Alleen Assistent: linkerkant 90vh met alle tekst in een
   scherm, voorbeeldblokken rechts in 2 kolommen.
