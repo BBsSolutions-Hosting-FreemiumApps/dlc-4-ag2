@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 36 logo-klik op scrollpositie
+Laatst bijgewerkt: 24 december 2026, ronde 37 tekstband halve snelheid na klik
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -87,7 +87,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 36 logo-klik op scrollpositie
 - [x] Ronde 33 squash-gemerged (main 5d9ce61)
 - [x] Ronde 34 squash-gemerged (main a5a3c88)
 - [x] Ronde 35 squash-gemerged (main 6440591)
-- [ ] Ronde 36: logo-klik op scrollpositie; PR, Ben akkoord
+- [x] Ronde 36 squash-gemerged (main b761f80)
+- [ ] Ronde 37: tekstband halve snelheid na klik; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -405,4 +406,14 @@ Laatst bijgewerkt: 24 december 2026, ronde 36 logo-klik op scrollpositie
   vanaf 2e bezoek->Contact, dagreset).
 - href/aria-label dynamisch; hamburger, rasters,
   inhoud en routes ongemoeid.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 37 — tekstband rustiger na klik (24 dec 2026)
+- Ben: na klik op link in tekstband blijft band
+  zichtbaar doorlopen op halve snelheid; Home
+  weer normaal; geen stop/verspringen.
+- playbackRate 0,5 op de marquee-animatie
+  (geen duration-wissel, dus geen sprong).
+- Reduced-motion blijft stilstaan; links, positie,
+  logo en layouts ongemoeid.
 - Niet gemerged of geupload; wacht op akkoord.

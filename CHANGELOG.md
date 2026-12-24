@@ -1,5 +1,10 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 37: tekstband halve snelheid na klik
+- Na klik in tekstband: marquee op playbackRate 0,5.
+- Home weer normale snelheid, geen verspringen.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 36: logo-klik op scrollpositie
 - Scrollcheck op scrollTop in plaats van kop-zichtbaarheid.
 - Gescrold: logo scrolt terug naar boven, zelfde pagina.

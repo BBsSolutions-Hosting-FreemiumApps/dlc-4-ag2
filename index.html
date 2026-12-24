@@ -957,6 +957,29 @@ requestAnimationFrame(dlcUpdateLogo); setTimeout(dlcUpdateLogo,60);
 });
 window.addEventListener('resize',dlcUpdateLogo);
 dlcUpdateLogo();
+/* Ronde 37: tekstband halve snelheid na klik in de band.
+   playbackRate i.p.v. duration-wissel: geen verspringen.
+   Home (#top) weer normaal. Reduced-motion: animatie
+   staat al stil via CSS, dit verandert daar niets aan. */
+var dlcStripSlow=false;
+function dlcStripRate(){
+var track=document.querySelector('#strip .strip__track');
+if(!track || !track.getAnimations) return;
+var name=(location.hash||'').replace('#','')||'top';
+if(name==='top') dlcStripSlow=false;
+var rate=dlcStripSlow?0.5:1;
+track.getAnimations().forEach(function(a){ a.playbackRate=rate; });
+}
+var dlcStrip=document.getElementById('strip');
+if(dlcStrip) dlcStrip.addEventListener('click',function(ev){
+if(ev.target.closest && ev.target.closest('a')){
+dlcStripSlow=true;
+requestAnimationFrame(dlcStripRate); setTimeout(dlcStripRate,60);
+}
+});
+window.addEventListener('hashchange',function(){
+requestAnimationFrame(dlcStripRate); setTimeout(dlcStripRate,60);
+});
 /* Mobiel hamburgermenu: Home staat onderin (laatste link in nav). */
 var dlcBurger=document.getElementById('burger');
 var dlcNav=document.getElementById('nav');
