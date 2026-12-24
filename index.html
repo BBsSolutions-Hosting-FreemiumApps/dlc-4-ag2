@@ -569,6 +569,57 @@ klaar om later los te koppelen (statisch of Payload CMS). -->
 var currentShowView = null;
 function renderSite(C, lang){
 var U = C.ui || {};
+var T = lang==='en' ? {
+assistantBtn:'Personal assistant', more:'More explanation', official:'Official website',
+allTerms:'All terms, explained one by one', allTools:'All tools, explained one by one',
+benefit:'What you get out of it', costQ:'Free or paid?', learnTogether:'How we learn it together',
+moreTools:'More tools', ownBuild:'Built by me, no official website. Built with <a href="#tool-n8n">n8n</a> on my own server.',
+moreToolsText:'This is one piece of the whole stack. The <a href="#stack">Stack page</a> has everything together, and <a href="./llms.txt">llms.txt</a> has the same explanation as plain text for AI.',
+wantThis:'Do you want this for your business or project too?', intake:'Book a free intake (20 min)',
+contactAria:'To the contact form',
+dienstNote:'All technical words above link to their own explanation page. Back to <a href="#werk">all six parts</a> or view the <a href="#stack">whole stack</a>.',
+voorbeeldLabel:'03 \u00b7 Assistant \u00b7 Example',
+voorbeeldNote:'Back to <a href="#assistent">all four examples</a> or view the <a href="#stack">whole stack</a>.',
+stapLabel:'04 \u00b7 Approach \u00b7 Step ', stapBack:'Back to <a href="#aanpak">all four steps</a>',
+stapNext:' or on to <a href="#stap-', stapWord:'step ',
+tariefLabel:'05 \u00b7 Pricing \u00b7 ',
+tariefNote:'Back to <a href="#tarief">all four prices</a> or first view the <a href="#aanpak">approach in four steps</a>.',
+inPractice:'In practice', further:'Keep exploring',
+furtherText:'All terms are together on <a href="#mensentaal">Jargon</a>, and all tools on the <a href="#stack">Stack page</a>. Technical words in this text link to their own explanation.',
+wantTogether:'Do you want to set this up together on your own project?',
+fName:'Your name', fNamePh:'E.g. Sam', fEmail:'Your email address', fEmailPh:'you@example.com',
+fStart:'What do you want to start with?', fIntake:'Free intake (20 min)', fDontKnow:'I do not know yet',
+fBuild:'What do you want to build?', fBuildPh:'In two sentences: what should there be?',
+fStuck:'Where are you stuck right now?', fStuckPh:'Domain, hosting, WordPress, assistant\u2026',
+fSend:'Send request', fNote:'Sending opens your own email program with everything filled in. Your details go nowhere else.',
+mailHi:'Hi BENjamin,', mailName:'Name: ', mailStart:'Starting with: ', mailBuild:'What I want to build:',
+mailStuck:'Where I am stuck:', mailSubject:'Request via datalabcoach.nl \u2014 '
+} : {
+assistantBtn:'Persoonlijke assistent', more:'Meer uitleg', official:'Officiële website',
+allTerms:'Alle termen, één voor één uitgelegd', allTools:'Alle gereedschappen, één voor één uitgelegd',
+benefit:'Wat jij eraan hebt', costQ:'Gratis of betaald?', learnTogether:'Zo leren we het samen',
+moreTools:'Meer gereedschap', ownBuild:'Eigen bouw, geen officiële website. Gebouwd met <a href="#tool-n8n">n8n</a> op mijn eigen server.',
+moreToolsText:'Dit is één stuk van de hele stack. Op de <a href="#stack">Stack-pagina</a> staat alles bij elkaar, en in <a href="./llms.txt">llms.txt</a> staat dezelfde uitleg als kale tekst voor AI.',
+wantThis:'Wil je dit ook voor jouw bedrijf of project?', intake:'Plan gratis intake (20 min)',
+contactAria:'Naar het contactformulier',
+dienstNote:'Alle technische woorden hierboven linken naar hun eigen uitlegpagina. Terug naar <a href="#werk">alle zes onderdelen</a> of bekijk de <a href="#stack">hele stack</a>.',
+voorbeeldLabel:'03 \u00b7 Assistent \u00b7 Voorbeeld',
+voorbeeldNote:'Terug naar <a href="#assistent">alle vier de voorbeelden</a> of bekijk de <a href="#stack">hele stack</a>.',
+stapLabel:'04 \u00b7 Aanpak \u00b7 Stap ', stapBack:'Terug naar <a href="#aanpak">alle vier de stappen</a>',
+stapNext:' of door naar <a href="#stap-', stapWord:'stap ',
+tariefLabel:'05 \u00b7 Tarief \u00b7 ',
+tariefNote:'Terug naar <a href="#tarief">alle vier de tarieven</a> of bekijk eerst de <a href="#aanpak">aanpak in vier stappen</a>.',
+inPractice:'In de praktijk', further:'Verder kijken',
+furtherText:'Alle termen staan bij elkaar op <a href="#mensentaal">Mensentaal</a>, en alle gereedschappen op de <a href="#stack">Stack-pagina</a>. Technische woorden in deze tekst linken naar hun eigen uitleg.',
+wantTogether:'Wil je dit samen inrichten op jouw eigen project?',
+fName:'Je naam', fNamePh:'Bijv. Sanne', fEmail:'Je e-mailadres', fEmailPh:'jij@voorbeeld.nl',
+fStart:'Waar wil je mee starten?', fIntake:'Gratis intake (20 min)', fDontKnow:'Ik weet het nog niet',
+fBuild:'Wat wil je bouwen?', fBuildPh:'In twee zinnen: wat moet er komen?',
+fStuck:'Waar loop je nu vast?', fStuckPh:'Domein, hosting, WordPress, assistent\u2026',
+fSend:'Verstuur aanvraag', fNote:'Versturen opent je eigen e-mailprogramma met alles al ingevuld. Je gegevens gaan nergens anders heen.',
+mailHi:'Hoi BENjamin,', mailName:'Naam: ', mailStart:'Starten met: ', mailBuild:'Wat ik wil bouwen:',
+mailStuck:'Waar ik vastloop:', mailSubject:'Aanvraag via datalabcoach.nl \u2014 '
+};
 var S = C.siteSettings, H = C.homePage;
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){
 return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
@@ -637,7 +688,7 @@ var hero =
 + '<p>'+linkify(H.hero.body)+'</p>'
 + '<div class="hero__cta"><a class="btn btn--solid" href="'+esc(H.hero.primaryCtaHref)+'">'+esc(H.hero.primaryCtaLabel)+' <span aria-hidden="true">→</span></a>'
 + '<a class="btn" href="'+esc(H.hero.secondaryCtaHref)+'">'+esc(H.hero.secondaryCtaLabel)+'</a>'
-+ '<a class="btn" href="#assistent">Persoonlijke assistent</a></div></div>'
++ '<a class="btn" href="#assistent">'+T.assistantBtn+'</a></div></div>'
 + '<p class="hero__trust rise">'+linkify(H.hero.trustNote)+'</p></section></div>';
 function tickerGroup(hidden){
 return '<div class="strip__group"'+(hidden?' aria-hidden="true"':'')+'>'
@@ -662,17 +713,17 @@ var assistent = '<section class="sec view" id="assistent" data-view="assistent" 
 + '<h2>'+headline(H.assistentSection.headline)+'</h2>'
 + '<p class="sec__intro rise">'+linkify(H.assistentSection.intro)+'</p></div>'
 + '<div class="assist__grid">' + C.assistantExamples.slice().sort(byOrder).map(function(e){
-return '<a class="assist__card rise" href="#voorbeeld-'+esc(e.slug)+'"><h3>'+esc(e.title)+'</h3><p>'+esc(e.description)+'</p><span class="go">Meer uitleg <i aria-hidden="true">→</i></span></a>';
+return '<a class="assist__card rise" href="#voorbeeld-'+esc(e.slug)+'"><h3>'+esc(e.title)+'</h3><p>'+esc(e.description)+'</p><span class="go">'+T.more+' <i aria-hidden="true">→</i></span></a>';
 }).join('') + '</div>'
 + '<p class="label" style="margin-bottom:14px">'+esc(H.assistentSection.toolsTitle)+'</p>'
 + '<ul class="assist__tools">' + C.assistantTools.slice().sort(byOrder).map(function(t){
 return '<li class="rise tool-card"><h3><a href="#tool-'+esc(t.slug)+'">'+esc(t.name)+'</a>'
 + '<small>'+esc(t.plainName)+'</small></h3>'
 + '<p>'+linkify(t.description, t.slug)+'</p>'
-+ '<p><a class="tool-card__main" href="#tool-'+esc(t.slug)+'">Meer uitleg →</a> · '
-+ '<a href="'+esc(t.officialUrl)+'" target="_blank" rel="noopener noreferrer">Officiële website ↗</a></p></li>';
++ '<p><a class="tool-card__main" href="#tool-'+esc(t.slug)+'">'+T.more+' →</a> · '
++ '<a href="'+esc(t.officialUrl)+'" target="_blank" rel="noopener noreferrer">'+T.official+' ↗</a></p></li>';
 }).join('') + '</ul>'
-+ '<div class="assist__note rise">'+'<a class="logo-link" href="#contact" aria-label="Naar het contactformulier">'
++ '<div class="assist__note rise">'+'<a class="logo-link" href="#contact" aria-label="'+T.contactAria+'">'
 + '<svg class="logo2" role="img" aria-label="datalabcoach logo"><use href="#logo-plain"/></svg></a>'+'<p>'+linkify(H.assistentSection.note)+'</p>'
 + '<a class="btn btn--solid" href="#contact">'+esc(H.assistentSection.ctaLabel)+' <span aria-hidden="true">→</span></a></div>'
 + '</section>';
@@ -684,9 +735,9 @@ var gloss = '<section class="gloss view" id="mensentaal" data-view="mensentaal" 
 return '<a class="term rise" data-slug="'+esc(g.slug)+'" href="#term-'+esc(g.slug)+'">'
 + '<h3>'+esc(g.term)+'</h3><small>'+esc(g.plainName)+'</small>'
 + '<p>'+esc(g.summary)+'</p>'
-+ '<span class="go">Meer uitleg <i aria-hidden="true">→</i></span></a>';
++ '<span class="go">'+T.more+' <i aria-hidden="true">→</i></span></a>';
 }).join('') + '</div>'
-+ '<p class="label" style="margin:28px 0 12px">Alle termen, één voor één uitgelegd</p>'
++ '<p class="label" style="margin:28px 0 12px">'+T.allTerms+'</p>'
 + '<ul class="stack__index">' + C.glossary.slice().sort(function(a,b){return a.term.localeCompare(b.term,'nl')}).map(function(g){
 return '<li><a href="#term-'+esc(g.slug)+'"><h3>'+esc(g.term)+'</h3>'
 + '<p>'+esc(g.plainName)+'</p></a></li>';}).join('') + '</ul></div></section>';
@@ -698,7 +749,7 @@ var aanpak = '<section class="sec view" id="aanpak" data-view="aanpak" hidden><d
 return '<li class="rise"><a href="#stap-'+esc(p.slug)+'"><span class="stepnum">0'+esc(p.stepNumber)+'</span>'
 + '<span class="badge">'+esc(p.badge)+'</span>'
 + '<h3>'+esc(p.title)+'</h3><p>'+esc(p.description)+'</p>'
-+ '<span class="go">Meer uitleg <i aria-hidden="true">→</i></span></a></li>';
++ '<span class="go">'+T.more+' <i aria-hidden="true">→</i></span></a></li>';
 }).join('') + '</ol></div></section>';
 var tarief = '<section class="sec view" id="tarief" data-view="tarief" hidden><div class="sec__head">'
 + '<span class="label">'+esc(H.tariefSection.eyebrow)+'</span>'
@@ -710,7 +761,7 @@ return '<a class="fare__row rise'+(t.isFeatured?' is-featured':'')+'" data-slug=
 + '<div><h3>'+esc(t.name)+'</h3><span class="format">'+esc(t.formatLabel)+'</span></div>'
 + '<div><p>'+esc(t.description)+'</p>'+(hl?'<p>'+hl+'</p>':'')+'</div>'
 + '<span class="price">'+esc(t.priceLabel)+'</span>'
-+ '<span class="go">Meer uitleg <i aria-hidden="true">→</i></span></a>';
++ '<span class="go">'+T.more+' <i aria-hidden="true">→</i></span></a>';
 }).join('') + '</div>'
 + '<div class="fare__note rise"><p>'+linkify(H.tariefSection.footnote)+'</p></div></section>';
 var stack = '<section class="sec view" id="stack" data-view="stack" hidden>'
@@ -728,11 +779,11 @@ return '<div class="assist__card rise"><h3>'+esc(g.title)+'</h3>'
 return '<li style="border-bottom:1px solid var(--line)">'+esc(f.label)
 + ' <span style="color:var(--muted)">'+linkify(f.value)+'</span></li>';}).join('')
 + '</ul>'
-+ '<p class="label" style="margin-top:36px">Alle gereedschappen, één voor één uitgelegd</p>'
++ '<p class="label" style="margin-top:36px">'+T.allTools+'</p>'
 + '<ul class="stack__index">' + C.stackTools.slice().sort(byOrder).map(function(t){
 return '<li><a href="#tool-'+esc(t.slug)+'"><h3>'+esc(t.name)+'</h3>'
 + '<p>'+esc(t.plainName)+' · '+esc(t.group)+'</p></a></li>';}).join('') + '</ul>'
-+ '<div class="assist__note rise">'+'<a class="logo-link" href="#contact" aria-label="Naar het contactformulier">'
++ '<div class="assist__note rise">'+'<a class="logo-link" href="#contact" aria-label="'+T.contactAria+'">'
 + '<svg class="logo2" role="img" aria-label="datalabcoach logo"><use href="#logo-plain"/></svg></a>'+'<p><b>'+esc(H.stackSection.teachTitle)+'.</b> '
 + linkify(H.stackSection.teach)+'</p>'
 + '<a class="btn btn--solid" href="#contact">'+esc(H.stackSection.ctaLabel)
@@ -744,23 +795,21 @@ return '<section class="sec view" id="tool-'+esc(t.slug)+'" data-view="tool-'+es
 + '<h2>'+esc(t.name)+'.</h2>'
 + '<p class="sec__intro rise">'+linkify(t.what, t.slug)+'</p></div>'
 + '<div class="tool__facts">'
-+ '<div class="assist__card rise"><h3>Wat jij eraan hebt</h3><p>'+linkify(t.benefit, t.slug)+'</p></div>'
-+ '<div class="assist__card rise"><h3>Gratis of betaald?</h3><p>'+linkify(t.cost, t.slug)+'</p></div>'
-+ '<div class="assist__card rise"><h3>Zo leren we het samen</h3><p>'+linkify(t.learn, t.slug)+'</p></div>'
-+ '<div class="assist__card rise"><h3>Officiële website</h3><p>'
++ '<div class="assist__card rise"><h3>'+T.benefit+'</h3><p>'+linkify(t.benefit, t.slug)+'</p></div>'
++ '<div class="assist__card rise"><h3>'+T.costQ+'</h3><p>'+linkify(t.cost, t.slug)+'</p></div>'
++ '<div class="assist__card rise"><h3>'+T.learnTogether+'</h3><p>'+linkify(t.learn, t.slug)+'</p></div>'
++ '<div class="assist__card rise"><h3>'+T.official+'</h3><p>'
 + ((t.officialLinks && t.officialLinks.length)
 ? t.officialLinks.map(function(l){
 return '<a href="'+esc(l.url)+'" target="_blank" rel="noopener noreferrer">'
 + esc(l.label)+' ↗</a>';}).join(' · ')
-: 'Eigen bouw, geen officiële website. Gebouwd met <a href="#tool-n8n">n8n</a> op mijn eigen server.')
+: T.ownBuild)
 + '</p></div>'
-+ '<div class="assist__card rise"><h3>Meer gereedschap</h3><p>Dit is één stuk van de hele stack. '
-+ 'Op de <a href="#stack">Stack-pagina</a> staat alles bij elkaar, en in '
-+ '<a href="./llms.txt">llms.txt</a> staat dezelfde uitleg als kale tekst voor AI.</p></div>'
++ '<div class="assist__card rise"><h3>'+T.moreTools+'</h3><p>'+T.moreToolsText+'</p></div>'
 + '</div>'
-+ '<div class="assist__note rise">'+'<a class="logo-link" href="#contact" aria-label="Naar het contactformulier">'
-+ '<svg class="logo2" role="img" aria-label="datalabcoach logo"><use href="#logo-plain"/></svg></a>'+'<p>Wil je dit ook voor jouw bedrijf of project?</p>'
-+ '<a class="btn btn--solid" href="#contact">Plan gratis intake (20 min) '
++ '<div class="assist__note rise">'+'<a class="logo-link" href="#contact" aria-label="'+T.contactAria+'">'
++ '<svg class="logo2" role="img" aria-label="datalabcoach logo"><use href="#logo-plain"/></svg></a>'+'<p>'+T.wantThis+'</p>'
++ '<a class="btn btn--solid" href="#contact">'+T.intake+' '
 + '<span aria-hidden="true">→</span></a></div>'
 + '</section>';
 }).join('');
@@ -774,16 +823,15 @@ return '<section class="sec view" id="dienst-'+esc(s.slug)+'" data-view="dienst-
 return '<div class="assist__card rise"><h3>'+esc(b.title)+'</h3><p>'+linkify(b.text)+'</p></div>';
 }).join('')
 + '</div>'
-+ '<div class="assist__note rise">'+'<a class="logo-link" href="#contact" aria-label="Naar het contactformulier">'
-+ '<svg class="logo2" role="img" aria-label="datalabcoach logo"><use href="#logo-plain"/></svg></a>'+'<p>Alle technische woorden hierboven linken naar hun eigen uitlegpagina. '
-+ 'Terug naar <a href="#werk">alle zes onderdelen</a> of bekijk de <a href="#stack">hele stack</a>.</p>'
-+ '<a class="btn btn--solid" href="#contact">Plan gratis intake (20 min) '
++ '<div class="assist__note rise">'+'<a class="logo-link" href="#contact" aria-label="'+T.contactAria+'">'
++ '<svg class="logo2" role="img" aria-label="datalabcoach logo"><use href="#logo-plain"/></svg></a>'+'<p>'+T.dienstNote+'</p>'
++ '<a class="btn btn--solid" href="#contact">'+T.intake+' '
 + '<span aria-hidden="true">→</span></a></div>'
 + '</section>';
 }).join('');
 var voorbeeldViews = C.assistantExamples.slice().sort(byOrder).map(function(e){
 return '<section class="sec view" id="voorbeeld-'+esc(e.slug)+'" data-view="voorbeeld-'+esc(e.slug)+'" hidden>'
-+ '<div class="sec__head"><span class="label">02 · Assistent · Voorbeeld</span>'
++ '<div class="sec__head"><span class="label">'+T.voorbeeldLabel+'</span>'
 + '<h2>'+headline(e.title+'.')+'</h2>'
 + '<p class="sec__intro rise">'+linkify(e.detailIntro)+'</p></div>'
 + '<div class="assist__grid">'
@@ -791,17 +839,17 @@ return '<section class="sec view" id="voorbeeld-'+esc(e.slug)+'" data-view="voor
 return '<div class="assist__card rise"><h3>'+esc(b.title)+'</h3><p>'+linkify(b.text)+'</p></div>';
 }).join('')
 + '</div>'
-+ '<div class="assist__note rise">'+'<a class="logo-link" href="#contact" aria-label="Naar het contactformulier">'
++ '<div class="assist__note rise">'+'<a class="logo-link" href="#contact" aria-label="'+T.contactAria+'">'
 + '<svg class="logo2" role="img" aria-label="datalabcoach logo"><use href="#logo-plain"/></svg></a>'
-+ '<p>Terug naar <a href="#assistent">alle vier de voorbeelden</a> of bekijk de <a href="#stack">hele stack</a>.</p>'
-+ '<a class="btn btn--solid" href="#contact">Plan gratis intake (20 min) '
++ '<p>'+T.voorbeeldNote+'</p>'
++ '<a class="btn btn--solid" href="#contact">'+T.intake+' '
 + '<span aria-hidden="true">→</span></a></div>'
 + '</section>';
 }).join('');
 var stapViews = C.processSteps.slice().sort(byOrder).map(function(p,i,arr){
 var next = arr[i+1];
 return '<section class="sec view" id="stap-'+esc(p.slug)+'" data-view="stap-'+esc(p.slug)+'" hidden>'
-+ '<div class="sec__head"><span class="label">04 · Aanpak · Stap 0'+esc(p.stepNumber)+' · '+esc(p.badge)+'</span>'
++ '<div class="sec__head"><span class="label">'+T.stapLabel+'0'+esc(p.stepNumber)+' · '+esc(p.badge)+'</span>'
 + '<h2>'+headline(p.title+'.')+'</h2>'
 + '<p class="sec__intro rise">'+linkify(p.detailIntro)+'</p></div>'
 + '<div class="assist__grid">'
@@ -809,18 +857,18 @@ return '<section class="sec view" id="stap-'+esc(p.slug)+'" data-view="stap-'+es
 return '<div class="assist__card rise"><h3>'+esc(b.title)+'</h3><p>'+linkify(b.text)+'</p></div>';
 }).join('')
 + '</div>'
-+ '<div class="assist__note rise">'+'<a class="logo-link" href="#contact" aria-label="Naar het contactformulier">'
++ '<div class="assist__note rise">'+'<a class="logo-link" href="#contact" aria-label="'+T.contactAria+'">'
 + '<svg class="logo2" role="img" aria-label="datalabcoach logo"><use href="#logo-plain"/></svg></a>'
-+ '<p>Terug naar <a href="#aanpak">alle vier de stappen</a>'
-+ (next ? ' of door naar <a href="#stap-'+esc(next.slug)+'">stap 0'+esc(next.stepNumber)+': '+esc(next.title)+'</a>' : '')
++ '<p>'+T.stapBack
++ (next ? T.stapNext+esc(next.slug)+'">'+T.stapWord+'0'+esc(next.stepNumber)+': '+esc(next.title)+'</a>' : '')
 + '.</p>'
-+ '<a class="btn btn--solid" href="#contact">Plan gratis intake (20 min) '
++ '<a class="btn btn--solid" href="#contact">'+T.intake+' '
 + '<span aria-hidden="true">→</span></a></div>'
 + '</section>';
 }).join('');
 var tariefViews = C.pricingTiers.slice().sort(byOrder).map(function(t){
 return '<section class="sec view" id="tarief-'+esc(t.slug)+'" data-view="tarief-'+esc(t.slug)+'" hidden>'
-+ '<div class="sec__head"><span class="label">05 · Tarief · '+esc(t.formatLabel)+' · '+esc(t.priceLabel)+'</span>'
++ '<div class="sec__head"><span class="label">'+T.tariefLabel+''+esc(t.formatLabel)+' · '+esc(t.priceLabel)+'</span>'
 + '<h2>'+headline(t.name+'.')+'</h2>'
 + '<p class="sec__intro rise">'+linkify(t.detailIntro)+'</p></div>'
 + '<div class="assist__grid">'
@@ -828,10 +876,10 @@ return '<section class="sec view" id="tarief-'+esc(t.slug)+'" data-view="tarief-
 return '<div class="assist__card rise"><h3>'+esc(b.title)+'</h3><p>'+linkify(b.text)+'</p></div>';
 }).join('')
 + '</div>'
-+ '<div class="assist__note rise">'+'<a class="logo-link" href="#contact" aria-label="Naar het contactformulier">'
++ '<div class="assist__note rise">'+'<a class="logo-link" href="#contact" aria-label="'+T.contactAria+'">'
 + '<svg class="logo2" role="img" aria-label="datalabcoach logo"><use href="#logo-plain"/></svg></a>'
-+ '<p>Terug naar <a href="#tarief">alle vier de tarieven</a> of bekijk eerst de <a href="#aanpak">aanpak in vier stappen</a>.</p>'
-+ '<a class="btn btn--solid" href="#contact">Plan gratis intake (20 min) '
++ '<p>'+T.tariefNote+'</p>'
++ '<a class="btn btn--solid" href="#contact">'+T.intake+' '
 + '<span aria-hidden="true">→</span></a></div>'
 + '</section>';
 }).join('');
@@ -843,14 +891,12 @@ return '<section class="sec view" id="term-'+esc(g.slug)+'" data-view="term-'+es
 + '<h2>'+esc(g.term)+'.</h2>'
 + '<p class="sec__intro rise">'+linkify(g.summary,'term-'+g.slug)+'</p></div>'
 + '<div class="assist__grid">'
-+ '<div class="assist__card rise"><h3>In de praktijk</h3><p>'+linkify(g.practicalNote,'term-'+g.slug)+'</p></div>'
-+ '<div class="assist__card rise"><h3>Verder kijken</h3><p>Alle termen staan bij elkaar op '
-+ '<a href="#mensentaal">Mensentaal</a>, en alle gereedschappen op de <a href="#stack">Stack-pagina</a>. '
-+ 'Technische woorden in deze tekst linken naar hun eigen uitleg.</p></div></div>'
-+ '<div class="assist__note rise"><a class="logo-link" href="#contact" aria-label="Naar het contactformulier">'
++ '<div class="assist__card rise"><h3>'+T.inPractice+'</h3><p>'+linkify(g.practicalNote,'term-'+g.slug)+'</p></div>'
++ '<div class="assist__card rise"><h3>'+T.further+'</h3><p>'+T.furtherText+'</p></div></div>'
++ '<div class="assist__note rise"><a class="logo-link" href="#contact" aria-label="'+T.contactAria+'">'
 + '<svg class="logo2" role="img" aria-label="datalabcoach logo"><use href="#logo-plain"/></svg></a>'
-+ '<p>Wil je dit samen inrichten op jouw eigen project?</p>'
-+ '<a class="btn btn--solid" href="#contact">Plan gratis intake (20 min) '
++ '<p>'+T.wantTogether+'</p>'
++ '<a class="btn btn--solid" href="#contact">'+T.intake+' '
 + '<span aria-hidden="true">→</span></a></div></section>';
 }).join('');
 var contact = '<section class="contact view" id="contact" data-view="contact" hidden><div class="contact__in">'
@@ -864,17 +910,16 @@ var contact = '<section class="contact view" id="contact" data-view="contact" hi
 return '<li>'+esc(f.label)+' <span>'+esc(f.value)+'</span></li>';}).join('')
 + '</ul>'
 + '<form class="cform" id="contactForm">'
-+ '<label>Je naam<input name="naam" required autocomplete="name" placeholder="Bijv. Sanne"></label>'
-+ '<label>Je e-mailadres<input name="email" type="email" required autocomplete="email" placeholder="jij@voorbeeld.nl"></label>'
-+ '<label>Waar wil je mee starten?<select name="traject">'
-+ '<option>Gratis intake (20 min)</option>'
++ '<label>'+T.fName+'<input name="naam" required autocomplete="name" placeholder="'+T.fNamePh+'"></label>'
++ '<label>'+T.fEmail+'<input name="email" type="email" required autocomplete="email" placeholder="'+T.fEmailPh+'"></label>'
++ '<label>'+T.fStart+'<select name="traject">'
++ '<option>'+T.fIntake+'</option>'
 + C.pricingTiers.slice().sort(byOrder).map(function(t){ return '<option>'+esc(t.name)+' — '+esc(t.priceLabel)+'</option>'; }).join('')
-+ '<option>Ik weet het nog niet</option></select></label>'
-+ '<label>Wat wil je bouwen?<textarea name="bouwen" required placeholder="In twee zinnen: wat moet er komen?"></textarea></label>'
-+ '<label>Waar loop je nu vast?<textarea name="vast" placeholder="Domein, hosting, WordPress, assistent…"></textarea></label>'
-+ '<button class="btn btn--solid" type="submit">Verstuur aanvraag <span aria-hidden="true">→</span></button>'
-+ '<p style="color:var(--band-muted)">Versturen opent je eigen e-mailprogramma met alles al ingevuld. '
-+ 'Je gegevens gaan nergens anders heen.</p></form>'
++ '<option>'+T.fDontKnow+'</option></select></label>'
++ '<label>'+T.fBuild+'<textarea name="bouwen" required placeholder="'+T.fBuildPh+'"></textarea></label>'
++ '<label>'+T.fStuck+'<textarea name="vast" placeholder="'+T.fStuckPh+'"></textarea></label>'
++ '<button class="btn btn--solid" type="submit">'+T.fSend+' <span aria-hidden="true">→</span></button>'
++ '<p style="color:var(--band-muted)">'+T.fNote+'</p></form>'
 + '<a class="btn" href="'+esc(S.mailtoHref)+'">'+esc(H.contactSection.ctaLabel)
 + ' <span aria-hidden="true">→</span></a></div>'
 + '</div></section>';
@@ -883,11 +928,11 @@ var cf = document.getElementById('contactForm');
 if(cf) cf.addEventListener('submit', function(ev){
 ev.preventDefault();
 var d = new FormData(cf);
-var body = 'Hoi BENjamin,\n\nNaam: ' + d.get('naam') + '\nE-mail: ' + d.get('email')
-+ '\nStarten met: ' + d.get('traject') + '\n\nWat ik wil bouwen:\n' + d.get('bouwen')
-+ '\n\nWaar ik vastloop:\n' + (d.get('vast') || '-');
+var body = T.mailHi+'\n\n'+T.mailName + d.get('naam') + '\nE-mail: ' + d.get('email')
++ '\n'+T.mailStart + d.get('traject') + '\n\n'+T.mailBuild+'\n' + d.get('bouwen')
++ '\n\n'+T.mailStuck+'\n' + (d.get('vast') || '-');
 location.href = 'mailto:' + S.email + '?subject='
-+ encodeURIComponent('Aanvraag via datalabcoach.nl — ' + d.get('traject'))
++ encodeURIComponent(T.mailSubject + d.get('traject'))
 + '&body=' + encodeURIComponent(body);
 });
 var VIEWS = ['top','werk','assistent','mensentaal','aanpak','tarief','contact','stack']
@@ -1213,6 +1258,9 @@ setTheme(document.documentElement.dataset.theme||'light');
 function loadLang(code){
 var file = (code==='en') ? 'content.en.json' : 'content.json';
 document.documentElement.lang = code;
+var dl=document.querySelector('#ddLang .dd__btn'), dt=document.querySelector('#ddTheme .dd__btn');
+if(dl) dl.setAttribute('aria-label', code==='en'?'Choose language':'Taal kiezen');
+if(dt) dt.setAttribute('aria-label', code==='en'?'Choose theme':'Thema kiezen');
 fetch(file).then(function(r){
 if(!r.ok) throw new Error('HTTP '+r.status);
 return r.json();
