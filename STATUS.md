@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 38 mobiele header 3 kolommen
+Laatst bijgewerkt: 24 december 2026, ronde 39 tekstband alfabetisch
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -89,7 +89,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 38 mobiele header 3 kolommen
 - [x] Ronde 35 squash-gemerged (main 6440591)
 - [x] Ronde 36 squash-gemerged (main b761f80)
 - [x] Ronde 37 squash-gemerged (main 5043653)
-- [ ] Ronde 38: mobiele header 3 kolommen; PR, Ben akkoord
+- [x] Ronde 38 squash-gemerged (main cb5df92)
+- [ ] Ronde 39: tekstband alfabetisch; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -426,4 +427,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 38 mobiele header 3 kolommen
   scherm, Home onderin mobiel menu.
 - Getest 375x667 + desktop/tablet in Chromium:
   18 checks pass, screenshots gemaakt.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 39 — tekstband alfabetisch (24 dec 2026)
+- Marquee-woorden sorteren op label (nl) bij render.
 - Niet gemerged of geupload; wacht op akkoord.
