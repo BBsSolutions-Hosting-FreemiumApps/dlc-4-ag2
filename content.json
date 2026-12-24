@@ -13,14 +13,14 @@
         "href": "#werk"
       },
       {
-        "code": "02",
-        "label": "Assistent",
-        "href": "#assistent"
-      },
-      {
         "code": "03",
         "label": "Jargon",
         "href": "#mensentaal"
+      },
+      {
+        "code": "02",
+        "label": "Assistent",
+        "href": "#assistent"
       },
       {
         "code": "04",
@@ -180,7 +180,7 @@
       "intro": "Je hoeft ze niet alle zes te doen. We beginnen precies waar jouw project nu stilstaat."
     },
     "mensentaalSection": {
-      "eyebrow": "03 — Jargon",
+      "eyebrow": "02 — Jargon",
       "headline": "Dure woorden, gewone dingen.",
       "intro": "Geen dikke handleiding en geen jargon om indruk te maken. Zo leg ik elke term uit als we beginnen."
     },
@@ -221,7 +221,7 @@
       ]
     },
     "assistentSection": {
-      "eyebrow": "02 — Persoonlijke assistent",
+      "eyebrow": "03 — Persoonlijke assistent",
       "headline": "Een assistent die nooit slaapt. Jij blijft de baas.",
       "intro": "Geen kennis? Dan beginnen we bij één taak die elke week terugkomt en leg ik alles in gewone taal uit. Wel kennis? Dan bouwen we dieper, met koppelingen en controles op maat. In beide gevallen geldt: de assistent zet klaar, jij keurt goed en verstuurt.",
       "toolsTitle": "Vier gereedschappen, één keuze die bij jou past",

@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 24: menu 02 Jargon, 03 Assistent
+- Jargon en Assistent wisselen van plek in het menu.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 23: contact formulier halverwege
 - Formulier start halverwege het scherm, minder witruimte.
 - Niet gemerged, niet geupload naar Cloudflare.
