@@ -801,28 +801,92 @@
       "stepNumber": 1,
       "title": "Gratis intake",
       "badge": "20 min",
-      "description": "Wat wil je bouwen, wat heb je al en waar loop je nu vast? Na twintig minuten weet je precies wat de eerste logische klus is."
+      "description": "Wat wil je bouwen, wat heb je al en waar loop je nu vast? Na twintig minuten weet je precies wat de eerste logische klus is.",
+      "slug": "gratis-intake",
+      "detailIntro": "Wat wil je bouwen, wat heb je al en waar loop je nu vast? Na twintig minuten weet je precies wat de eerste logische klus is.",
+      "detailBlocks": [
+        {
+          "title": "Wat we bespreken",
+          "text": "Wat wil je bouwen, wat heb je al aan accounts en tools, en waar loop je nu vast? We kijken naar je echte situatie, niet naar een standaardpakket."
+        },
+        {
+          "title": "Wat je eraan hebt",
+          "text": "Na twintig minuten weet je precies wat de eerste logische klus is en wat die ongeveer vraagt aan tijd. Past het niet, dan hoor je dat ook eerlijk."
+        },
+        {
+          "title": "Wat je nodig hebt",
+          "text": "Alleen je vraag en twintig minuten. De intake is gratis en verplicht je tot niets; je plant hem via het contactformulier."
+        }
+      ]
     },
     {
       "order": 2,
       "stepNumber": 2,
       "title": "Samen doen",
       "badge": "Live · 1-op-1",
-      "description": "Jij deelt je scherm en zit zelf aan het stuur. Ik leg niet alleen uit wáár je moet klikken, maar vooral waarom iets werkt."
+      "description": "Jij deelt je scherm en zit zelf aan het stuur. Ik leg niet alleen uit wáár je moet klikken, maar vooral waarom iets werkt.",
+      "slug": "samen-doen",
+      "detailIntro": "Jij deelt je scherm en zit zelf aan het stuur. Ik leg niet alleen uit wáár je moet klikken, maar vooral waarom iets werkt.",
+      "detailBlocks": [
+        {
+          "title": "Hoe het werkt",
+          "text": "Jij deelt je scherm en zit zelf aan het stuur, op je eigen accounts. Ik kijk mee, leg uit waar je klikt en vooral waarom iets werkt zoals het werkt."
+        },
+        {
+          "title": "Wat je eraan hebt",
+          "text": "Je bouwt niet alleen iets dat werkt, je snapt ook hoe het in elkaar zit. Daardoor kun je later zelf kleine dingen aanpassen."
+        },
+        {
+          "title": "Wat je nodig hebt",
+          "text": "Een computer of tablet met internet en de inloggegevens van je eigen accounts. Die blijven van jou; ik werk met je mee, niet in jouw plaats."
+        }
+      ]
     },
     {
       "order": 3,
       "stepNumber": 3,
       "title": "Checklist",
       "badge": "Zwart op wit",
-      "description": "Na afloop krijg je kort op papier wat af is en wat nog moet. Zo blijf je niet weken hangen in 'ik ben er bijna'."
+      "description": "Na afloop krijg je kort op papier wat af is en wat nog moet. Zo blijf je niet weken hangen in 'ik ben er bijna'.",
+      "slug": "checklist",
+      "detailIntro": "Na afloop krijg je kort op papier wat af is en wat nog moet. Zo blijf je niet weken hangen in 'ik ben er bijna'.",
+      "detailBlocks": [
+        {
+          "title": "Wat je krijgt",
+          "text": "Na afloop krijg je kort op papier wat af is, wat nog moet en in welke volgorde. Geen dik rapport, maar een lijst waar je echt mee verder kunt."
+        },
+        {
+          "title": "Wat je eraan hebt",
+          "text": "Zo blijf je niet weken hangen in \"ik ben er bijna\". Je ziet zwart op wit waar je staat en wat de volgende stap is."
+        },
+        {
+          "title": "Wat je nodig hebt",
+          "text": "Niets extra. De checklist hoort bij de sessie en is van jou, ook als je daarna zelf verder gaat."
+        }
+      ]
     },
     {
       "order": 4,
       "stepNumber": 4,
       "title": "Zelf door",
       "badge": "Jouw eigendom",
-      "description": "Accounts, code en kennis blijven bij jou. Loop je later toch ergens tegenaan? Dan weet je precies waar je moet kijken en wat je moet vragen."
+      "description": "Accounts, code en kennis blijven bij jou. Loop je later toch ergens tegenaan? Dan weet je precies waar je moet kijken en wat je moet vragen.",
+      "slug": "zelf-door",
+      "detailIntro": "Accounts, code en kennis blijven bij jou. Loop je later toch ergens tegenaan? Dan weet je precies waar je moet kijken en wat je moet vragen.",
+      "detailBlocks": [
+        {
+          "title": "Wat van jou blijft",
+          "text": "Accounts, code en kennis blijven bij jou. Alles staat op jouw naam en in jouw omgeving, niet in een systeem waar alleen ik bij kan."
+        },
+        {
+          "title": "Wat je eraan hebt",
+          "text": "Loop je later toch ergens tegenaan, dan weet je precies waar je moet kijken en wat je moet vragen. Geen verplichte abonnementen om verder te kunnen."
+        },
+        {
+          "title": "Als je hulp wilt",
+          "text": "Kom je er zelf niet uit, dan plan je gewoon een nieuwe sessie. We pakken de draad op waar je gebleven was, met je checklist erbij."
+        }
+      ]
     }
   ],
   "pricingTiers": [
