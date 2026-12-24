@@ -442,6 +442,13 @@ grid-column:1/-1;width:100%}
 /* Ronde 33: tarief-intro twee zinnen op eigen regel. */
 section[data-view="tarief"] .sec__intro{
 white-space:pre-line;max-width:92ch}
+/* Ronde 34: Licht ook 01-06 licht; home-tekst verticaal midden. */
+html[data-theme="light"]{
+--band:#E3DED2;--band-fg:#1A1917;--band-muted:#4A4741;
+--band-line:rgba(26,25,23,.28);--band-accent:#A63D0E}
+.view--home .hero{align-content:center;align-items:center;
+row-gap:clamp(18px,3vw,36px)}
+.view--home .hero h1,.view--home .hero__side{align-self:center}
 </style>
 </head>
 <body>

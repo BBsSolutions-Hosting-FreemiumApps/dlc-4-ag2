@@ -1,5 +1,10 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 34: licht overal + home midden
+- Thema Licht: pagina's 01-06 ook licht.
+- Home-tekst verticaal gecentreerd.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 33: tarief-intro nieuwe regel
 - Tweede zin van tarief-intro op nieuwe regel.
 - Niet gemerged, niet geupload naar Cloudflare.
