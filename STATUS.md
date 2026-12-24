@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 52 DE/FR/ES versies
+Laatst bijgewerkt: 24 december 2026, ronde 54 logo/palet/robots
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -519,3 +519,12 @@ Laatst bijgewerkt: 24 december 2026, ronde 52 DE/FR/ES versies
 ## Ronde 53 — menu strepen (25 dec 2026)
 - 1 streep boven 01, 1 boven Home, 1 onder Home.
 - Mee in PR #52, niet gemerged of geupload.
+
+## Ronde 54 — logo, palet, robots (25 dec 2026)
+- Logo header/footer helft groter.
+- Desktop start tekstgrootte +3++.
+- Kleurpalet 5 zichtbaar in header, knippert tot keuze.
+- Grijs thema kaders donkerder/zichtbaar.
+- robots.txt exact Bens tekst, deploy neemt mee.
+- Getest 4 viewports: pass.
+- Niet gemerged of geupload; wacht op akkoord.

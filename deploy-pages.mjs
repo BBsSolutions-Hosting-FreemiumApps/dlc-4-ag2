@@ -29,6 +29,7 @@ const files = [
   { rel: "content.fr.json", contentType: "application/json; charset=utf-8" },
   { rel: "content.es.json", contentType: "application/json; charset=utf-8" },
   { rel: "llms.txt", contentType: "text/plain; charset=utf-8" },
+  { rel: "robots.txt", contentType: "text/plain; charset=utf-8" },
 ];
 for (const f of files) {
   const bytes = readFileSync(join(here, f.rel));

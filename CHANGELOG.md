@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — ronde 54: logo, palet, robots
+- Logo groter, kleurpalet zichtbaar, robots.txt erbij.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 25 dec 2026 — ronde 53: menu strepen
 - Enkele streep boven 01 en boven/onder Home.
 - Niet gemerged, niet geupload naar Cloudflare.

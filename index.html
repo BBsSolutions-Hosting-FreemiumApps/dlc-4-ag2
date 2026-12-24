@@ -609,6 +609,36 @@ body.nav-open .nav a:first-child{border-top:1px solid var(--line)}
 body.nav-open .nav a.nav__home{border-top:1px solid var(--accent);
 border-bottom:1px solid var(--accent)!important}
 body.nav-open .nav a:nth-last-child(2){border-bottom:0}
+/* Ronde 54: logo helft groter, kleurpalet zichtbaar,
+   grijsthema kaders duidelijker. */
+.brandwrap .logo1{height:45px;width:102px}
+body.dlc-scrolled .brandwrap .logo1{height:36px;width:81px}
+.foot__brand .logo1{height:60px;width:137px}
+.palette{display:inline-flex;align-items:center;gap:4px;
+grid-column:1;grid-row:1;justify-self:start}
+.palette__label{font:500 .62rem/1 var(--font-mono);
+letter-spacing:.1em;text-transform:uppercase;color:var(--muted);
+margin-right:2px}
+.palette button{display:inline-flex;flex-direction:column;
+align-items:center;gap:2px;background:transparent;border:0;
+cursor:pointer;padding:2px;color:var(--muted);
+font:500 .58rem/1 var(--font-mono);text-transform:uppercase}
+.palette button i{width:20px;height:20px;border-radius:50%;
+border:2px solid var(--line);display:block}
+.palette button[aria-selected="true"]{color:var(--fg)}
+.palette button[aria-selected="true"] i{border-color:var(--accent);
+box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+.palette button:hover i{transform:scale(1.15)}
+@keyframes palettePulse{0%,100%{box-shadow:0 0 0 0 transparent}
+50%{box-shadow:0 0 0 5px var(--accent)}}
+.palette.blink button i{animation:palettePulse 1.6s ease-in-out 6}
+.fsize{margin-left:210px}
+html[data-theme="ereader"]{--line:rgba(16,15,14,.55);
+--band-line:rgba(16,15,14,.5)}
+@media (max-width:980px){.fsize{margin-left:0}
+.palette__label,.palette button small{display:none}
+.palette button i{width:17px;height:17px}}
+@media (max-width:768px){.brandwrap .logo1{height:36px;width:81px}}
 </style>
 </head>
 <body>
@@ -646,15 +676,14 @@ body.nav-open .nav a:nth-last-child(2){border-bottom:0}
 <li><button type="button" role="option" data-lang="es" aria-selected="false">ES</button></li>
 <li class="dd__note" id="langNote">Vertaalde versie volgt</li>
 </ul></div>
-<div class="dd" id="ddTheme">
-<button class="dd__btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Thema kiezen"><span class="dot" aria-hidden="true"></span></button>
-<ul class="dd__menu" role="listbox" aria-label="Thema">
-<li><button type="button" role="option" data-theme="light" aria-selected="true">Licht <small>zacht off-white</small></button></li>
-<li><button type="button" role="option" data-theme="ereader" aria-selected="false">Grijs <small>donker grijs, minder blauw licht</small></button></li>
-<li><button type="button" role="option" data-theme="warm" aria-selected="false">Warm <small>zacht, richting donker</small></button></li>
-<li><button type="button" role="option" data-theme="dark" aria-selected="false">Omgekeerd <small>donker, invert van licht</small></button></li>
-<li><button type="button" role="option" data-theme="ai" aria-selected="false">AI <small>terminal-modus</small></button></li>
-</ul></div>
+<div class="palette" id="ddTheme" role="group" aria-label="Kleur kiezen, 5 keuzes">
+<span class="palette__label">kleur</span>
+<button type="button" data-theme="light" aria-selected="true" title="Licht" aria-label="Thema Licht"><i style="background:#ECE8E0"></i><small>licht</small></button>
+<button type="button" data-theme="ereader" aria-selected="false" title="Grijs" aria-label="Thema Grijs"><i style="background:#98968E"></i><small>grijs</small></button>
+<button type="button" data-theme="warm" aria-selected="false" title="Warm" aria-label="Thema Warm"><i style="background:#E2774D"></i><small>warm</small></button>
+<button type="button" data-theme="dark" aria-selected="false" title="Omgekeerd" aria-label="Thema Omgekeerd"><i style="background:#121212"></i><small>donker</small></button>
+<button type="button" data-theme="ai" aria-selected="false" title="AI" aria-label="Thema AI"><i style="background:#00FFD0"></i><small>ai</small></button>
+</div>
 </div></div></header>
 <main id="app"></main>
 <div class="strip" id="strip"></div>
@@ -1441,15 +1470,18 @@ b.setAttribute('aria-selected', b.dataset.theme===t?'true':'false');});
 try{localStorage.setItem('dlc-theme',t);}catch(e){}
 }
 themeBtns.forEach(function(b){b.addEventListener('click',function(){
+document.getElementById('ddTheme').classList.remove('blink');
 setTheme(b.dataset.theme);
 closeAll(null);
-document.querySelector('#ddTheme .dd__btn').focus();
+b.focus();
 });});
+try{ if(!localStorage.getItem('dlc-theme'))
+document.getElementById('ddTheme').classList.add('blink'); }catch(e){}
 setTheme(document.documentElement.dataset.theme||'light');
 function loadLang(code){
 var file = (code==='nl') ? 'content.json' : 'content.'+code+'.json';
 document.documentElement.lang = code;
-var dl=document.querySelector('#ddLang .dd__btn'), dt=document.querySelector('#ddTheme .dd__btn');
+var dl=document.querySelector('#ddLang .dd__btn'), dt=document.getElementById('ddTheme');
 var AR={nl:['Taal kiezen','Thema kiezen','Tekst kleiner','Tekst groter'],
 en:['Choose language','Choose theme','Smaller text','Larger text'],
 de:['Sprache wählen','Thema wählen','Text kleiner','Text größer'],
@@ -1481,7 +1513,7 @@ loadLang(['en','de','fr','es'].indexOf(startLang)>=0?startLang:'nl');
 var standen=[
 {label:'0',pct:88},{label:'+1',pct:94},{label:'+2+',pct:100},
 {label:'+3++',pct:112},{label:'++IV++',pct:125}];
-var idx=2;
+var idx=(window.innerWidth>768)?3:2;
 try{ var saved=parseInt(localStorage.getItem('dlc-fontsize'),10);
 if(saved>=0&&saved<standen.length) idx=saved; }catch(e){}
 var minus=document.getElementById('fsMinus'),
