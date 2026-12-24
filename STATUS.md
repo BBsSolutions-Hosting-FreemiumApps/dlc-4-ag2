@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 10 mensentaal-blokken
+Laatst bijgewerkt: 24 december 2026, ronde 11 gereedschap-blokken aanklikbaar
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -60,8 +60,9 @@ Laatst bijgewerkt: 24 december 2026, ronde 10 mensentaal-blokken
 - [x] Ronde 7 squash-gemerged (main 6b25de6)
 - [x] Ronde 8 squash-gemerged (main 638ca6a)
 - [x] Ronde 9 squash-gemerged (main ec9a03f)
-- [ ] Ronde 10: 6 uitgelichte begrippen Mensentaal als blokken
-      zoals andere pagina's; PR, Ben akkoord voor merge
+- [x] Ronde 10 squash-gemerged (main 5656864)
+- [ ] Ronde 11: 4 gereedschappen als aanklikbare blokken met
+      losse links erin; PR, Ben akkoord voor merge
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -187,4 +188,14 @@ Laatst bijgewerkt: 24 december 2026, ronde 10 mensentaal-blokken
   uitleg en "Meer uitleg ->", hover in band-accent.
 - Alleen index.html (render + CSS), geen contentwijziging.
   Termenindex onderaan ongemoeid.
+- Niet gemerged of geupload; wacht op Bens akkoord.
+
+## Ronde 11 — gereedschappen aanklikbaar (24 dec 2026)
+- De 4 gereedschappen op Assistent (n8n, Composio, Make.com,
+  Zapier) zijn nu blokken zoals de rest (desktop/tablet 2 naast
+  elkaar, mobiel 1 per rij) en als geheel aanklikbaar naar hun
+  toolpagina via stretched link op "Meer uitleg".
+- Links in de tekst (workflows, server, ...) en "Officiele
+  website" blijven los aanklikbaar via position+z-index boven
+  de stretched link. Alleen index.html.
 - Niet gemerged of geupload; wacht op Bens akkoord.

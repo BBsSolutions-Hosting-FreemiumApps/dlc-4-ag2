@@ -278,6 +278,30 @@ text-transform:uppercase;color:var(--band-accent)}
 .gloss__list a.term:hover{border-color:var(--band-accent)}
 .gloss__list a.term:hover h3{color:var(--band-accent)}
 @media (max-width:1024px){.gloss__list .term{padding:12px}}
+/* Ronde 11: gereedschappen als blokken, hele blok aanklikbaar
+   via stretched link op Meer uitleg; links in de tekst en naar
+   de officiele website blijven los aanklikbaar (z-index). */
+section[data-view="assistent"] .assist__tools{
+display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+gap:14px;border-top:0;list-style:none}
+section[data-view="assistent"] .assist__tools li.tool-card{
+position:relative;display:block;border:1px solid var(--band-line);
+border-radius:14px;padding:16px;min-width:0;overflow-wrap:anywhere}
+section[data-view="assistent"] .assist__tools li.tool-card:hover{
+border-color:var(--band-accent)}
+section[data-view="assistent"] .assist__tools li.tool-card:focus-within{
+border-color:var(--band-accent)}
+section[data-view="assistent"] .tool-card__main::after{
+content:"";position:absolute;inset:0;border-radius:14px}
+section[data-view="assistent"] .assist__tools li.tool-card a:not(.tool-card__main){
+position:relative;z-index:2}
+section[data-view="assistent"] .assist__tools h3{font-size:1.6rem;line-height:1.1}
+section[data-view="assistent"] .assist__tools p{font-size:.95rem;margin-top:8px}
+@media (max-width:1024px){
+section[data-view="assistent"] .assist__tools li.tool-card{padding:12px}}
+@media (max-width:640px){
+section[data-view="assistent"] .assist__tools{
+grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -435,10 +459,10 @@ return '<a class="assist__card rise" href="#voorbeeld-'+esc(e.slug)+'"><h3>'+esc
 }).join('') + '</div>'
 + '<p class="label" style="margin-bottom:14px">'+esc(H.assistentSection.toolsTitle)+'</p>'
 + '<ul class="assist__tools">' + C.assistantTools.slice().sort(byOrder).map(function(t){
-return '<li class="rise"><h3><a href="#tool-'+esc(t.slug)+'">'+esc(t.name)+'</a>'
+return '<li class="rise tool-card"><h3><a href="#tool-'+esc(t.slug)+'">'+esc(t.name)+'</a>'
 + '<small>'+esc(t.plainName)+'</small></h3>'
 + '<p>'+linkify(t.description, t.slug)+'</p>'
-+ '<p><a href="#tool-'+esc(t.slug)+'">Meer uitleg →</a> · '
++ '<p><a class="tool-card__main" href="#tool-'+esc(t.slug)+'">Meer uitleg →</a> · '
 + '<a href="'+esc(t.officialUrl)+'" target="_blank" rel="noopener noreferrer">Officiële website ↗</a></p></li>';
 }).join('') + '</ul>'
 + '<div class="assist__note rise">'+'<a class="logo-link" href="#contact" aria-label="Naar het contactformulier">'
