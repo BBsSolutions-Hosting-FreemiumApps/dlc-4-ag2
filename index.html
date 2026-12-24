@@ -261,6 +261,23 @@ margin-top:12px;font:500 var(--fs-xs)/1.6 var(--font-mono);
 letter-spacing:.1em;text-transform:uppercase;color:var(--band-accent)}
 section[data-view="tarief"] a.fare__row:hover{border-color:var(--band-accent)}
 section[data-view="tarief"] a.fare__row:hover h3{color:var(--band-accent)}
+/* Ronde 10: de 6 uitgelichte begrippen op Mensentaal als echte
+   blokken zoals op de andere pagina's, ook op mobiel: hele-blok
+   link, zichtbare band-rand, kop, uitleg en Meer uitleg. */
+.gloss__list .term{border:1px solid var(--band-line);border-radius:14px;
+padding:16px;min-width:0;overflow-wrap:anywhere}
+.gloss__list .term h3{font:400 1.6rem/1.1 var(--font-display);
+letter-spacing:-.02em;color:var(--band-fg)}
+.gloss__list .term small{display:block;margin-top:8px;
+font:500 var(--fs-xs)/1.4 var(--font-mono);letter-spacing:.12em;
+text-transform:uppercase;color:var(--band-accent)}
+.gloss__list .term p{font-size:.95rem;margin-top:8px;color:var(--band-muted)}
+.gloss__list .term .go{display:flex;align-items:center;gap:8px;margin-top:12px;
+font:500 var(--fs-xs)/1.6 var(--font-mono);letter-spacing:.1em;
+text-transform:uppercase;color:var(--band-accent)}
+.gloss__list a.term:hover{border-color:var(--band-accent)}
+.gloss__list a.term:hover h3{color:var(--band-accent)}
+@media (max-width:1024px){.gloss__list .term{padding:12px}}
 </style>
 </head>
 <body>
@@ -432,11 +449,12 @@ var gloss = '<section class="gloss view" id="mensentaal" data-view="mensentaal" 
 + '<div class="gloss__head"><span class="label">'+esc(H.mensentaalSection.eyebrow)+'</span>'
 + '<h2>'+headline(H.mensentaalSection.headline)+'</h2>'
 + '<p>'+linkify(H.mensentaalSection.intro)+'</p></div>'
-+ '<dl class="gloss__list">' + C.glossary.slice().sort(byOrder).slice(0,6).map(function(g){
-return '<div class="term rise" data-slug="'+esc(g.slug)+'">'
-+ '<dt><a href="#term-'+esc(g.slug)+'">'+esc(g.term)+'</a><small>'+esc(g.plainName)+'</small></dt>'
-+ '<dd><p>'+linkify(g.summary,'term-'+g.slug)+'</p><p>'+linkify(g.practicalNote,'term-'+g.slug)+'</p></dd></div>';
-}).join('') + '</dl>'
++ '<div class="gloss__list">' + C.glossary.slice().sort(byOrder).slice(0,6).map(function(g){
+return '<a class="term rise" data-slug="'+esc(g.slug)+'" href="#term-'+esc(g.slug)+'">'
++ '<h3>'+esc(g.term)+'</h3><small>'+esc(g.plainName)+'</small>'
++ '<p>'+esc(g.summary)+'</p>'
++ '<span class="go">Meer uitleg <i aria-hidden="true">→</i></span></a>';
+}).join('') + '</div>'
 + '<p class="label" style="margin:28px 0 12px">Alle termen, één voor één uitgelegd</p>'
 + '<ul class="stack__index">' + C.glossary.slice().sort(byOrder).map(function(g){
 return '<li><a href="#term-'+esc(g.slug)+'"><h3>'+esc(g.term)+'</h3>'

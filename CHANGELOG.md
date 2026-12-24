@@ -1,5 +1,12 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 10: mensentaal-begrippen als blokken
+- De 6 uitgelichte begrippen op Mensentaal zijn nu hele-blok
+  links met zichtbare rand, kop, uitleg en "Meer uitleg ->",
+  zoals de blokken op de andere pagina's, ook op mobiel.
+- Alleen index.html; termenindex ongemoeid.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 9: tariefblokken aanklikbaar
 - De 4 tariefblokken linken nu als geheel naar eigen
   tariefpagina's (#tarief-...) met uitleg in 3 blokken,
