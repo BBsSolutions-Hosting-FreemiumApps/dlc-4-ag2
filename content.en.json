@@ -13,14 +13,14 @@
         "href": "#werk"
       },
       {
-        "code": "02",
-        "label": "Assistant",
-        "href": "#assistent"
-      },
-      {
         "code": "03",
         "label": "Jargon",
         "href": "#mensentaal"
+      },
+      {
+        "code": "02",
+        "label": "Assistant",
+        "href": "#assistent"
       },
       {
         "code": "04",
@@ -180,7 +180,7 @@
       "intro": "From domain and DNS to your own VPS, GitHub, Cloudflare, WordPress or headless Astro with Payload CMS. Click any block for a clear explanation."
     },
     "mensentaalSection": {
-      "eyebrow": "03 · Jargon",
+      "eyebrow": "02 · Jargon",
       "headline": "Expensive words. Simple things.",
       "intro": "DIY, DNS, VPS, CMS, CRM and headless explained without jargon. Click any term for the full story."
     },
@@ -221,7 +221,7 @@
       ]
     },
     "assistentSection": {
-      "eyebrow": "02 · Personal assistant",
+      "eyebrow": "03 · Personal assistant",
       "headline": "An assistant that never sleeps. You stay in control.",
       "intro": "Automate recurring tasks without giving up control: capture inquiries, follow up on your calendar, prepare admin, or start your day with one summary.",
       "toolsTitle": "Tools we use for this",

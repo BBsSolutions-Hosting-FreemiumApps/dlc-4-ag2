@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 23 contact formulier halverwege
+Laatst bijgewerkt: 24 december 2026, ronde 24 menu 02 Jargon 03 Assistent
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -74,7 +74,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 23 contact formulier halverwege
 - [x] Ronde 20 squash-gemerged (main e06423f)
 - [x] Ronde 21 squash-gemerged (main b7046b7)
 - [x] Ronde 22 squash-gemerged (main f8c3691)
-- [ ] Ronde 23: contact formulier halverwege; PR, Ben akkoord
+- [x] Ronde 23 squash-gemerged (main da54d5e)
+- [ ] Ronde 24: menu 02 Jargon, 03 Assistent; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -303,4 +304,9 @@ Laatst bijgewerkt: 24 december 2026, ronde 23 contact formulier halverwege
   teveel witruimte links ervan.
 - Desktop: tekst links 5 kolommen, feiten+formulier vanaf
   kolom 6 (midden) tot rechts. Tablet/mobiel ongewijzigd.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 24 — menu omgewisseld (24 dec 2026)
+- Ben: 02 Assistent wordt 03, 03 Jargon wordt 02.
+- Menuvolgorde en paginalabels omgewisseld, links gelijk.
 - Niet gemerged of geupload; wacht op akkoord.
