@@ -801,28 +801,92 @@
       "stepNumber": 1,
       "title": "20-minute intake",
       "badge": "Step 01 · Free",
-      "description": "What do you want to build, what do you already have, and where are you stuck?"
+      "description": "What do you want to build, what do you already have, and where are you stuck?",
+      "slug": "gratis-intake",
+      "detailIntro": "What do you want to build, what do you already have, and where are you stuck?",
+      "detailBlocks": [
+        {
+          "title": "What we discuss",
+          "text": "What do you want to build, what accounts and tools do you already have, and where are you stuck? We look at your real situation, not a standard package."
+        },
+        {
+          "title": "What you get",
+          "text": "After twenty minutes you know exactly what the first logical job is and roughly how much time it takes. If it does not fit, you will hear that honestly too."
+        },
+        {
+          "title": "What you need",
+          "text": "Just your question and twenty minutes. The intake is free and commits you to nothing; you book it through the contact form."
+        }
+      ]
     },
     {
       "order": 2,
       "stepNumber": 2,
       "title": "Build together",
       "badge": "Step 02 · Live 1-on-1",
-      "description": "We share screens and work directly on your own accounts. You click; I explain why."
+      "description": "We share screens and work directly on your own accounts. You click; I explain why.",
+      "slug": "samen-doen",
+      "detailIntro": "We share screens and work directly on your own accounts. You click; I explain why.",
+      "detailBlocks": [
+        {
+          "title": "How it works",
+          "text": "You share your screen and stay in the driver seat, on your own accounts. I watch along and explain where to click and, above all, why things work the way they do."
+        },
+        {
+          "title": "What you get",
+          "text": "You do not just build something that works, you understand how it fits together. That lets you adjust small things yourself later."
+        },
+        {
+          "title": "What you need",
+          "text": "A computer or tablet with internet and the logins of your own accounts. Those stay yours; I work with you, not instead of you."
+        }
+      ]
     },
     {
       "order": 3,
       "stepNumber": 3,
       "title": "Written checklist",
       "badge": "Step 03 · Clarity",
-      "description": "Afterwards you get a clear checklist of what is done and what the next steps are."
+      "description": "Afterwards you get a clear checklist of what is done and what the next steps are.",
+      "slug": "checklist",
+      "detailIntro": "Afterwards you get a clear checklist of what is done and what the next steps are.",
+      "detailBlocks": [
+        {
+          "title": "What you receive",
+          "text": "Afterwards you get a short written list of what is done, what is still to do and in which order. No thick report, just a list you can actually continue with."
+        },
+        {
+          "title": "What you get",
+          "text": "You will not stay stuck for weeks in \"almost there\". You see in black and white where you stand and what the next step is."
+        },
+        {
+          "title": "What you need",
+          "text": "Nothing extra. The checklist is part of the session and it is yours, even if you continue on your own afterwards."
+        }
+      ]
     },
     {
       "order": 4,
       "stepNumber": 4,
       "title": "Keep going yourself",
       "badge": "Step 04 · Independent",
-      "description": "Accounts, code and knowledge stay with you. No mandatory subscription."
+      "description": "Accounts, code and knowledge stay with you. No mandatory subscription.",
+      "slug": "zelf-door",
+      "detailIntro": "Accounts, code and knowledge stay with you. No mandatory subscription.",
+      "detailBlocks": [
+        {
+          "title": "What stays yours",
+          "text": "Accounts, code and knowledge stay with you. Everything is in your name and your environment, not in a system only I can access."
+        },
+        {
+          "title": "What you get",
+          "text": "If you do run into something later, you know exactly where to look and what to ask. No mandatory subscriptions to keep going."
+        },
+        {
+          "title": "If you want help",
+          "text": "If you cannot solve it yourself, you simply book a new session. We pick up where you left off, with your checklist at hand."
+        }
+      ]
     }
   ],
   "pricingTiers": [

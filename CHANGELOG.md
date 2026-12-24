@@ -1,5 +1,14 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 8: aanpak-stappen aanklikbaar
+- De 4 stappen op Aanpak linken nu als geheel naar eigen
+  stappagina's (#stap-...) met uitleg in 3 blokken, teruglink,
+  volgende-stap-link en intake-knop; zelfde blokuitstraling op
+  mobiel, tablet en desktop.
+- slug/detailIntro/detailBlocks toegevoegd aan processSteps in
+  content.json en content.en.json.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 7: assistent-voorbeeldblokken aanklikbaar
 - De 4 blokken op Assistent linken nu als geheel naar eigen
   voorbeeldpagina's (#voorbeeld-...) met uitleg in 3 blokken,
