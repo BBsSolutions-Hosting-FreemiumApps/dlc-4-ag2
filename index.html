@@ -392,6 +392,18 @@ margin-left:auto;margin-right:auto;max-width:56ch}
 /* Ronde 26: meer regelruimte in tweede kopzin. */
 .sec__head h2 em,.gloss__head h2 em,.route__head h2 em,.contact h2 em{
 line-height:1.12}
+/* Ronde 27: Aanpak zoals Tarief: titel gecentreerd, 4 blokken op rij. */
+section[data-view="aanpak"] .route__head{
+grid-column:1/-1;text-align:center;justify-items:center;position:static}
+section[data-view="aanpak"] .route__head .label,
+section[data-view="aanpak"] .route__head h2,
+section[data-view="aanpak"] .route__head p{
+text-align:center}
+section[data-view="aanpak"] .route__head p{
+margin-left:auto;margin-right:auto;max-width:56ch}
+@media (min-width:981px){
+section[data-view="aanpak"] .route__list{
+grid-column:1/-1;grid-template-columns:repeat(4,minmax(0,1fr))}}
 </style>
 </head>
 <body>
