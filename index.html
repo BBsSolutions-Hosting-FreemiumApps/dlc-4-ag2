@@ -339,6 +339,16 @@ section[data-view="assistent"]>.label,
 section[data-view="assistent"] .assist__tools,
 section[data-view="assistent"] .assist__note{
 grid-column:5/-1;min-width:0}}
+/* Ronde 16: Tarief 4 blokken naast elkaar op elke desktop/laptop.
+   Daarvoor volle breedte onder de kop; kop niet sticky op deze
+   pagina, anders overlapt hij het eerste blok bij scrollen.
+   Tablet 2, mobiel 1 blijft. */
+@media (min-width:981px){
+section[data-view="tarief"] .sec__head{
+grid-column:1/span 8;position:static}
+section[data-view="tarief"] .fare{
+grid-column:1/-1;grid-template-columns:repeat(4,minmax(0,1fr))}
+section[data-view="tarief"] .fare__note{grid-column:1/-1}}
 </style>
 </head>
 <body>

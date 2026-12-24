@@ -1,5 +1,11 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 16: tarief 4 naast elkaar
+- De 4 tariefblokken staan op desktop/laptop naast elkaar
+  over de volle breedte onder de kop.
+- Alleen index.html.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 15: assistent-gereedschappen rechts
 - Label, gereedschappen en note op Assistent rechts onder de
   voorbeeldblokken, niet meer door de sticky kop heen.
