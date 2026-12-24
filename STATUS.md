@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 48 header alle formaten
+Laatst bijgewerkt: 24 december 2026, ronde 49 menu groter gecentreerd
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -490,4 +490,10 @@ Laatst bijgewerkt: 24 december 2026, ronde 48 header alle formaten
 - 3 kolommen overal, nav alleen via hamburger, Home onderin.
 - Bovenaan logo+hamburger menu; gescrold logo Contact.
 - Getest 4 viewports: 48 checks pass.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 49 — menu groter gecentreerd (25 dec 2026)
+- Menu breder, teksten gecentreerd en groter.
+- 02 Jargon sub onder 01, 05 Tarief sub onder 04.
+- Getest desktop+mobiel: pass.
 - Niet gemerged of geupload; wacht op akkoord.
