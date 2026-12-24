@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 35 korte pagina's scrollbaar tot footer
+Laatst bijgewerkt: 24 december 2026, ronde 36 logo-klik op scrollpositie
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -86,7 +86,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 35 korte pagina's scrollbaar tot foot
 - [x] Ronde 32 squash-gemerged (main bb755b9)
 - [x] Ronde 33 squash-gemerged (main 5d9ce61)
 - [x] Ronde 34 squash-gemerged (main a5a3c88)
-- [ ] Ronde 35: korte pagina's scrollbaar tot footer; PR, Ben akkoord
+- [x] Ronde 35 squash-gemerged (main 6440591)
+- [ ] Ronde 36: logo-klik op scrollpositie; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -392,4 +393,16 @@ Laatst bijgewerkt: 24 december 2026, ronde 35 korte pagina's scrollbaar tot foot
   zodat scrollen bij de zichtbare footer uitkomt;
   bovenin blijft footer verborgen.
 - Elke view minimaal schermhoogte + 150px.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 36 — logo-klik op scrollpositie (24 dec 2026)
+- Ben: kop-zichtbaarheid werkt niet bij sticky kop
+  (Assistent/Jargon desktop) en korte pagina's
+  (Contact desktop/tablet, Home mobiel).
+- Nu echte scrollTop van #app: gescrold = terug
+  naar boven op zelfde pagina; bovenaan normale
+  actie (Home->Contact, 1e bezoek->Home,
+  vanaf 2e bezoek->Contact, dagreset).
+- href/aria-label dynamisch; hamburger, rasters,
+  inhoud en routes ongemoeid.
 - Niet gemerged of geupload; wacht op akkoord.

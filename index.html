@@ -918,16 +918,11 @@ return rec.count;
 })();
 var dlcBrand=document.getElementById('brand');
 var dlcApp=document.getElementById('app');
+/* Ronde 36: echte scrollpositie, niet kop-zichtbaarheid.
+   Sticky koppen (Assistent/Jargon) en korte pagina's
+   (Contact, Home mobiel) werken zo ook. */
 function dlcPastTop(){
-var name=(location.hash||'').replace('#','')||'top';
-var view=document.querySelector('[data-view="'+name+'"]');
-if(!view || view.hidden) return dlcApp.scrollTop>320;
-var head = name==='top' ? view
-: view.querySelector('.sec__head,.gloss__head,.route__head,.contact__left');
-if(!head) return dlcApp.scrollTop>320;
-var header=document.querySelector('.top');
-var limit=(header?header.getBoundingClientRect().bottom:62)+8;
-return head.getBoundingClientRect().bottom<=limit;
+return dlcApp.scrollTop>4;
 }
 function dlcLogoAction(){
 var name=(location.hash||'').replace('#','')||'top';
