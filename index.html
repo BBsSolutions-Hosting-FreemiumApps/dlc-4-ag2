@@ -98,6 +98,11 @@ main{overflow-x:hidden}
 /* Placeholders expliciet op muted met volle dekking: standaard-
    placeholdergrijs haalde in Grijs maar 1,23:1. */
 .cform input::placeholder,.cform textarea::placeholder{color:var(--muted);opacity:1}
+/* Ronde 4: omschrijvingen en label in de mensentaal-index staan op het
+   bandvlak, dus band-muted in plaats van muted (Licht: 2,55:1 -> 6,82:1).
+   Alleen binnen .gloss: op de Stack-pagina blijft muted op de lichte
+   achtergrond juist goed. */
+.gloss .stack__index p,.gloss__in>.label{color:var(--band-muted)}
 </style>
 </head>
 <body>
@@ -445,14 +450,14 @@ fitView(document.querySelector('[data-view="'+name+'"]'));
 
 /* Pagina passend schalen vanaf tablet/desktop, alleen voor korte
    pagina's. Op mobiel (<768px) uit en lange pagina's (werk,
-   mensentaal, stack) schalen nooit: die scrollen normaal verticaal
+   mensentaal, stack, contact, tarief) schalen nooit: die scrollen normaal verticaal
    op leesbare tekstgrootte, ook op tablet en desktop. Schalen maakte
    daar tekst 6-9px en gaf horizontale overflow. */
 function fitView(view){
 if(!view) return;
 view.style.transform = ''; view.style.width = ''; view.style.height = ''; view.style.marginBottom = '';
 view.querySelectorAll('.rise').forEach(function(el){ el.classList.add('is-in'); });
-if(window.innerWidth < 768 || ['top','werk','mensentaal','stack'].indexOf(view.dataset.view) >= 0) return;
+if(window.innerWidth < 768 || ['top','werk','mensentaal','stack','contact','tarief'].indexOf(view.dataset.view) >= 0) return;
 var main = document.getElementById('app');
 var avail = main.clientHeight - 8;
 var natural = view.scrollHeight;

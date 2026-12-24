@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 3 mobiel/tablet/contrast
+Laatst bijgewerkt: 24 december 2026, ronde 4 restpunten contrast/contact
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -53,9 +53,9 @@ Laatst bijgewerkt: 24 december 2026, ronde 3 mobiel/tablet/contrast
 - [x] Ronde 2 hero NL squash-gemerged (main 57adcac), live op
       GitHub Pages desktop gecontroleerd pass; Cloudflare-upload
       wacht nog op Bens aparte go
-- [ ] Ronde 3 (mobiel mensentaal, lange pagina's niet schalen,
-      contrast Grijs): PR klaarzetten, Ben checkt in echte Chrome
-      voor zijn Cloudflare-go
+- [x] Ronde 3 squash-gemerged (main edfaf29)
+- [ ] Ronde 4 restpunten: mensentaal-index band-muted, contact en
+      tarief niet schalen; Ben checkt in Chrome voor Cloudflare-go
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -87,3 +87,15 @@ Laatst bijgewerkt: 24 december 2026, ronde 3 mobiel/tablet/contrast
   met opacity 1.
 - Nog niet geupload naar Cloudflare; eerst Bens Chrome-check na
   merge, upload alleen op zijn aparte go.
+
+## Ronde 4 — twee restpunten (24 dec 2026)
+- Mensentaal-index omschrijvingen + label in Licht 2,55:1
+  (--muted op donker bandvlak) -> --band-muted, alleen binnen
+  .gloss zodat Stack-pagina muted houdt. Licht nu 6,82:1,
+  andere thema's 5,92-7,46:1.
+- Contact horizontale overflow tablet/desktop (scrollWidth
+  1.033/1.704px) door fitView-schaling; tarief-intro desktop
+  schaalde naar 10,46px. Contact en tarief schalen nu ook nooit
+  meer: normaal scrollen. Alleen assistent, aanpak en detail-
+  pagina's houden de korte-pagina-fit.
+- Niet geupload naar Cloudflare; wacht op Bens go na Chrome-check.
