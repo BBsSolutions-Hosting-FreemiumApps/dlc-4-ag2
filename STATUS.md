@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 9 tariefblokken aanklikbaar
+Laatst bijgewerkt: 24 december 2026, ronde 10 mensentaal-blokken
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -59,8 +59,9 @@ Laatst bijgewerkt: 24 december 2026, ronde 9 tariefblokken aanklikbaar
 - [x] Ronde 6 squash-gemerged (main dee2837)
 - [x] Ronde 7 squash-gemerged (main 6b25de6)
 - [x] Ronde 8 squash-gemerged (main 638ca6a)
-- [ ] Ronde 9: 4 tariefblokken aanklikbaar naar eigen
-      tariefpagina's; PR, Ben akkoord voor merge/Cloudflare
+- [x] Ronde 9 squash-gemerged (main ec9a03f)
+- [ ] Ronde 10: 6 uitgelichte begrippen Mensentaal als blokken
+      zoals andere pagina's; PR, Ben akkoord voor merge
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -176,4 +177,14 @@ Laatst bijgewerkt: 24 december 2026, ronde 9 tariefblokken aanklikbaar
 - detailIntro/detailBlocks aan pricingTiers in beide JSON's
   (NL+EN); lege EN-highlights meteen gevuld met vertaling.
   llms.txt opnieuw genereren geeft geen verschil.
+- Niet gemerged of geupload; wacht op Bens akkoord.
+
+## Ronde 10 — mensentaal-begrippen als blokken (24 dec 2026)
+- De 6 uitgelichte begrippen bovenaan Mensentaal zijn nu echte
+  blokken zoals op Werk/Assistent/Aanpak/Tarief, ook op mobiel
+  (1 per rij): hele-blok link naar de termpagina, zichtbare
+  band-rand (was faint --line), kop 1,6rem, plainName-label,
+  uitleg en "Meer uitleg ->", hover in band-accent.
+- Alleen index.html (render + CSS), geen contentwijziging.
+  Termenindex onderaan ongemoeid.
 - Niet gemerged of geupload; wacht op Bens akkoord.
