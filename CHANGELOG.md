@@ -1,5 +1,14 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 7: assistent-voorbeeldblokken aanklikbaar
+- De 4 blokken op Assistent linken nu als geheel naar eigen
+  voorbeeldpagina's (#voorbeeld-...) met uitleg in 3 blokken,
+  teruglink naar Assistent en intake-knop, in de bestaande
+  detailpagina-opzet.
+- slug/detailIntro/detailBlocks toegevoegd aan assistantExamples
+  in content.json en content.en.json.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 6: blokkenraster zoals Mensentaal-top
 - Werk (6), Assistent (4 voorbeelden), Aanpak (4 genummerde
   stappen) en Tarief (4, prijs en uitleg per blok) in hetzelfde

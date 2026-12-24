@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 6 blokkenraster hoofdpagina's
+Laatst bijgewerkt: 24 december 2026, ronde 7 assistentblokken aanklikbaar
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -56,8 +56,9 @@ Laatst bijgewerkt: 24 december 2026, ronde 6 blokkenraster hoofdpagina's
 - [x] Ronde 3 squash-gemerged (main edfaf29)
 - [x] Ronde 4 squash-gemerged (main a641c5d)
 - [x] Ronde 5 squash-gemerged (main 0d0c07d)
-- [ ] Ronde 6: blokkenraster zoals mensentaal-top op 01/02/04/05;
-      PR zonder merge, Ben akkoord + Chrome-check voor Cloudflare-go
+- [x] Ronde 6 squash-gemerged (main dee2837)
+- [ ] Ronde 7: 4 assistent-voorbeeldblokken aanklikbaar naar eigen
+      voorbeeldpagina's; PR, Ben akkoord voor merge/Cloudflare
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -134,3 +135,18 @@ Laatst bijgewerkt: 24 december 2026, ronde 6 blokkenraster hoofdpagina's
   en Contact ongemoeid, kleuren/achtergrond ronde 5 behouden.
 - Alleen CSS in index.html. Niet gemerged of geupload; wacht op
   Bens akkoord en Chrome-check 1440x900/820x1180/375x667.
+
+## Ronde 7 — assistentblokken aanklikbaar (24 dec 2026)
+- De 4 voorbeeldblokken op Assistent zijn nu hele-blok links
+  (met "Meer uitleg ->") naar nieuwe detailpagina's
+  #voorbeeld-aanvragen-opvangen, #voorbeeld-agenda-en-opvolging,
+  #voorbeeld-administratie-klaarzetten en
+  #voorbeeld-dagstart-in-een-bericht, in dezelfde detailopzet
+  als dienstpagina's: kop, intro, 3 blokken (wat er gebeurt /
+  jij houdt de regie / wat je nodig hebt), logo, teruglink en
+  intake-knop. Routes in VIEWS opgenomen.
+- Content: slug/detailIntro/detailBlocks toegevoegd aan
+  assistantExamples in content.json en content.en.json (EN nog
+  Nederlands, zoals de voorbeelden al waren; EN afmaken blijft
+  aparte ronde). llms.txt opnieuw genereren geeft geen verschil.
+- Niet gemerged of geupload; wacht op Bens akkoord.

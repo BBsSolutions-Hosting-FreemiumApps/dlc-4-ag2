@@ -915,22 +915,86 @@
     {
       "order": 1,
       "title": "Aanvragen opvangen",
-      "description": "Een formulier of e-mail komt binnen. Je assistent maakt er een nette samenvatting en een conceptantwoord van. Jij leest, past aan en verstuurt."
+      "description": "Een formulier of e-mail komt binnen. Je assistent maakt er een nette samenvatting en een conceptantwoord van. Jij leest, past aan en verstuurt.",
+      "slug": "aanvragen-opvangen",
+      "detailIntro": "Een formulier of e-mail komt binnen. Je assistent maakt er een nette samenvatting en een conceptantwoord van. Jij leest, past aan en verstuurt.",
+      "detailBlocks": [
+        {
+          "title": "Wat er gebeurt",
+          "text": "Komt er een formulier of e-mail binnen, dan zet je assistent de aanvraag netjes op een rij: wie het is, wat diegene wil en wat er nog ontbreekt. Daarbij komt een conceptantwoord in jouw toon."
+        },
+        {
+          "title": "Jij houdt de regie",
+          "text": "Er gaat niets vanzelf de deur uit. Jij leest het concept, past aan wat nodig is en verstuurt zelf. Zo blijft het jouw antwoord, alleen zonder het uitzoekwerk vooraf."
+        },
+        {
+          "title": "Wat je nodig hebt",
+          "text": "Een formulier of mailbox waar aanvragen binnenkomen, plus een koppeling met n8n, Make.com of Zapier. In de intake kijken we wat je al hebt en wat de kortste route is."
+        }
+      ]
     },
     {
       "order": 2,
       "title": "Agenda en opvolging",
-      "description": "Afspraken klaarzetten, herinneringen sturen en een seintje geven als iemand nog niet heeft gereageerd. Niets valt meer tussen wal en schip."
+      "description": "Afspraken klaarzetten, herinneringen sturen en een seintje geven als iemand nog niet heeft gereageerd. Niets valt meer tussen wal en schip.",
+      "slug": "agenda-en-opvolging",
+      "detailIntro": "Afspraken klaarzetten, herinneringen sturen en een seintje geven als iemand nog niet heeft gereageerd. Niets valt meer tussen wal en schip.",
+      "detailBlocks": [
+        {
+          "title": "Wat er gebeurt",
+          "text": "Je assistent zet afspraken klaar, stuurt herinneringen en geeft een seintje als iemand nog niet heeft gereageerd op je bericht of offerte."
+        },
+        {
+          "title": "Jij houdt de regie",
+          "text": "Jij bepaalt wie wat krijgt en wanneer. De assistent bewaakt alleen de opvolging, zodat er niets blijft liggen omdat je het druk had."
+        },
+        {
+          "title": "Wat je nodig hebt",
+          "text": "Een agenda en mailbox die gekoppeld kunnen worden, bijvoorbeeld via n8n of Composio. We beginnen klein: eerst één soort afspraak of opvolging goed inrichten."
+        }
+      ]
     },
     {
       "order": 3,
       "title": "Administratie klaarzetten",
-      "description": "Klantgegevens bijwerken in je adresboek of CRM, factuurgegevens verzamelen en documenten op de juiste plek zetten."
+      "description": "Klantgegevens bijwerken in je adresboek of CRM, factuurgegevens verzamelen en documenten op de juiste plek zetten.",
+      "slug": "administratie-klaarzetten",
+      "detailIntro": "Klantgegevens bijwerken in je adresboek of CRM, factuurgegevens verzamelen en documenten op de juiste plek zetten.",
+      "detailBlocks": [
+        {
+          "title": "Wat er gebeurt",
+          "text": "Klantgegevens worden bijgewerkt in je adresboek of CRM, factuurgegevens verzameld en documenten op de juiste plek gezet, in plaats van verspreid over downloads en mailboxen."
+        },
+        {
+          "title": "Jij houdt de regie",
+          "text": "Jij controleert en keurt goed voordat er iets definitief wordt vastgelegd of verstuurd. De assistent doet het verzamel- en sorteerwerk."
+        },
+        {
+          "title": "Wat je nodig hebt",
+          "text": "De plekken waar je gegevens nu staan: mailbox, adresboek of CRM en een vaste mappenstructuur. Met n8n of Make.com verbinden we die aan elkaar."
+        }
+      ]
     },
     {
       "order": 4,
       "title": "Dagstart in één bericht",
-      "description": "Elke ochtend één kort overzicht: belangrijke mail, je agenda en wat er nog openstaat. Zo begin je met overzicht in plaats van zoekwerk."
+      "description": "Elke ochtend één kort overzicht: belangrijke mail, je agenda en wat er nog openstaat. Zo begin je met overzicht in plaats van zoekwerk.",
+      "slug": "dagstart-in-een-bericht",
+      "detailIntro": "Elke ochtend één kort overzicht: belangrijke mail, je agenda en wat er nog openstaat. Zo begin je met overzicht in plaats van zoekwerk.",
+      "detailBlocks": [
+        {
+          "title": "Wat er gebeurt",
+          "text": "Elke ochtend krijg je één kort overzicht: de belangrijke mail, je agenda van vandaag en wat er nog openstaat aan opvolging."
+        },
+        {
+          "title": "Jij houdt de regie",
+          "text": "Jij kiest wat er in het overzicht komt en waar je het leest. Het is een startpunt voor je dag, geen extra inbox die je moet bijhouden."
+        },
+        {
+          "title": "Wat je nodig hebt",
+          "text": "Toegang tot je mailbox en agenda voor de koppeling, bijvoorbeeld via n8n of Composio. In de intake bepalen we samen wat er wel en niet in je dagstart hoort."
+        }
+      ]
     }
   ],
   "assistantTools": [

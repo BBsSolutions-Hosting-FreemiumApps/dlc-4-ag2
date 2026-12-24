@@ -234,6 +234,11 @@ grid-template-columns:repeat(2,minmax(0,1fr))}}
 section[data-view="werk"] .werk,section[data-view="assistent"] .assist__grid,
 section[data-view="aanpak"] .route__list,section[data-view="tarief"] .fare{
 grid-template-columns:minmax(0,1fr)}}
+section[data-view="assistent"] .assist__card .go{display:flex;align-items:center;gap:8px;
+margin-top:12px;font:500 var(--fs-xs)/1.6 var(--font-mono);
+letter-spacing:.1em;text-transform:uppercase;color:var(--band-accent)}
+section[data-view="assistent"] a.assist__card:hover{border-color:var(--band-accent)}
+section[data-view="assistent"] a.assist__card:hover h3{color:var(--band-accent)}
 </style>
 </head>
 <body>
@@ -387,7 +392,7 @@ var assistent = '<section class="sec view" id="assistent" data-view="assistent" 
 + '<h2>'+headline(H.assistentSection.headline)+'</h2>'
 + '<p class="sec__intro rise">'+linkify(H.assistentSection.intro)+'</p></div>'
 + '<div class="assist__grid">' + C.assistantExamples.slice().sort(byOrder).map(function(e){
-return '<div class="assist__card rise"><h3>'+esc(e.title)+'</h3><p>'+linkify(e.description)+'</p></div>';
+return '<a class="assist__card rise" href="#voorbeeld-'+esc(e.slug)+'"><h3>'+esc(e.title)+'</h3><p>'+esc(e.description)+'</p><span class="go">Meer uitleg <i aria-hidden="true">→</i></span></a>';
 }).join('') + '</div>'
 + '<p class="label" style="margin-bottom:14px">'+esc(H.assistentSection.toolsTitle)+'</p>'
 + '<ul class="assist__tools">' + C.assistantTools.slice().sort(byOrder).map(function(t){
@@ -502,6 +507,23 @@ return '<div class="assist__card rise"><h3>'+esc(b.title)+'</h3><p>'+linkify(b.t
 + '<span aria-hidden="true">→</span></a></div>'
 + '</section>';
 }).join('');
+var voorbeeldViews = C.assistantExamples.slice().sort(byOrder).map(function(e){
+return '<section class="sec view" id="voorbeeld-'+esc(e.slug)+'" data-view="voorbeeld-'+esc(e.slug)+'" hidden>'
++ '<div class="sec__head"><span class="label">02 · Assistent · Voorbeeld</span>'
++ '<h2>'+headline(e.title+'.')+'</h2>'
++ '<p class="sec__intro rise">'+linkify(e.detailIntro)+'</p></div>'
++ '<div class="assist__grid">'
++ e.detailBlocks.map(function(b){
+return '<div class="assist__card rise"><h3>'+esc(b.title)+'</h3><p>'+linkify(b.text)+'</p></div>';
+}).join('')
++ '</div>'
++ '<div class="assist__note rise">'+'<a class="logo-link" href="#contact" aria-label="Naar het contactformulier">'
++ '<svg class="logo2" role="img" aria-label="datalabcoach logo"><use href="#logo-plain"/></svg></a>'
++ '<p>Terug naar <a href="#assistent">alle vier de voorbeelden</a> of bekijk de <a href="#stack">hele stack</a>.</p>'
++ '<a class="btn btn--solid" href="#contact">Plan gratis intake (20 min) '
++ '<span aria-hidden="true">→</span></a></div>'
++ '</section>';
+}).join('');
 var emailHtml = esc(S.email).replace('@','<i>@</i>');
 
 var termViews = (C.glossary||[]).slice().sort(byOrder).map(function(g){
@@ -545,7 +567,7 @@ return '<li>'+esc(f.label)+' <span>'+esc(f.value)+'</span></li>';}).join('')
 + '<a class="btn" href="'+esc(S.mailtoHref)+'">'+esc(H.contactSection.ctaLabel)
 + ' <span aria-hidden="true">→</span></a></div>'
 + '</div></section>';
-document.getElementById('app').innerHTML = hero + werk + assistent + gloss + aanpak + tarief + contact + stack + toolViews + dienstViews + termViews;
+document.getElementById('app').innerHTML = hero + werk + assistent + gloss + aanpak + tarief + contact + stack + toolViews + dienstViews + termViews + voorbeeldViews;
 var cf = document.getElementById('contactForm');
 if(cf) cf.addEventListener('submit', function(ev){
 ev.preventDefault();
@@ -560,7 +582,8 @@ location.href = 'mailto:' + S.email + '?subject='
 var VIEWS = ['top','werk','assistent','mensentaal','aanpak','tarief','contact','stack']
 .concat(C.stackTools.map(function(t){ return 'tool-'+t.slug; }))
 .concat(C.services.map(function(s){ return 'dienst-'+s.slug; }))
-.concat((C.glossary||[]).map(function(g){ return 'term-'+g.slug; }));
+.concat((C.glossary||[]).map(function(g){ return 'term-'+g.slug; }))
+.concat(C.assistantExamples.map(function(e){ return 'voorbeeld-'+e.slug; }));
 function showView(){
 var name = (location.hash||'').replace('#','') || 'top';
 if(VIEWS.indexOf(name)<0) name = 'top';
