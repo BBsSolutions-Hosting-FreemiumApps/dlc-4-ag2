@@ -589,6 +589,20 @@ body.nav-open .nav a.nav__sub .n{color:var(--muted)}
 @media (max-width:768px){
 body.nav-open .nav a{font-size:1.18rem;padding:14px 2px}
 body.nav-open .nav a.nav__sub{font-size:.95rem}}
+/* Ronde 51: MEER UITLEG onderaan gelijk in alle kaarten. */
+section[data-view="werk"] .werk a,
+section[data-view="aanpak"] .route__list a,
+section[data-view="tarief"] a.fare__row,
+section[data-view="assistent"] a.assist__card,
+.gloss__list a.term{display:flex!important;flex-direction:column;height:100%}
+section[data-view="werk"] .werk{align-items:stretch}
+section[data-view="werk"] .werk li{display:flex}
+section[data-view="werk"] .werk a{flex:1}
+section[data-view="werk"] .werk .go,
+section[data-view="aanpak"] .route__list .go,
+section[data-view="tarief"] .fare__row .go,
+section[data-view="assistent"] .assist__card .go,
+.gloss__list .term .go{margin-top:auto!important;padding-top:12px}
 </style>
 </head>
 <body>
