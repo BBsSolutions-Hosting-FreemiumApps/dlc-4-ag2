@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — ronde 52: DE/FR/ES versies
+- Duitse, Franse en Spaanse versie in de taalswitch.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 25 dec 2026 — ronde 51: meer-uitleg gelijk
 - MEER UITLEG staat onderaan op gelijke hoogte.
 - Niet gemerged, niet geupload naar Cloudflare.

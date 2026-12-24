@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 51 meer-uitleg gelijk
+Laatst bijgewerkt: 24 december 2026, ronde 52 DE/FR/ES versies
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -507,4 +507,11 @@ Laatst bijgewerkt: 24 december 2026, ronde 51 meer-uitleg gelijk
 ## Ronde 51 — meer-uitleg gelijk (25 dec 2026)
 - MEER UITLEG onderaan gelijk in alle kaarten.
 - Getest 5 pagina's desktop: go-bottoms per rij gelijk.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 52 — DE/FR/ES (25 dec 2026)
+- content.de/fr/es.json volledig vertaald, UI-teksten mee.
+- Taalswitch NL/EN/DE/FR/ES met vlaggen, onthouden.
+- Deploy neemt 3 nieuwe JSON's mee.
+- Getest 3 talen desktop: pass, prijzen exact.
 - Niet gemerged of geupload; wacht op akkoord.

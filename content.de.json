@@ -1,0 +1,2149 @@
+{
+  "siteSettings": {
+    "brandName": "datalab*coach",
+    "domain": "datalabcoach.nl",
+    "email": "info@datalabcoach.nl",
+    "mailtoHref": "mailto:info@datalabcoach.nl?subject=Free%20intake%20datalabcoach&body=Hi%2C%0A%0AWhat%20I%20want%20to%20build%3A%20%0AWhere%20I%20am%20stuck%3A%20",
+    "footerTagline": "Deine digitale Werkstatt — bau es selbst, mit Rückendeckung.",
+    "copyright": "© 2026 datalabcoach.nl",
+    "navigation": [
+      {
+        "code": "01",
+        "label": "Lektionen",
+        "href": "#werk"
+      },
+      {
+        "code": "02",
+        "label": "Jargon",
+        "href": "#mensentaal"
+      },
+      {
+        "code": "03",
+        "label": "Assistent",
+        "href": "#assistent"
+      },
+      {
+        "code": "04",
+        "label": "Vorgehensweise",
+        "href": "#aanpak"
+      },
+      {
+        "code": "05",
+        "label": "Preise",
+        "href": "#tarief"
+      },
+      {
+        "code": "06",
+        "label": "Kontakt",
+        "href": "#contact"
+      }
+    ],
+    "marquee": [
+      {
+        "label": "Selbst bauen",
+        "href": "#werk"
+      },
+      {
+        "label": "1-zu-1-Hilfe",
+        "href": "#aanpak"
+      },
+      {
+        "label": "Persönlicher Assistent",
+        "href": "#assistent"
+      },
+      {
+        "label": "n8n",
+        "href": "#tool-n8n"
+      },
+      {
+        "label": "Composio",
+        "href": "#tool-composio"
+      },
+      {
+        "label": "Make.com",
+        "href": "#tool-make"
+      },
+      {
+        "label": "Zapier",
+        "href": "#tool-zapier"
+      },
+      {
+        "label": "Domain & DNS",
+        "href": "#tool-cloudflare"
+      },
+      {
+        "label": "VPS",
+        "href": "#tool-netcup-vps"
+      },
+      {
+        "label": "Cloudflare",
+        "href": "#tool-cloudflare"
+      },
+      {
+        "label": "GitHub",
+        "href": "#tool-github"
+      },
+      {
+        "label": "WordPress",
+        "href": "#tool-wordpress"
+      },
+      {
+        "label": "Crocoblock",
+        "href": "#tool-crocoblock"
+      },
+      {
+        "label": "Divi & Astra",
+        "href": "#tool-divi"
+      },
+      {
+        "label": "Payload CMS",
+        "href": "#tool-payload-cms"
+      },
+      {
+        "label": "Headless Astro",
+        "href": "#tool-astro"
+      },
+      {
+        "label": "CRM",
+        "href": "#stack"
+      },
+      {
+        "label": "Lumo AI",
+        "href": "#tool-lumo"
+      },
+      {
+        "label": "Coolify",
+        "href": "#tool-coolify"
+      },
+      {
+        "label": "Figma",
+        "href": "#tool-figma"
+      },
+      {
+        "label": "Proton Drive",
+        "href": "#tool-proton-drive"
+      },
+      {
+        "label": "Obsidian",
+        "href": "#tool-obsidian"
+      },
+      {
+        "label": "VS Code",
+        "href": "#tool-vs-code"
+      },
+      {
+        "label": "ChatGPT",
+        "href": "#tool-chatgpt"
+      },
+      {
+        "label": "Claude",
+        "href": "#tool-claude"
+      },
+      {
+        "label": "Grok",
+        "href": "#tool-grok"
+      },
+      {
+        "label": "Vibe",
+        "href": "#tool-vibe"
+      },
+      {
+        "label": "Replit",
+        "href": "#tool-replit"
+      },
+      {
+        "label": "Copilot",
+        "href": "#tool-copilot"
+      }
+    ],
+    "seo": {
+      "title": "datalabcoach.nl — Bau deine eigene Website, dein Hosting und dein CMS mit 1-zu-1-Hilfe",
+      "description": "Du brauchst keine Agentur, nur jemanden an deiner Seite, wenn du festhängst. Bau und verwalte deine eigene Domain, DNS, deinen VPS, WordPress, Payload CMS und Astro. Starte mit einem kostenlosen Erstgespräch."
+    }
+  },
+  "homePage": {
+    "hero": {
+      "subtitle": "1-zu-1-Coaching · Website, Hosting & KI",
+      "eyebrow": "Bau es selbst, ich sitze neben dir",
+      "sublabel": "datalabcoach.nl",
+      "headline": "Du schaffst das selbst. Ich sorge dafür, dass es online geht.",
+      "body": "Keine Agentur und kein Pflichtabo: Deine Konten, dein Code und dein Wissen bleiben deine. Wir bauen gemeinsam deine Domain, dein Hosting, dein CMS oder deinen persönlichen KI-Assistenten.",
+      "primaryCtaLabel": "Kostenloses Erstgespräch (20 Min.)",
+      "primaryCtaHref": "#contact",
+      "secondaryCtaLabel": "Sieh dir an, wie es funktioniert",
+      "secondaryCtaHref": "#werk",
+      "trustNote": "Online 1 zu 1 per Bildschirmfreigabe · Festpreis vorher vereinbart · Inkl. MwSt."
+    },
+    "werkSection": {
+      "eyebrow": "01 · Was du lernst",
+      "headline": "Sechs Bausteine. In der Reihenfolge, in der es wehtut.",
+      "intro": "Von Domain und DNS bis zu deinem eigenen VPS, GitHub, Cloudflare, WordPress oder Headless Astro mit Payload CMS. Klick auf einen Baustein für eine klare Erklärung."
+    },
+    "mensentaalSection": {
+      "eyebrow": "02 · Jargon",
+      "headline": "Teure Wörter. Einfache Dinge.",
+      "intro": "DIY, DNS, VPS, CMS, CRM und Headless, erklärt ohne Fachchinesisch. Klick auf einen Begriff für die ganze Geschichte."
+    },
+    "aanpakSection": {
+      "eyebrow": "04 · Vorgehensweise",
+      "headline": "Vier Schritte. Null Überraschungen.",
+      "intro": "Wir arbeiten per Bildschirmfreigabe direkt an deinem eigenen Projekt. Du klickst und entscheidest; ich erkläre dir, wo und warum."
+    },
+    "tariefSection": {
+      "eyebrow": "05 · Preise",
+      "headline": "Erst Klarheit. Dann ein Festpreis.",
+      "intro": "Jedes Projekt beginnt mit einem kostenlosen 20-minütigen Erstgespräch.\nDanach vereinbaren wir vorher einen festen Betrag — kein Stundenzähler, keine automatische Verlängerung.",
+      "footnote": "Alle Preise verstehen sich inklusive 21 % MwSt. Den genauen Betrag vereinbaren wir vorher, nach dem kostenlosen Erstgespräch."
+    },
+    "contactSection": {
+      "eyebrow": "06 · Kontakt",
+      "headline": "Sag es mir in zwei Sätzen. Wo hängst du fest?",
+      "intro": "Schick mir eine kurze Nachricht oder plane ein kostenloses 20-minütiges Erstgespräch. Du bekommst innerhalb von 1 Werktag eine Antwort.",
+      "personalNote": "1-zu-1-Online-Coaching von BENjamin Smit van BenBuilds Solutions.",
+      "ctaLabel": "E-Mail senden",
+      "quickFacts": [
+        {
+          "label": "Format",
+          "value": "Online 1 zu 1, Bildschirmfreigabe"
+        },
+        {
+          "label": "Erster Schritt",
+          "value": "Kostenloses Erstgespräch (20 Min.)"
+        },
+        {
+          "label": "Antwort",
+          "value": "Innerhalb von 1 Werktag"
+        },
+        {
+          "label": "Preise",
+          "value": "Festpreis vorher, inkl. MwSt."
+        }
+      ]
+    },
+    "assistentSection": {
+      "eyebrow": "03 · Persönlicher Assistent",
+      "headline": "Ein Assistent, der nie schläft. Du behältst die Kontrolle.",
+      "intro": "Automatisiere wiederkehrende Aufgaben, ohne die Kontrolle abzugeben: Anfragen erfassen, deinen Kalender im Blick behalten, die Verwaltung vorbereiten oder mit einer Zusammenfassung in den Tag starten.",
+      "toolsTitle": "Tools, die wir dafür nutzen",
+      "note": "Alles läuft über deine eigenen Konten oder deinen eigenen Server. Kein Lock-in.",
+      "ctaLabel": "Kostenloses Erstgespräch planen (20 Min.)"
+    },
+    "stackSection": {
+      "eyebrow": "Stack",
+      "headline": "Der komplette Stack. Was kostenlos ist und was Geld kostet.",
+      "intro": "Alle Tools, die wir nutzen, nach Zweck gruppiert. Klick auf ein Tool für seine eigene Erklärseite.",
+      "freeTitle": "Kostenlos oder kostenpflichtig",
+      "teachTitle": "Wie wir es gemeinsam lernen",
+      "teach": "Live 1 zu 1 per Bildschirmfreigabe auf deinen eigenen Konten, danach mit einer klaren Checkliste.",
+      "ctaLabel": "Kostenloses Erstgespräch planen (20 Min.)"
+    }
+  },
+  "services": [
+    {
+      "order": 1,
+      "code": "01",
+      "slug": "domein-en-dns",
+      "title": "Domain & DNS",
+      "tag": "DNS · Mail",
+      "description": "Wähl einen Namen, registriere ihn und sorge dafür, dass deine Website und deine E-Mail beide funktionieren. In einer halben Stunde verstehst du, was ein A-, MX- und TXT-Eintrag tut, sodass du nie wieder raten musst.",
+      "detailIntro": "Dein Domainname ist deine Adresse im Internet, zum Beispiel deinefirma.com. DNS ist das Telefonbuch, das diese Adresse in den Computer übersetzt, auf dem deine Website liegt, und außerdem festlegt, wohin deine E-Mail geht. Ist das richtig eingerichtet, funktionieren deine Website und deine Mail. Ist es das nicht, ist deine Seite unerreichbar oder die Mail kommt nicht an, obwohl sonst nichts kaputt ist.",
+      "detailBlocks": [
+        {
+          "title": "Was wir gemeinsam machen",
+          "text": "Wir wählen oder prüfen deinen Domainnamen, registrieren ihn auf deinen Namen und richten DNS über Cloudflare ein. Dann testen wir live, ob sich deine Website öffnet und ob eine Test-E-Mail ankommt."
+        },
+        {
+          "title": "Die Begriffe, einfach erklärt",
+          "text": "Ein A-Eintrag zeigt mit deiner Domain auf die Adresse deines Servers. Ein CNAME-Eintrag zeigt auf einen anderen Namen, praktisch für www. Ein MX-Eintrag sagt, wohin deine E-Mail zugestellt werden soll. Ein TXT-Eintrag ist ein Nachweis, zum Beispiel dass du wirklich der Inhaber bist und deine Mail kein Spam ist. Mehr brauchst du fast nie."
+        },
+        {
+          "title": "Was du davon hast",
+          "text": "Ab dann verstehst du selbst, was passiert, wenn du mit Hosting oder Mail umziehst. Kein Raten mehr, keine Panik, wenn jemand sagt: Aktualisier einfach dein DNS."
+        },
+        {
+          "title": "Kostenlos oder kostenpflichtig?",
+          "text": "Cloudflare DNS ist kostenlos. Dein Domainname selbst kostet beim Registrar, bei dem du ihn kaufst, meist um die zehn Euro pro Jahr, auf deinen Namen."
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "code": "02",
+      "slug": "eigen-vps",
+      "title": "Dein eigener VPS",
+      "tag": "Hosting",
+      "description": "Weg von langsamen, teuren Hostingpaketen. Ein bezahlbarer VPS, eingerichtet mit Enhance, CloudPanel oder Coolify — inklusive Updates und Backups, die du selbst wiederherstellen lernst.",
+      "detailIntro": "Ein VPS ist dein eigenes Stück Server im Internet: ein Computer, der Tag und Nacht läuft und deine Websites und Tools betreibt. Statt eines langsamen, teuren Hostingpakets, in dem du nichts darfst, mietest du einen bezahlbaren VPS bei Netcup, und wir richten ihn ordentlich mit Coolify oder CloudPanel ein. Enhance baue ich Schritt für Schritt ab.",
+      "detailBlocks": [
+        {
+          "title": "Was wir gemeinsam machen",
+          "text": "Wir wählen die richtige VPS-Größe, installieren Coolify oder CloudPanel, legen deine erste Seite darauf und richten automatische Backups ein. Dann lernst du, ein Backup selbst wiederherzustellen, damit du dich das auch traust, wenn es wirklich darauf ankommt."
+        },
+        {
+          "title": "Die Begriffe, einfach erklärt",
+          "text": "Hosting ist der Ort, an dem deine Website liegt. Ein VPS ist deine eigene Wohnung in einem großen Gebäude: Du teilst dir das Gebäude, aber deine Tür, dein Schlüssel und deine Einrichtung gehören dir. Ein Panel wie Coolify oder CloudPanel ist das Dashboard, mit dem du Seiten ohne schwierige Befehle startest, stoppst und aktualisierst."
+        },
+        {
+          "title": "Was du davon hast",
+          "text": "Mehr Tempo, mehr Freiheit und oft geringere Kosten als ein Hostingpaket. Und alles läuft über dein Konto, sodass dich niemand aussperren kann."
+        },
+        {
+          "title": "Kostenlos oder kostenpflichtig?",
+          "text": "Coolify ist kostenlos und Open Source. Ein VPS bei Netcup kostet je nach Größe ein paar Euro pro Monat. Die zahlst du direkt an Netcup, nicht an mich."
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "code": "03",
+      "slug": "github-en-cloudflare",
+      "title": "GitHub & Cloudflare",
+      "tag": "Deploy",
+      "description": "Versionskontrolle ohne Angst, etwas kaputt zu machen. Einfache Repos, saubere Deployments und Cloudflare darüber als schnelles DNS, Cache und Notbremse.",
+      "detailIntro": "GitHub ist der Ort, an dem der Code deiner Website sicher gespeichert ist, mit seiner kompletten Historie. Cloudflare legt eine schnelle, sichere Schicht darüber: DNS, Cache, damit Seiten schnell laden, und Schutz, falls etwas schiefgeht. Zusammen heißt das: Du kannst immer zu einer früheren Version zurück, und deine Seite bleibt schnell und erreichbar.",
+      "detailBlocks": [
+        {
+          "title": "Was wir gemeinsam machen",
+          "text": "Wir legen ein Repo auf deinem GitHub-Konto an, packen deine Seite hinein und vereinbaren, wie wir arbeiten: erst eine Vorschau ansehen, dann erst online gehen. Wir verbinden Cloudflare mit deiner Domain für DNS und Tempo."
+        },
+        {
+          "title": "Die Begriffe, einfach erklärt",
+          "text": "Ein Repo ist der Ordner mit deinem ganzen Projekt samt Historie. Ein Commit ist ein gespeicherter Moment: So war der Stand, mit einer kurzen Notiz dazu. Deployen heißt, die neue Version wirklich online zu stellen. Cache ist eine Kopie in der Nähe des Besuchers, damit sich deine Seite schneller öffnet."
+        },
+        {
+          "title": "Was du davon hast",
+          "text": "Keine Angst mehr, etwas kaputt zu machen. Geht etwas schief, stellen wir die vorherige Version wieder her. Und jeder, der baut, ob Mensch oder KI, arbeitet ordentlich nacheinander statt alle gleichzeitig."
+        },
+        {
+          "title": "Kostenlos oder kostenpflichtig?",
+          "text": "GitHub in der Basisversion und Cloudflare in der Basisversion sind kostenlos. Kosten entstehen nur bei Extras wie viel Speicherplatz oder kostenpflichtigen Funktionen, und die besprechen wir vorher."
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "code": "04",
+      "slug": "wordpress-en-crocoblock",
+      "title": "WordPress & Crocoblock",
+      "tag": "Bauen",
+      "description": "Richte WordPress sauber ein und bau clever mit Crocoblock und CrocoBuilder. Du lernst, welche Bausteine wirklich Mehrwert bringen und welche du weglassen kannst.",
+      "detailIntro": "WordPress ist das bekannteste System, um Seiten und Beiträge selbst zu pflegen. Crocoblock mit CrocoBuilder fügt smarte Bausteine hinzu: Formulare, Listings, Filter und Felder, die du selbst anpassen kannst. So baust du mehr als eine Standardseite, ohne dass alles maßgeschneiderter Code wird.",
+      "detailBlocks": [
+        {
+          "title": "Was wir gemeinsam machen",
+          "text": "Wir richten WordPress sauber ein: nur die Plugins, die wirklich nötig sind, mit geregelten Updates und Backups. Dann bauen wir mit Crocoblock die Teile, die du brauchst, und du lernst, sie selbst anzupassen."
+        },
+        {
+          "title": "Die Begriffe, einfach erklärt",
+          "text": "Ein Plugin ist eine Zusatzfunktion, die du in WordPress hineinklickst, etwa ein Formular. Ein Baustein ist ein fertiges Stück einer Seite, zum Beispiel ein Button oder eine Übersicht deines Angebots. Ein Feld ist ein Eingabefeld mit einem Namen, etwa Preis oder Datum, das überall auf deiner Seite gleich angezeigt wird."
+        },
+        {
+          "title": "Was du davon hast",
+          "text": "Du pflegst deine Seite selbst, ohne für jedes Komma jemanden anzurufen. Und du lernst, welche Bausteine Mehrwert bringen und welche du weglassen kannst, damit deine Seite schnell und übersichtlich bleibt."
+        },
+        {
+          "title": "Kostenlos oder kostenpflichtig?",
+          "text": "WordPress ist kostenlos und Open Source. Crocoblock arbeitet mit Lizenzen; ich arbeite mit Lifetime-Lizenzen und erkläre dir ehrlich, was für dich am günstigsten ist."
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "code": "05",
+      "slug": "divi-en-astra",
+      "title": "Divi & Astra",
+      "tag": "Theme",
+      "description": "Bau einfach mit den Themes und Lizenzen, die du schon hast. Eine saubere Seite schnell online, ohne neue monatliche Kosten oder Überraschungen danach.",
+      "detailIntro": "Divi und Astra sind Themes für WordPress: das Outfit deiner Website, mit Bausteinen zum Erstellen von Seiten. Hast du schon eine Lizenz, bauen wir einfach damit. Eine saubere Seite schnell online, ohne neue monatliche Kosten oder Überraschungen danach.",
+      "detailBlocks": [
+        {
+          "title": "Was wir gemeinsam machen",
+          "text": "Wir wählen Divi oder Astra danach, was du schon hast und was deine Seite können muss. Dann bauen wir die Seiten, fügen Spectra hinzu, wenn das hilft, und du lernst, Texte und Fotos selbst zu ändern."
+        },
+        {
+          "title": "Die Begriffe, einfach erklärt",
+          "text": "Ein Theme bestimmt, wie deine Seite aussieht: Farben, Schriften und Layout. Eine Lizenz ist dein Ausweis für Updates und Support. Lifetime heißt: einmal bezahlt, danach keine jährliche Rechnung mehr."
+        },
+        {
+          "title": "Was du davon hast",
+          "text": "Du nutzt, was du schon bezahlt hast, statt neu zu kaufen. Und weil Divi und Astra weit verbreitet sind, findest du überall Erklärungen, wenn du selbst weitermachen willst."
+        },
+        {
+          "title": "Kostenlos oder kostenpflichtig?",
+          "text": "Astra und Spectra haben eine kostenlose Basisversion. Divi ist kostenpflichtig, oft als Lifetime-Lizenz. Wir schauen zuerst, was du schon hast."
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "code": "06",
+      "slug": "headless-astro-en-payload-cms",
+      "title": "Headless Astro & Payload CMS",
+      "tag": "Headless",
+      "description": "Verwalte deine Texte und Felder in Payload CMS oder WordPress und zeig sie blitzschnell mit Astro. Sauber, sicher und bereit, über sechs Seiten hinauszuwachsen.",
+      "detailIntro": "Headless heißt: Der Ort, an dem du deine Texte verwaltest, und die Website, die Besucher sehen, sind getrennt. Du verwaltest Inhalte in Payload CMS oder WordPress, und Astro zeigt sie blitzschnell als Website. Sauber, sicher und bereit, über sechs Seiten hinauszuwachsen.",
+      "detailBlocks": [
+        {
+          "title": "Was wir gemeinsam machen",
+          "text": "Wir richten Payload CMS mit Feldern ein, die zu deinen Inhalten passen, bauen das Frontend mit Astro und stellen alles über GitHub und Cloudflare online. Danach lernst du, Seiten und Texte im CMS selbst zu ändern."
+        },
+        {
+          "title": "Die Begriffe, einfach erklärt",
+          "text": "Ein CMS ist der Verwaltungsbildschirm, in dem du Texte und Fotos eingibst. Headless heißt, dass dieser Bildschirm von der Website selbst getrennt ist, wie eine Küche, die vom Restaurant getrennt ist. Astro ist der Baumeister, der aus deinen Inhalten schnelle, leichte Seiten macht."
+        },
+        {
+          "title": "Was du davon hast",
+          "text": "Eine schnelle, sichere Seite, die leicht mitwächst: neue Seiten, Sprachen oder eine zweite Seite daneben, ohne von vorn anzufangen. Und weil das Frontend getrennt ist, gibt es weniger Angriffsfläche."
+        },
+        {
+          "title": "Kostenlos oder kostenpflichtig?",
+          "text": "Astro und Payload CMS sind kostenlos und Open Source. Die Kosten liegen bei deiner Domain und deinem Hosting, genau wie bei den anderen Wegen."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "aliases": [
+        "DIY"
+      ],
+      "order": 1,
+      "plainName": "selbst machen",
+      "practicalNote": "Ich zeige dir den logischen Weg und helfe dir weiter, wo du festhängst — danach schaffst du es auch ohne mich.",
+      "slug": "diy",
+      "summary": "Du klickst, du entscheidest, und jedes Konto bleibt auf deinen Namen laufen.",
+      "term": "DIY"
+    },
+    {
+      "aliases": [
+        "DNS"
+      ],
+      "order": 2,
+      "plainName": "dein Telefonbuch",
+      "practicalNote": "Ist eine Zeile falsch, kommen deine E-Mails nicht an; ist alles richtig, merkst du nie etwas davon.",
+      "slug": "dns",
+      "summary": "Das Register im Internet, das sagt, wo deine Website und deine E-Mails zu finden sind.",
+      "term": "DNS"
+    },
+    {
+      "aliases": [
+        "VPS"
+      ],
+      "order": 3,
+      "plainName": "dein eigenes Stück Server",
+      "practicalNote": "Günstiger und schneller als überfülltes Shared Hosting, solange Updates und Backups einmal ordentlich eingerichtet sind.",
+      "slug": "vps",
+      "summary": "Dein eigener Computer in einem Rechenzentrum, den du so einrichtest, wie du es willst.",
+      "term": "VPS"
+    },
+    {
+      "aliases": [
+        "CMS"
+      ],
+      "order": 4,
+      "plainName": "dein Bücherregal",
+      "practicalNote": "Du füllst ein Feld aus, klickst auf Speichern, und es ist live — keine E-Mails mehr an jemanden für einen einzigen Satz.",
+      "slug": "cms",
+      "summary": "Ein Bildschirm, auf dem du Texte, Fotos und Seiten ohne Code bearbeitest.",
+      "term": "CMS"
+    },
+    {
+      "aliases": [
+        "CRM"
+      ],
+      "order": 5,
+      "plainName": "dein kluges Adressbuch",
+      "practicalNote": "So vergisst du nie, jemanden zurückzurufen, und siehst sofort, was noch offen ist.",
+      "slug": "crm",
+      "summary": "Ein Ort für jede Anfrage und jeden Kunden: wer sie sind, was sie gefragt haben und was der nächste Schritt ist.",
+      "term": "CRM"
+    },
+    {
+      "aliases": [
+        "Headless"
+      ],
+      "order": 6,
+      "plainName": "Schaufenster und Lager getrennt",
+      "practicalNote": "Das macht deine Website schneller, sicherer und leichter erweiterbar.",
+      "slug": "headless",
+      "summary": "Dein Adminbereich (Payload CMS oder WordPress) ist von der Vorderseite getrennt, die Besucher sehen (Astro).",
+      "term": "Headless"
+    },
+    {
+      "aliases": [
+        "Domainname",
+        "Domain"
+      ],
+      "order": 7,
+      "plainName": "deine Adresse im Internet",
+      "practicalNote": "Ohne Domainnamen keine eigene Website und keine E-Mails unter deinem eigenen Namen.",
+      "slug": "domeinnaam",
+      "summary": "Der Name, unter dem man dich findet, zum Beispiel datalabcoach.nl. Du mietest ihn pro Jahr, und er läuft auf deinen Namen.",
+      "term": "Domainname"
+    },
+    {
+      "aliases": [
+        "Hosting"
+      ],
+      "order": 8,
+      "plainName": "der Ort, an dem deine Website wohnt",
+      "practicalNote": "Langsames Hosting macht jede Seite langsam, egal wie schön sie ist.",
+      "slug": "hosting",
+      "summary": "Der Computer, auf dem die Dateien deiner Website gespeichert sind und der sie Besuchern zeigt.",
+      "term": "Hosting"
+    },
+    {
+      "aliases": [
+        "Server"
+      ],
+      "order": 9,
+      "plainName": "ein Computer, der immer an ist",
+      "practicalNote": "Dein VPS ist ein Stück eines solchen Servers, nur für dich.",
+      "slug": "server",
+      "summary": "Ein Computer in einem Rechenzentrum, der Tag und Nacht Websites und Tools laufen lässt.",
+      "term": "Server"
+    },
+    {
+      "aliases": [
+        "Repos",
+        "Repo"
+      ],
+      "order": 10,
+      "plainName": "der Ordner mit Verlauf",
+      "practicalNote": "Geht etwas schief, stellen wir eine frühere Version wieder her.",
+      "slug": "repo",
+      "summary": "Der Ordner auf GitHub mit deinem ganzen Projekt plus allen früheren Versionen.",
+      "term": "Repo"
+    },
+    {
+      "aliases": [
+        "Commit"
+      ],
+      "order": 11,
+      "plainName": "ein gespeicherter Moment",
+      "practicalNote": "So siehst du immer, wer was wann geändert hat.",
+      "slug": "commit",
+      "summary": "Eine festgehaltene Änderung in deinem Repo, mit einer kurzen Notiz, was sich geändert hat.",
+      "term": "Commit"
+    },
+    {
+      "aliases": [
+        "Deployments",
+        "Deployment",
+        "Deployen",
+        "Deploy"
+      ],
+      "order": 12,
+      "plainName": "live schalten",
+      "practicalNote": "Bei mir schaust du dir zuerst eine Vorschau an, und erst dann schalten wir live.",
+      "slug": "deploy",
+      "summary": "Die neue Version deiner Website wirklich für Besucher online stellen.",
+      "term": "Deploy"
+    },
+    {
+      "aliases": [
+        "Preview"
+      ],
+      "order": 13,
+      "plainName": "erst ansehen, dann live gehen",
+      "practicalNote": "Erst Vorschau, dann ausführen: Schalte nie live, was du nicht gesehen hast.",
+      "slug": "preview",
+      "summary": "Eine Testversion deiner Website, die nur du siehst, bevor sie wirklich online geht.",
+      "term": "Preview"
+    },
+    {
+      "aliases": [
+        "Cache"
+      ],
+      "order": 14,
+      "plainName": "eine Kopie in der Nähe der Besucher",
+      "practicalNote": "Cloudflare kümmert sich automatisch darum für dich.",
+      "slug": "cache",
+      "summary": "Eine gespeicherte Kopie deiner Seite, damit sie sich schneller öffnet.",
+      "term": "Cache"
+    },
+    {
+      "aliases": [
+        "Plugins",
+        "Plugin"
+      ],
+      "order": 15,
+      "plainName": "eine Zusatzfunktion in WordPress",
+      "practicalNote": "Jedes Plugin bedeutet auch Wartung: Installiere nur, was du wirklich brauchst.",
+      "slug": "plugin",
+      "summary": "Ein Stück Software, das du in WordPress einfügst, um eine Zusatzfunktion zu bekommen, zum Beispiel ein Formular.",
+      "term": "Plugin"
+    },
+    {
+      "aliases": [
+        "Themes",
+        "Theme"
+      ],
+      "order": 16,
+      "plainName": "das Outfit deiner Website",
+      "practicalNote": "Wechselst du das Theme, bleiben deine Inhalte an ihrem Platz.",
+      "slug": "thema",
+      "summary": "Das Design deiner WordPress-Website: Farben, Schriften und Layout. Divi und Astra sind Themes.",
+      "term": "Theme"
+    },
+    {
+      "aliases": [
+        "Lizenzen",
+        "Lizenz",
+        "Lifetime"
+      ],
+      "order": 17,
+      "plainName": "dein Zugangsbeweis",
+      "practicalNote": "Lifetime bedeutet: einmal zahlen, keine jährliche Rechnung.",
+      "slug": "licentie",
+      "summary": "Der Nachweis, dass du Software nutzen darfst und Updates bekommst, zum Beispiel für Crocoblock oder Divi.",
+      "term": "Lizenz"
+    },
+    {
+      "aliases": [
+        "Workflows",
+        "Workflow"
+      ],
+      "order": 18,
+      "plainName": "ein fester Ablauf von Schritten",
+      "practicalNote": "n8n, Make.com und Zapier bauen solche Workflows.",
+      "slug": "workflow",
+      "summary": "Eine feste Reihenfolge von Schritten, die automatisch abläuft, zum Beispiel: Anfrage kommt rein, E-Mail ist fertig, Kalender ist aktualisiert.",
+      "term": "Workflow"
+    },
+    {
+      "aliases": [
+        "Backups",
+        "Backup"
+      ],
+      "order": 19,
+      "plainName": "eine Ersatzkopie",
+      "practicalNote": "Ein Backup zählt erst, wenn du es einmal wiederhergestellt hast.",
+      "slug": "back-up",
+      "summary": "Eine Kopie deiner Website oder deiner Daten, die du wiederherstellst, wenn etwas schiefgeht.",
+      "term": "Backup"
+    },
+    {
+      "aliases": [
+        "A-Record"
+      ],
+      "order": 20,
+      "plainName": "zeigt auf deinen Server",
+      "practicalNote": "Ziehst du auf einen anderen Server um, änderst du nur diesen einen Eintrag.",
+      "slug": "a-record",
+      "summary": "Eine DNS-Zeile, die deinen Domainnamen auf die Adresse deines Servers zeigt.",
+      "term": "A-Record"
+    },
+    {
+      "aliases": [
+        "MX-Record"
+      ],
+      "order": 21,
+      "plainName": "wohin deine E-Mails gehen",
+      "practicalNote": "Ist sie falsch, kommen E-Mails nicht an.",
+      "slug": "mx-record",
+      "summary": "Eine DNS-Zeile, die sagt, wohin E-Mails für deine Domain zugestellt werden sollen.",
+      "term": "MX-Record"
+    },
+    {
+      "aliases": [
+        "TXT-Record"
+      ],
+      "order": 22,
+      "plainName": "ein Nachweis im DNS",
+      "practicalNote": "Google und Microsoft fragen oft danach, wenn du Dinge miteinander verbindest.",
+      "slug": "txt-record",
+      "summary": "Eine DNS-Zeile mit Text, zum Beispiel als Nachweis, dass du der Inhaber bist oder dass deine E-Mails kein Spam sind.",
+      "term": "TXT-Record"
+    },
+    {
+      "aliases": [
+        "CNAME"
+      ],
+      "order": 23,
+      "plainName": "ein Verweis auf einen anderen Namen",
+      "practicalNote": "So musst du nur an einer Stelle etwas ändern.",
+      "slug": "cname",
+      "summary": "Eine DNS-Zeile, die auf einen anderen Namen statt auf eine Adresse zeigt, praktisch für www.",
+      "term": "CNAME"
+    },
+    {
+      "aliases": [
+        "SSL",
+        "https"
+      ],
+      "order": 24,
+      "plainName": "das Schloss im Browser",
+      "practicalNote": "Cloudflare richtet das kostenlos für deine Domain ein.",
+      "slug": "ssl",
+      "summary": "Die Verschlüsselung zwischen Besucher und Website, sichtbar als https und als Schloss.",
+      "term": "SSL"
+    },
+    {
+      "aliases": [
+        "APIs",
+        "API"
+      ],
+      "order": 25,
+      "plainName": "der Stecker zwischen Programmen",
+      "practicalNote": "Composio nutzt APIs, um deinen Assistenten mit Apps zu verbinden.",
+      "slug": "api",
+      "summary": "Ein fester Weg, über den Programme miteinander sprechen und Daten austauschen.",
+      "term": "API"
+    },
+    {
+      "aliases": [
+        "Agents",
+        "Agent"
+      ],
+      "order": 26,
+      "plainName": "ein Assistent, der selbst Schritte unternimmt",
+      "practicalNote": "Du behältst die Kontrolle: Wichtige Schritte gibst du zuerst frei.",
+      "slug": "agent",
+      "summary": "Eine KI, die nicht nur antwortet, sondern selbst Schritte unternimmt: suchen, vorbereiten, prüfen.",
+      "term": "Agent"
+    },
+    {
+      "aliases": [
+        "Prompts",
+        "Prompt"
+      ],
+      "order": 27,
+      "plainName": "deine Anweisung an die KI",
+      "practicalNote": "Feste Anweisungen in einfacher Sprache machen deinen Assistenten berechenbar.",
+      "slug": "prompt",
+      "summary": "Die Anweisung, die du einer KI gibst. Je klarer der Prompt, desto besser das Ergebnis.",
+      "term": "Prompt"
+    },
+    {
+      "aliases": [
+        "Open Source"
+      ],
+      "order": 28,
+      "plainName": "Code, den jeder sehen darf",
+      "practicalNote": "Kein Lock-in: Du kannst jederzeit wechseln.",
+      "slug": "open-source",
+      "summary": "Software, deren Code öffentlich ist und die du kostenlos nutzen darfst, zum Beispiel WordPress, Astro und Payload CMS.",
+      "term": "Open Source"
+    },
+    {
+      "aliases": [
+        "Dashboard",
+        "Panel"
+      ],
+      "order": 29,
+      "plainName": "dein Übersichtsbildschirm",
+      "practicalNote": "Ein Ort statt zehn einzelner Einstellungen.",
+      "slug": "dashboard",
+      "summary": "Der Bildschirm, auf dem du alles siehst und steuerst, zum Beispiel Coolify oder CloudPanel für deinen Server.",
+      "term": "Dashboard"
+    },
+    {
+      "aliases": [
+        "Datenbank"
+      ],
+      "order": 30,
+      "plainName": "strukturierte Ablage",
+      "practicalNote": "Payload CMS und WordPress speichern ihre Inhalte in einer Datenbank.",
+      "slug": "database",
+      "summary": "Der Ort, an dem Daten ordentlich in Tabellen liegen, zum Beispiel Kunden, Buchungen oder Texte.",
+      "term": "Datenbank"
+    },
+    {
+      "aliases": [
+        "Cloud"
+      ],
+      "order": 31,
+      "plainName": "Computer anderer, über das Internet",
+      "practicalNote": "Praktisch und schnell, aber deine Konten bleiben deine.",
+      "slug": "cloud",
+      "summary": "Dienste, die auf Computern einer Firma wie Google oder Cloudflare laufen und über das Internet erreichbar sind.",
+      "term": "Cloud"
+    },
+    {
+      "aliases": [
+        "SEO"
+      ],
+      "order": 32,
+      "plainName": "in Google gefunden werden",
+      "practicalNote": "Eine schnelle Website mit klaren Texten ist die Grundlage.",
+      "slug": "seo",
+      "summary": "Alles, was deiner Website hilft, in Suchmaschinen gut gefunden zu werden.",
+      "term": "SEO"
+    },
+    {
+      "aliases": [
+        "Erstgespräch"
+      ],
+      "order": 33,
+      "plainName": "ein erstes Kennenlernen",
+      "practicalNote": "Kostenlos und ohne Druck; danach weißt du genau, wo du stehst.",
+      "slug": "intake",
+      "summary": "Ein kurzes erstes Gespräch von 20 Minuten: Was willst du bauen, was hast du schon, wo hängst du fest?",
+      "term": "Erstgespräch"
+    },
+    {
+      "aliases": [
+        "Abonnements",
+        "Abonnement"
+      ],
+      "order": 34,
+      "plainName": "monatlich zahlen",
+      "practicalNote": "Bei datalabcoach gibt es kein Pflichtabonnement: Es endet von selbst.",
+      "slug": "abonnement",
+      "summary": "Ein Betrag, der jeden Monat für einen Dienst oder ein Tool wiederkommt.",
+      "term": "Abonnement"
+    }
+  ],
+  "processSteps": [
+    {
+      "order": 1,
+      "stepNumber": 1,
+      "title": "20-minütiges Erstgespräch",
+      "badge": "Schritt 01 · Kostenlos",
+      "description": "Was willst du bauen, was hast du schon, und wo hängst du fest?",
+      "slug": "gratis-intake",
+      "detailIntro": "Was willst du bauen, was hast du schon, und wo hängst du fest?",
+      "detailBlocks": [
+        {
+          "title": "Was wir besprechen",
+          "text": "Was willst du bauen, welche Konten und Tools hast du schon, und wo hängst du fest? Wir schauen uns deine echte Situation an, kein Standardpaket."
+        },
+        {
+          "title": "Was du davon hast",
+          "text": "Nach zwanzig Minuten weißt du genau, was die erste logische Aufgabe ist und ungefähr, wie viel Zeit sie braucht. Passt es nicht, hörst du das ehrlich auch."
+        },
+        {
+          "title": "Was du brauchst",
+          "text": "Nur deine Frage und zwanzig Minuten. Das Erstgespräch ist kostenlos und verpflichtet dich zu nichts; du buchst es über das Kontaktformular."
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "stepNumber": 2,
+      "title": "Gemeinsam bauen",
+      "badge": "Schritt 02 · Live 1 zu 1",
+      "description": "Wir teilen den Bildschirm und arbeiten direkt auf deinen eigenen Konten. Du klickst; ich erkläre dir, warum.",
+      "slug": "samen-doen",
+      "detailIntro": "Wir teilen den Bildschirm und arbeiten direkt auf deinen eigenen Konten. Du klickst; ich erkläre dir, warum.",
+      "detailBlocks": [
+        {
+          "title": "Wie es funktioniert",
+          "text": "Du teilst deinen Bildschirm und bleibst am Steuer, auf deinen eigenen Konten. Ich schaue mit und erkläre dir, wo du klicken musst und vor allem, warum die Dinge so funktionieren, wie sie funktionieren."
+        },
+        {
+          "title": "Was du davon hast",
+          "text": "Du baust nicht nur etwas, das funktioniert, du verstehst auch, wie es zusammenhängt. So kannst du später kleine Dinge selbst anpassen."
+        },
+        {
+          "title": "Was du brauchst",
+          "text": "Einen Computer oder ein Tablet mit Internet und die Logins deiner eigenen Konten. Die bleiben deine; ich arbeite mit dir, nicht statt deiner."
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "stepNumber": 3,
+      "title": "Schriftliche Checkliste",
+      "badge": "Schritt 03 · Klarheit",
+      "description": "Danach bekommst du eine klare Checkliste, was erledigt ist und was die nächsten Schritte sind.",
+      "slug": "checklist",
+      "detailIntro": "Danach bekommst du eine klare Checkliste, was erledigt ist und was die nächsten Schritte sind.",
+      "detailBlocks": [
+        {
+          "title": "Was du bekommst",
+          "text": "Danach bekommst du eine kurze schriftliche Liste, was erledigt ist, was noch zu tun ist und in welcher Reihenfolge. Kein dicker Bericht, einfach eine Liste, mit der du wirklich weiterarbeiten kannst."
+        },
+        {
+          "title": "Was du davon hast",
+          "text": "Du hängst nicht wochenlang bei „fast fertig“ fest. Du siehst schwarz auf weiß, wo du stehst und was der nächste Schritt ist."
+        },
+        {
+          "title": "Was du brauchst",
+          "text": "Nichts Extra. Die Checkliste gehört zur Sitzung und ist deine, auch wenn du danach allein weitermachst."
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "stepNumber": 4,
+      "title": "Selbst weitermachen",
+      "badge": "Schritt 04 · Eigenständig",
+      "description": "Konten, Code und Wissen bleiben bei dir. Kein Pflichtabo.",
+      "slug": "zelf-door",
+      "detailIntro": "Konten, Code und Wissen bleiben bei dir. Kein Pflichtabo.",
+      "detailBlocks": [
+        {
+          "title": "Was deins bleibt",
+          "text": "Konten, Code und Wissen bleiben bei dir. Alles läuft auf deinen Namen und in deiner Umgebung, nicht in einem System, auf das nur ich zugreifen kann."
+        },
+        {
+          "title": "Was du davon hast",
+          "text": "Stößt du später doch auf etwas, weißt du genau, wo du nachsehen und was du fragen musst. Keine Pflichtabos, um weitermachen zu können."
+        },
+        {
+          "title": "Wenn du Hilfe willst",
+          "text": "Kommst du allein nicht weiter, buchst du einfach eine neue Sitzung. Wir machen dort weiter, wo du aufgehört hast, mit deiner Checkliste zur Hand."
+        }
+      ]
+    }
+  ],
+  "pricingTiers": [
+    {
+      "order": 1,
+      "name": "Kickstart",
+      "slug": "kickstart",
+      "formatLabel": "1-zu-1-Sitzung",
+      "priceLabel": "€ 27,50 inkl. MwSt.",
+      "isFeatured": false,
+      "stopsAutomatically": true,
+      "description": "Eine fokussierte 1-zu-1-Sitzung, um ein konkretes Problem zu lösen oder dein Fundament zu legen.",
+      "highlights": [
+        {
+          "text": "Live-Bildschirmfreigabe"
+        },
+        {
+          "text": "Direkt an deinem eigenen Projekt"
+        },
+        {
+          "text": "Kurze Aktionsliste danach"
+        }
+      ],
+      "detailIntro": "Eine fokussierte 1-zu-1-Sitzung, um ein konkretes Problem zu lösen oder dein Fundament zu legen.",
+      "detailBlocks": [
+        {
+          "title": "Für wen das passt",
+          "text": "Du hast einen konkreten Blocker: DNS, das nicht stimmt, einen VPS, den du prüfen lassen willst, oder eine Seite, die online gehen muss. Du willst das in einer Sitzung lösen und verstehen, was passiert ist."
+        },
+        {
+          "title": "Was du davon hast",
+          "text": "60 Minuten 1 zu 1 mit Live-Bildschirmfreigabe, direkt an deinem eigenen Projekt. Danach bekommst du eine kurze Aktionsliste, damit du selbst weitermachen kannst."
+        },
+        {
+          "title": "Preis und Ende",
+          "text": "€ 27,50 inkl. MwSt. für die Sitzung. Kein Abo und nichts, das von selbst weiterläuft; danach entscheidest du, ob du mehr willst."
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "name": "Boost-Begleitung",
+      "slug": "boost-traject",
+      "formatLabel": "Mehrere Sitzungen",
+      "priceLabel": "€ 135–265 inkl. MwSt.",
+      "isFeatured": true,
+      "stopsAutomatically": true,
+      "description": "Schritt-für-Schritt-Begleitung, um deine komplette Website, dein Hosting oder deinen Assistenten online zu bringen.",
+      "highlights": [
+        {
+          "text": "Klarer Paketpreis vorher"
+        },
+        {
+          "text": "Keine überraschende Stundenabrechnung"
+        },
+        {
+          "text": "Alles bleibt dein Eigentum"
+        }
+      ],
+      "detailIntro": "Schritt-für-Schritt-Begleitung, um deine komplette Website, dein Hosting oder deinen Assistenten online zu bringen.",
+      "detailBlocks": [
+        {
+          "title": "Für wen das passt",
+          "text": "Du willst deine komplette Seite wirklich online haben, Schritt für Schritt gebaut: Domain, Hosting, Bau, CMS und Deploy, in deinem Tempo und auf deinen eigenen Konten."
+        },
+        {
+          "title": "Was du davon hast",
+          "text": "Mehrere Sitzungen mit einem klaren Paketpreis vorher und ohne überraschende Stundenabrechnung. Alles, was wir bauen, bleibt dein Eigentum."
+        },
+        {
+          "title": "Preis und Ende",
+          "text": "€ 135–265 inkl. MwSt., je nachdem, was nötig ist; den Betrag vereinbaren wir vorher. Die Begleitung endet automatisch, nichts verlängert sich von selbst."
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "name": "Remote-Unterstützung",
+      "slug": "op-afstand",
+      "formatLabel": "Schnelle Hilfe",
+      "priceLabel": "€ 19,50 inkl. MwSt.",
+      "isFeatured": false,
+      "stopsAutomatically": true,
+      "description": "Kurzer Check oder Fix aus der Ferne, wenn du einfach einen schnellen Schubs in die richtige Richtung brauchst.",
+      "highlights": [
+        {
+          "text": "Fester Zeitraum (z. B. 30 Tage)"
+        },
+        {
+          "text": "Verlängert sich nie von selbst"
+        },
+        {
+          "text": "Ein hilfreicher Schubs, um weiterzubauen"
+        }
+      ],
+      "detailIntro": "Kurzer Check oder Fix aus der Ferne, wenn du einfach einen schnellen Schubs in die richtige Richtung brauchst.",
+      "detailBlocks": [
+        {
+          "title": "Für wen das passt",
+          "text": "Du baust selbst weiter und willst zwischendurch per Mail oder Chat Fragen stellen, ohne jedes Mal eine Sitzung zu planen."
+        },
+        {
+          "title": "Was du davon hast",
+          "text": "Ich denke mit und zeige dir innerhalb eines Werktags die richtige Richtung. Nützlich als Schubs, um wirklich weiterzubauen."
+        },
+        {
+          "title": "Preis und Ende",
+          "text": "€ 19,50 inkl. MwSt. für einen festen Zeitraum, zum Beispiel 30 Tage. Es verlängert sich nie von selbst, also gibt es nichts zu kündigen; es endet einfach."
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "name": "CMS · CRM",
+      "slug": "cms-crm",
+      "formatLabel": "Komplette Einrichtung",
+      "priceLabel": "€ 250–400 inkl. MwSt.",
+      "isFeatured": false,
+      "stopsAutomatically": true,
+      "description": "Komplette Einrichtung eines Headless CMS, CRM oder Automatisierungs-Workflows, abgestimmt auf dein Unternehmen.",
+      "highlights": [
+        {
+          "text": "Eingerichtet für deine Arbeitsweise"
+        },
+        {
+          "text": "Kurze Übergabesitzung"
+        },
+        {
+          "text": "Sofort selbst verwalten"
+        }
+      ],
+      "detailIntro": "Komplette Einrichtung eines Headless CMS, CRM oder Automatisierungs-Workflows, abgestimmt auf dein Unternehmen.",
+      "detailBlocks": [
+        {
+          "title": "Für wen das passt",
+          "text": "Deine Seite ist online, aber du willst Kunden und Inhalte in einem übersichtlichen System festhalten statt in getrennten Listen und Postfächern."
+        },
+        {
+          "title": "Was du davon hast",
+          "text": "Deine eigene Payload-CMS- oder WordPress-Einrichtung plus ein übersichtliches CRM, eingerichtet für deine Arbeitsweise, mit einer kurzen Übergabesitzung, damit du es sofort selbst verwaltest."
+        },
+        {
+          "title": "Preis und Ende",
+          "text": "€ 250–400 inkl. MwSt. als Erweiterung, je nach Einrichtung. Keine laufenden Pflichtkosten bei mir; deine Konten und Daten bleiben deine."
+        }
+      ]
+    }
+  ],
+  "assistantExamples": [
+    {
+      "description": "Ein Formular oder eine E-Mail kommt rein. Dein Assistent macht daraus eine klare Zusammenfassung und einen Antwortentwurf. Du liest ihn, passt ihn an und verschickst ihn.",
+      "detailBlocks": [
+        {
+          "text": "Kommt ein Formular oder eine E-Mail rein, stellt dein Assistent die Anfrage übersichtlich dar: wer es ist, was die Person will und was noch fehlt. Dazu kommt ein Antwortentwurf in deinem Ton.",
+          "title": "Was passiert"
+        },
+        {
+          "text": "Nichts geht von selbst raus. Du liest den Entwurf, änderst, was geändert werden muss, und verschickst ihn selbst. So bleibt es deine Antwort, nur ohne das Suchen vorher.",
+          "title": "Du behältst die Kontrolle"
+        },
+        {
+          "text": "Ein Formular oder Postfach, in dem Anfragen ankommen, plus eine Verbindung über n8n, Make.com oder Zapier. Im Erstgespräch schauen wir, was du schon hast und was der kürzeste Weg ist.",
+          "title": "Was du brauchst"
+        }
+      ],
+      "detailIntro": "Ein Formular oder eine E-Mail kommt rein. Dein Assistent macht daraus eine klare Zusammenfassung und einen Antwortentwurf. Du liest ihn, passt ihn an und verschickst ihn.",
+      "order": 1,
+      "slug": "aanvragen-opvangen",
+      "title": "Anfragen auffangen"
+    },
+    {
+      "description": "Termine vorbereiten, Erinnerungen verschicken und melden, wenn jemand noch nicht geantwortet hat. Nichts geht mehr unter.",
+      "detailBlocks": [
+        {
+          "text": "Dein Assistent bereitet Termine vor, verschickt Erinnerungen und meldet es, wenn jemand noch nicht auf deine Nachricht oder dein Angebot geantwortet hat.",
+          "title": "Was passiert"
+        },
+        {
+          "text": "Du entscheidest, wer was wann bekommt. Der Assistent behält nur das Nachfassen im Blick, damit nichts liegen bleibt, weil du beschäftigt warst.",
+          "title": "Du behältst die Kontrolle"
+        },
+        {
+          "text": "Einen Kalender und ein Postfach, die sich verbinden lassen, zum Beispiel über n8n oder Composio. Wir fangen klein an: erst eine Art von Termin oder Nachfassen ordentlich einrichten.",
+          "title": "Was du brauchst"
+        }
+      ],
+      "detailIntro": "Termine vorbereiten, Erinnerungen verschicken und melden, wenn jemand noch nicht geantwortet hat. Nichts geht mehr unter.",
+      "order": 2,
+      "slug": "agenda-en-opvolging",
+      "title": "Kalender und Nachfassen"
+    },
+    {
+      "description": "Kundendaten in deinem Adressbuch oder CRM aktualisieren, Rechnungsdaten sammeln und Dokumente an den richtigen Ort legen.",
+      "detailBlocks": [
+        {
+          "text": "Kundendaten werden in deinem Adressbuch oder CRM aktualisiert, Rechnungsdaten werden gesammelt und Dokumente an den richtigen Ort gelegt, statt verstreut in Downloads und Postfächern zu liegen.",
+          "title": "Was passiert"
+        },
+        {
+          "text": "Du prüfst und gibst frei, bevor etwas endgültig eingetragen oder verschickt wird. Der Assistent übernimmt das Sammeln und Sortieren.",
+          "title": "Du behältst die Kontrolle"
+        },
+        {
+          "text": "Die Orte, an denen deine Daten jetzt liegen: Postfach, Adressbuch oder CRM und eine feste Ordnerstruktur. Mit n8n oder Make.com verbinden wir sie miteinander.",
+          "title": "Was du brauchst"
+        }
+      ],
+      "detailIntro": "Kundendaten in deinem Adressbuch oder CRM aktualisieren, Rechnungsdaten sammeln und Dokumente an den richtigen Ort legen.",
+      "order": 3,
+      "slug": "administratie-klaarzetten",
+      "title": "Deine Verwaltung vorbereiten"
+    },
+    {
+      "description": "Jeden Morgen eine kurze Übersicht: wichtige E-Mails, dein Kalender und was noch offen ist. So startest du mit Überblick statt mit Suchen.",
+      "detailBlocks": [
+        {
+          "text": "Jeden Morgen bekommst du eine kurze Übersicht: die wichtigen E-Mails, deinen Kalender für heute und welches Nachfassen noch offen ist.",
+          "title": "Was passiert"
+        },
+        {
+          "text": "Du wählst, was in die Übersicht kommt und wo du sie liest. Sie ist ein Startpunkt für deinen Tag, kein weiteres Postfach, das du im Blick behalten musst.",
+          "title": "Du behältst die Kontrolle"
+        },
+        {
+          "text": "Zugang zu deinem Postfach und Kalender für die Verbindung, zum Beispiel über n8n oder Composio. Im Erstgespräch entscheiden wir gemeinsam, was in deinen Tagesstart gehört und was nicht.",
+          "title": "Was du brauchst"
+        }
+      ],
+      "detailIntro": "Jeden Morgen eine kurze Übersicht: wichtige E-Mails, dein Kalender und was noch offen ist. So startest du mit Überblick statt mit Suchen.",
+      "order": 4,
+      "slug": "dagstart-in-een-bericht",
+      "title": "Dein Tagesstart in einer Nachricht"
+    }
+  ],
+  "assistantTools": [
+    {
+      "description": "Der Motor deines Assistenten. Du baust Workflows wie ein Flussdiagramm: Etwas kommt rein, etwas passiert damit, etwas geht raus. n8n kann auf deinem eigenen Server laufen, sodass deine Daten mehr in deinen eigenen Händen bleiben. Stark, wenn es ernst und größer wird.",
+      "name": "n8n",
+      "officialUrl": "https://n8n.io",
+      "order": 1,
+      "plainName": "der Motor",
+      "slug": "n8n"
+    },
+    {
+      "description": "Die Mehrfachsteckdose zwischen deinem Assistenten und deinen Apps. Composio verbindet sich sicher mit Gmail, Kalender, Drive und Slack, sodass dein Assistent dort lesen und Dinge vorbereiten kann, ohne dass du programmieren oder Passwörter teilen musst.",
+      "name": "Composio",
+      "officialUrl": "https://composio.dev",
+      "order": 2,
+      "plainName": "die Mehrfachsteckdose",
+      "slug": "composio"
+    },
+    {
+      "description": "Visuell bauen mit Blöcken, die du zusammenziehst. Du siehst genau, was passiert, Schritt für Schritt. Gut, um schnell zu starten und zu verstehen, was dein Assistent tut, bevor du größer wirst.",
+      "name": "Make.com",
+      "officialUrl": "https://www.make.com",
+      "order": 3,
+      "plainName": "visuell bauen",
+      "slug": "make"
+    },
+    {
+      "description": "Der schnellste Start: fertige Verbindungen zwischen Tausenden von Apps, ohne technische Arbeit. Der einfachste Weg, um anzufangen; bei starker Nutzung können sich die Kosten summieren, und dann schauen wir gemeinsam, ob n8n oder Make.com günstiger ist.",
+      "name": "Zapier",
+      "officialUrl": "https://zapier.com",
+      "order": 4,
+      "plainName": "der schnellste Start",
+      "slug": "zapier"
+    }
+  ],
+  "stackGroups": [
+    {
+      "description": "Jede Website oder jedes Tool bekommt ein eigenes Repo auf GitHub. So siehst du genau, was sich geändert hat, kannst jederzeit zu einer früheren Version zurück und alles bleibt deins.",
+      "freeNote": "Kostenlos: GitHub-Grundlagen und VS Code. Kosten: nur für Extras wie großen Speicher oder kostenpflichtige Funktionen.",
+      "order": 1,
+      "title": "Code und Repos",
+      "tools": "GitHub · VS Code · HTML/CSS · Astro · Next.js"
+    },
+    {
+      "description": "Von einer einfachen WordPress-Website, die du selbst pflegst, bis zu einer schnellen Headless-Website mit Payload CMS oder Astro. Mit Crocoblock, Divi, Astra, Spectra oder Elementor, wenn das passt, oder Pages CMS und Sveltia, wenn es einfach bleiben soll. Wir wählen, was zu deinen Inhalten passt, nicht das Neueste.",
+      "freeNote": "Kostenlos: WordPress, Payload CMS und Astro sind Open Source. Kosten: Premium-Themes und Plugins wie Divi- oder Crocoblock-Lizenzen.",
+      "order": 2,
+      "title": "Website und CMS",
+      "tools": "WordPress · Crocoblock/CrocoBuilder · Divi · Astra · Spectra · Elementor · Payload CMS · Pages CMS · Sveltia · Astro (headless)"
+    },
+    {
+      "description": "Richte deine Domain und E-Mail sauber mit Cloudflare ein, bring deine Website schnell und sicher auf deinem eigenen VPS bei Netcup mit Coolify oder CloudPanel online und sorge für Backups, die du selbst wiederherstellen kannst. Enhance baue ich Schritt für Schritt ab.",
+      "freeNote": "Kostenlos: Cloudflare-Grundlagen für DNS und Pages. Kosten: dein Domainname und ein VPS- oder Hosting-Paket.",
+      "order": 3,
+      "title": "Domain und Hosting",
+      "tools": "Cloudflare (DNS, Pages und Workers) · eigener VPS bei Netcup · Coolify · CloudPanel · Enhance"
+    },
+    {
+      "description": "Ein persönlicher Assistent, der Anfragen auffängt, deinen Kalender aktuell hält und Admin-Arbeit vorbereitet, wie mein eigener Nod mit Hermes Agents auf meinem Server. Du gibst frei und sendest; der Assistent erledigt die wiederkehrende Arbeit.",
+      "freeNote": "Kostenlos starten geht mit n8n auf deinem eigenen Server. Kosten: Make.com, Zapier und Composio arbeiten mit Abos, sobald du sie stärker nutzt.",
+      "order": 4,
+      "title": "Automatisierung und Assistent",
+      "tools": "n8n · Composio · Make.com · Zapier · Nod · Hermes Agents"
+    },
+    {
+      "description": "Richte ein oder zwei KI-Assistenten klug auf Konten ein, die schon dir gehören, mit festen Anweisungen in einfacher Sprache, damit sie dir wirklich Arbeit abnehmen. In meinem eigenen Team hat jede Rolle ihren Platz: Lumo bereitet vor, Gemini und Antigravity entwerfen und helfen beim Bauen, Perplexity prüft Fakten, Muse behält den Überblick und kontrolliert, Muse Code baut, und ChatGPT, Claude, Copilot und Grok sind das Prüfteam. Nod ist mein eigener Bot auf meinem Server und Hermes Agents erledigen Arbeit im Hintergrund. Vibe von Mistral nutze ich kostenlos, Devin läuft aus und Replit ist Clines Nachfolger für schnelle Apps.",
+      "freeNote": "Kostenlos: die Basisversionen der meisten KI-Tools, auch Vibe. Kosten: ein kostenpflichtiges Abo, wenn du mehr oder schneller willst. Ich wechsle Abos bewusst durch und stoppe, was nichts bringt.",
+      "order": 5,
+      "title": "KI-Assistenten einrichten",
+      "tools": "ChatGPT Dots / Code · Gemini Agents / Antigravity · Claude Duet / Code · GitHub Copilot / Codespaces · Grok Bots · Nod-bot auf eigenem Server (über n8n) · Muse Assistent & Muse Code · Vibe von Mistral (Frankreich, kostenlos) · Lumo AI · Devin AI · Replit AI (Apps, früher Cline) · Perplexity · Hermes Agents · Figma · v0 · Google Stitch"
+    },
+    {
+      "description": "Google Workspace als Büro mit Gmail, Calendar und Drive auf deiner eigenen Domain, Proton Drive als Tresor für wichtige Dateien, Dropbox als Durchreichestelle zwischen Menschen und KIs, Obsidian als zweites Gehirn und Slack, Telegram und Beeper für Benachrichtigungen an einem Ort.",
+      "freeNote": "Kostenlos: Obsidian und die Grundlagen von Dropbox und Proton Drive. Kosten: Google Workspace pro Nutzer und mehr Speicher, wenn du wächst.",
+      "order": 6,
+      "title": "Büro und Dateien",
+      "tools": "Google Workspace · Gmail · Calendar · Drive · Proton Drive · Dropbox · Obsidian · Slack · Telegram · Beeper"
+    }
+  ],
+  "freeVsPaid": [
+    {
+      "label": "Kostenlos oder Open Source",
+      "value": "GitHub-Grundlagen, VS Code, WordPress, Payload CMS, Astro, Cloudflare-Grundlagen, n8n auf deinem eigenen Server"
+    },
+    {
+      "label": "Meist kostenpflichtig",
+      "value": "Domainname, VPS oder Hosting, Premium-Lizenzen (Divi, Crocoblock), Make.com/Zapier/Composio bei stärkerer Nutzung, KI-Abos"
+    },
+    {
+      "label": "Bei mir",
+      "value": "Kostenloses Erstgespräch von 20 Minuten; danach ein fester Betrag im Voraus, kein Pflichtabo"
+    }
+  ],
+  "stackTools": [
+    {
+      "aliases": [
+        "GitHub",
+        "repos",
+        "repo"
+      ],
+      "benefit": "Nichts geht unbemerkt kaputt: Du siehst jede Änderung und kannst immer zurück zu dem Stand von gestern. Und der Code gehört dir, nicht einer Agentur.",
+      "cost": "Die Grundlagen sind kostenlos; für Kundenarbeit nutze ich ein kostenpflichtiges Team-Konto.",
+      "group": "Bauen & Code",
+      "learn": "Wir erstellen gemeinsam dein erstes Repo und legen deine Website Schritt für Schritt hinein.",
+      "name": "GitHub",
+      "officialLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com"
+        }
+      ],
+      "order": 1,
+      "plainName": "der Tresor für deinen Code",
+      "slug": "github",
+      "what": "Hier lebt der Code deiner Website oder deines Tools, in einem eigenen Ordner, einem Repo, mit seiner ganzen Geschichte."
+    },
+    {
+      "aliases": [
+        "VS Code"
+      ],
+      "benefit": "Du kannst von jedem Gerät aus mitsehen und später Kleinigkeiten selbst anpassen, ohne teure Software zu installieren.",
+      "cost": "Kostenlos.",
+      "group": "Bauen & Code",
+      "learn": "Ich zeige dir, wo du sein musst und wovon du besser die Finger lässt.",
+      "name": "VS Code",
+      "officialLinks": [
+        {
+          "label": "VS Code",
+          "url": "https://code.visualstudio.com"
+        }
+      ],
+      "order": 2,
+      "plainName": "die Werkbank",
+      "slug": "vs-code",
+      "what": "Der Editor, in dem Code geschrieben und geändert wird. Bei mir läuft er auch im Browser auf meinem Server."
+    },
+    {
+      "aliases": [
+        "HTML/CSS",
+        "HTML",
+        "CSS"
+      ],
+      "benefit": "Schnelle, leichte Seiten ohne schwere Plugins, und du verstehst, was auf deiner eigenen Seite steht.",
+      "cost": "Kostenlos. Es ist die Sprache des Webs selbst.",
+      "group": "Bauen & Code",
+      "learn": "Wir fangen klein an: Text und Farbe auf deiner eigenen Seite ändern.",
+      "name": "HTML & CSS",
+      "officialLinks": [
+        {
+          "label": "MDN Web Docs",
+          "url": "https://developer.mozilla.org"
+        }
+      ],
+      "order": 3,
+      "plainName": "die Ziegel und die Farbe",
+      "slug": "html-css",
+      "what": "HTML ist Inhalt und Aufbau einer Seite, CSS entscheidet, wie sie aussieht. Für viele Websites ist das schon alles, was du brauchst."
+    },
+    {
+      "aliases": [
+        "Astro"
+      ],
+      "benefit": "Deine Website lädt schnell, schneidet bei Google besser ab und braucht wenig Pflege.",
+      "cost": "Kostenlos und Open Source.",
+      "group": "Bauen & Code",
+      "learn": "Passt gut, wenn du eine schnelle Website ohne kompliziertes CMS willst.",
+      "name": "Astro",
+      "officialLinks": [
+        {
+          "label": "Astro",
+          "url": "https://astro.build"
+        }
+      ],
+      "order": 4,
+      "plainName": "schnell und leicht bauen",
+      "slug": "astro",
+      "what": "Ein Baukasten, der deine Inhalte in fertige, sehr schnelle Seiten verwandelt."
+    },
+    {
+      "aliases": [
+        "Next.js"
+      ],
+      "benefit": "Wenn deine Idee von einer Website zu einer Web-App wächst, geht das ohne Neustart.",
+      "cost": "Kostenlos und Open Source; Hosting kann kostenlos starten.",
+      "group": "Bauen & Code",
+      "learn": "Nur, wenn dein Projekt es verlangt, nicht weil es gerade im Trend liegt.",
+      "name": "Next.js",
+      "officialLinks": [
+        {
+          "label": "Next.js",
+          "url": "https://nextjs.org"
+        }
+      ],
+      "order": 5,
+      "plainName": "für echte Web-Apps",
+      "slug": "nextjs",
+      "what": "Ein Framework für Websites, die mehr können müssen: einloggen, buchen, bezahlen, Dashboards."
+    },
+    {
+      "aliases": [
+        "WordPress"
+      ],
+      "benefit": "Du aktualisierst deine Öffnungszeiten, Preise und Neuigkeiten selbst, wann immer es dir passt.",
+      "cost": "Kostenlos und Open Source; du zahlst nur für Hosting und eventuelle Premium-Extras.",
+      "group": "Website & CMS",
+      "learn": "Wir richten es gemeinsam ein und ich bringe dir die fünf Knöpfe bei, die du wirklich brauchst.",
+      "name": "WordPress",
+      "officialLinks": [
+        {
+          "label": "WordPress",
+          "url": "https://wordpress.org"
+        }
+      ],
+      "order": 6,
+      "plainName": "pflege deine Website selbst",
+      "slug": "wordpress",
+      "what": "Das bekannteste System, um Seiten, Texte und Fotos selbst zu verwalten, ohne Code."
+    },
+    {
+      "aliases": [
+        "Crocoblock",
+        "CrocoBuilder"
+      ],
+      "benefit": "Funktionen, die du sonst bei teuren separaten Diensten mieten würdest, direkt in deiner eigenen Website.",
+      "cost": "Kostenpflichtige Lizenz; ich habe eine Lifetime-Lizenz und richte sie fertig für dich ein.",
+      "group": "Website & CMS",
+      "learn": "Wir bauen eine Funktion gemeinsam, danach kannst du den Rest selbst wiederholen.",
+      "name": "Crocoblock & CrocoBuilder",
+      "officialLinks": [
+        {
+          "label": "Crocoblock",
+          "url": "https://crocoblock.com"
+        }
+      ],
+      "order": 7,
+      "plainName": "Blöcke mit Superkräften",
+      "slug": "crocoblock",
+      "what": "Ein Satz Erweiterungen, mit dem WordPress mehr kann: Formulare, Filter, Buchungen, Mitgliederseiten und eigene Inhaltstypen."
+    },
+    {
+      "aliases": [
+        "Divi"
+      ],
+      "benefit": "Du siehst sofort, wie es aussehen wird, und kannst Seiten selbst anpassen.",
+      "cost": "Kostenpflichtige Lizenz; ich habe Divi 5 in meiner Werkzeugkiste.",
+      "group": "Website & CMS",
+      "learn": "Praktisch, wenn du visuell arbeitest und schnell Ergebnisse willst.",
+      "name": "Divi",
+      "officialLinks": [
+        {
+          "label": "Divi",
+          "url": "https://www.elegantthemes.com/gallery/divi/"
+        }
+      ],
+      "order": 8,
+      "plainName": "ziehen und ablegen",
+      "slug": "divi",
+      "what": "Ein visueller Baukasten, mit dem du Seiten durch Ziehen von Blöcken baust, ohne Code."
+    },
+    {
+      "aliases": [
+        "Astra",
+        "Spectra"
+      ],
+      "benefit": "Eine schnelle Website ohne schweren Baukasten, trotzdem sauber gestaltet.",
+      "cost": "Die Grundlagen sind kostenlos; ich nutze die kostenpflichtige Version für mehr Optionen.",
+      "group": "Website & CMS",
+      "learn": "Ein guter Start, wenn deine Website vor allem informiert.",
+      "name": "Astra & Spectra",
+      "officialLinks": [
+        {
+          "label": "Astra",
+          "url": "https://wpastra.com"
+        },
+        {
+          "label": "Spectra",
+          "url": "https://wpspectra.com"
+        }
+      ],
+      "order": 9,
+      "plainName": "ein leichtes, schnelles Theme",
+      "slug": "astra",
+      "what": "Astra ist ein leichtes WordPress-Theme, Spectra ergänzt den Standard-Editor um zusätzliche Blöcke."
+    },
+    {
+      "aliases": [
+        "Elementor"
+      ],
+      "benefit": "Viele Beispiele und Hilfe zu finden; praktisch, wenn deine Website schon damit gebaut ist.",
+      "cost": "Die Grundlagen sind kostenlos, Pro ist kostenpflichtig. Ich arbeite damit, wenn es schon da ist, und baue neue Websites lieber leichter.",
+      "group": "Website & CMS",
+      "learn": "Wir schauen gemeinsam, ob Bleiben oder Wechseln klüger ist.",
+      "name": "Elementor",
+      "officialLinks": [
+        {
+          "label": "Elementor",
+          "url": "https://elementor.com"
+        }
+      ],
+      "order": 10,
+      "plainName": "der bekannte Seitenbaukasten",
+      "slug": "elementor",
+      "what": "Ein weit verbreiteter visueller Baukasten für WordPress-Seiten."
+    },
+    {
+      "aliases": [
+        "Payload CMS"
+      ],
+      "benefit": "Inhalte einmal eingeben, überall nutzen: Website, App oder Newsletter. Und kein Plugin-Dschungel.",
+      "cost": "Kostenlos und Open Source.",
+      "group": "Website & CMS",
+      "learn": "Für alle, die größer denken als eine normale Website.",
+      "name": "Payload CMS",
+      "officialLinks": [
+        {
+          "label": "Payload CMS",
+          "url": "https://payloadcms.com"
+        }
+      ],
+      "order": 11,
+      "plainName": "Inhalt getrennt von der Form",
+      "slug": "payload-cms",
+      "what": "Ein modernes CMS, bei dem deine Inhalte getrennt von deiner Website stehen, die diese Inhalte sehr schnell zeigt. Das nennt man headless."
+    },
+    {
+      "aliases": [
+        "Pages CMS",
+        "Sveltia"
+      ],
+      "benefit": "Text selbst ändern, ohne Datenbank, Updates oder Login-Stress.",
+      "cost": "Kostenlos und Open Source.",
+      "group": "Website & CMS",
+      "learn": "Ideal für eine einfache Website, die du trotzdem selbst pflegen musst.",
+      "name": "Pages CMS & Sveltia",
+      "officialLinks": [
+        {
+          "label": "Pages CMS",
+          "url": "https://pagescms.org"
+        },
+        {
+          "label": "Sveltia CMS",
+          "url": "https://github.com/sveltia/sveltia-cms"
+        }
+      ],
+      "order": 12,
+      "plainName": "einfache Verwaltung ohne WordPress",
+      "slug": "pages-cms",
+      "what": "Kleine Verwaltungsoberflächen, in denen du den Text einer schnellen statischen Website bearbeitest, während alles sauber in GitHub bleibt."
+    },
+    {
+      "aliases": [
+        "Cloudflare",
+        "DNS",
+        "Pages",
+        "Workers"
+      ],
+      "benefit": "Deine Website ist schnell, sicher und bleibt online, auch mit vielen Besuchern.",
+      "cost": "Die Grundlagen sind kostenlos; ich nutze einen kostenpflichtigen Workers-Plan für mehr Leistung.",
+      "group": "Hosting & Server",
+      "learn": "Wir richten deine Domain gemeinsam richtig ein. Das ist die Basis von allem.",
+      "name": "Cloudflare",
+      "officialLinks": [
+        {
+          "label": "Cloudflare",
+          "url": "https://www.cloudflare.com"
+        }
+      ],
+      "order": 13,
+      "plainName": "die Haustür deiner Website",
+      "slug": "cloudflare",
+      "what": "Kümmert sich um deine Domain-Verweise (DNS), Sicherheit, Tempo und bringt schnelle Websites über Pages und Workers online."
+    },
+    {
+      "aliases": [
+        "Netcup",
+        "eigener VPS",
+        "VPS"
+      ],
+      "benefit": "Kein langsames Shared Hosting und keine Überraschungen: Du entscheidest, was darauf läuft.",
+      "cost": "Kostenpflichtig pro Monat, aber oft günstiger als viele separate Dienste zu stapeln.",
+      "group": "Hosting & Server",
+      "learn": "Ich bringe dir bei, was darauf läuft und wie du mitsehen kannst, ohne dass du Systemadministrator werden musst.",
+      "name": "Eigener VPS (Netcup)",
+      "officialLinks": [
+        {
+          "label": "Netcup",
+          "url": "https://www.netcup.com"
+        }
+      ],
+      "order": 14,
+      "plainName": "dein eigenes Stück Server",
+      "slug": "netcup-vps",
+      "what": "Dein eigener virtueller Server, auf dem ich Websites, Automatisierung und Tools laufen lasse. Ich verwalte fünf davon, jeder mit seiner eigenen Aufgabe."
+    },
+    {
+      "aliases": [
+        "Coolify"
+      ],
+      "benefit": "Von der Idee zur Live-Website in Minuten, auf deinem eigenen Server statt auf teuren Plattformen.",
+      "cost": "Kostenlos und Open Source; du zahlst nur für den Server.",
+      "group": "Hosting & Server",
+      "learn": "Wir bringen deine erste App gemeinsam live.",
+      "name": "Coolify",
+      "officialLinks": [
+        {
+          "label": "Coolify",
+          "url": "https://coolify.io"
+        }
+      ],
+      "order": 15,
+      "plainName": "Apps mit einem Klick online",
+      "slug": "coolify",
+      "what": "Ein Panel auf deinem eigenen Server, mit dem du Apps und Websites aus GitHub ausrollst."
+    },
+    {
+      "aliases": [
+        "CloudPanel"
+      ],
+      "benefit": "Ruhige, vorhersehbare Verwaltung für normale Websites.",
+      "cost": "Kostenlos; du zahlst nur für den Server.",
+      "group": "Hosting & Server",
+      "learn": "Praktisch, wenn du mehrere WordPress-Websites sauber verwalten willst.",
+      "name": "CloudPanel",
+      "officialLinks": [
+        {
+          "label": "CloudPanel",
+          "url": "https://www.cloudpanel.io"
+        }
+      ],
+      "order": 16,
+      "plainName": "Hosting sauber verwalten",
+      "slug": "cloudpanel",
+      "what": "Ein übersichtliches Panel für klassisches Hosting, vor allem WordPress-Websites mit E-Mail und Datenbanken."
+    },
+    {
+      "aliases": [
+        "Enhance"
+      ],
+      "benefit": "Für dich heißt das: weniger Abhängigkeit von einem Anbieter und niedrigere Fixkosten.",
+      "cost": "Ein kostenpflichtiges Panel; genau deshalb baue ich es ab.",
+      "group": "Hosting & Server",
+      "learn": "Wir wählen gemeinsam, wo deine Website am günstigsten und sichersten stehen kann.",
+      "name": "Enhance",
+      "officialLinks": [
+        {
+          "label": "Enhance",
+          "url": "https://enhance.com"
+        }
+      ],
+      "order": 17,
+      "plainName": "Hosting-Panel, wird abgebaut",
+      "slug": "enhance",
+      "what": "Ein Hosting-Panel, das ich für Kundenwebsites genutzt habe; diese Arbeit verlagere ich Schritt für Schritt auf meine eigenen Server mit Coolify und CloudPanel."
+    },
+    {
+      "aliases": [
+        "n8n"
+      ],
+      "benefit": "Wiederkehrende Arbeit verschwindet: Anfragen, Erinnerungen und Admin laufen von selbst, du gibst nur frei.",
+      "cost": "Kostenlos auf deinem eigenen Server; die Cloud-Version ist kostenpflichtig.",
+      "group": "Automatisierung",
+      "learn": "Wir fangen mit einer Aufgabe an, die dich jede Woche Zeit kostet.",
+      "name": "n8n",
+      "officialLinks": [
+        {
+          "label": "n8n",
+          "url": "https://n8n.io"
+        }
+      ],
+      "order": 18,
+      "plainName": "der Motor deines Assistenten",
+      "slug": "n8n",
+      "what": "Damit baust du Automatisierungen als Flussdiagramm: Wenn das passiert, tue jenes. Meins läuft auf meinem eigenen Server."
+    },
+    {
+      "aliases": [
+        "Make.com"
+      ],
+      "benefit": "Schnell gestartet und leicht zu verstehen, auch ohne technisches Wissen.",
+      "cost": "Kostenlos zum Starten; kostenpflichtig, sobald du mehr automatisierst.",
+      "group": "Automatisierung",
+      "learn": "Ein gutes erstes Tool, um Automatisierung kennenzulernen.",
+      "name": "Make.com",
+      "officialLinks": [
+        {
+          "label": "Make.com",
+          "url": "https://www.make.com"
+        }
+      ],
+      "order": 19,
+      "plainName": "Blöcke visuell ziehen",
+      "slug": "make",
+      "what": "Automatisiere, indem du Blöcke zusammenziehst, mit vielen fertigen Verbindungen."
+    },
+    {
+      "aliases": [
+        "Composio"
+      ],
+      "benefit": "Dein Assistent kann in deinen eigenen Konten wirklich etwas tun, mit deiner Erlaubnis und deinen Grenzen.",
+      "cost": "Kostenlos zum Starten; kostenpflichtig bei stärkerer Nutzung.",
+      "group": "Automatisierung",
+      "learn": "Wir verbinden zuerst eine App und testen in Ruhe, was der Assistent darf.",
+      "name": "Composio",
+      "officialLinks": [
+        {
+          "label": "Composio",
+          "url": "https://composio.dev"
+        }
+      ],
+      "order": 20,
+      "plainName": "die Steckdosenleiste",
+      "slug": "composio",
+      "what": "Verbindet deinen KI-Assistenten sicher mit Apps wie Gmail, Calendar, Drive und Slack, ohne dass du programmieren musst."
+    },
+    {
+      "aliases": [
+        "Zapier"
+      ],
+      "benefit": "Deine erste Automatisierung innerhalb von fünfzehn Minuten, ohne Code.",
+      "cost": "Kostenlos zum Starten; bei starker Nutzung summieren sich die Kosten, dann schauen wir uns n8n oder Make.com an.",
+      "group": "Automatisierung",
+      "learn": "Perfekt, um zu entdecken, was Automatisierung für dich tun kann.",
+      "name": "Zapier",
+      "officialLinks": [
+        {
+          "label": "Zapier",
+          "url": "https://zapier.com"
+        }
+      ],
+      "order": 21,
+      "plainName": "der schnellste Start",
+      "slug": "zapier",
+      "what": "Fertige Verbindungen zwischen tausenden Apps: Wenn hier etwas passiert, tue dort etwas."
+    },
+    {
+      "aliases": [
+        "Nod-bot",
+        "NOD bot",
+        "Nod"
+      ],
+      "benefit": "Der Beweis, dass es geht: Einen solchen Assistenten baue ich auch mit dir, auf deinen Konten und nach deinen Regeln.",
+      "cost": "Von mir auf meinem eigenen Server gebaut; für den Kunden ist kein Abo nötig.",
+      "group": "Automatisierung",
+      "learn": "Wir schauen gemeinsam, welche Aufgabe dein Assistent zuerst übernimmt.",
+      "name": "Nod-bot",
+      "officialLinks": [],
+      "order": 22,
+      "plainName": "mein eigener Bot auf meinem eigenen Server, über n8n",
+      "slug": "nod",
+      "what": "Mein selbstgebauter KI-Assistent auf meinem eigenen Server, verbunden mit n8n. Er behält den Überblick, meldet sich und bereitet Dinge vor."
+    },
+    {
+      "aliases": [
+        "Hermes Agents",
+        "Hermes"
+      ],
+      "benefit": "Arbeit, die sonst liegen bliebe, wird aufgegriffen, mit einer Nachricht, wenn sie fertig ist.",
+      "cost": "Läuft auf meinem eigenen Server mit ausgewählten KI-Modellen.",
+      "group": "Automatisierung",
+      "learn": "Nur dort einsetzen, wo es wirklich Zeit spart, nicht als Spielzeug.",
+      "name": "Hermes Agents",
+      "officialLinks": [
+        {
+          "label": "Hermes Agent",
+          "url": "https://hermes-agent.nousresearch.com"
+        }
+      ],
+      "order": 23,
+      "plainName": "Agenten, die Arbeit erledigen",
+      "slug": "hermes",
+      "what": "KI-Agenten, die auf meinem Server selbstständig Aufgaben ausführen, zum Beispiel prüfen und berichten."
+    },
+    {
+      "aliases": [
+        "Lumo AI",
+        "Lumo"
+      ],
+      "benefit": "Du bekommst keine losen Ideen, sondern einen ausgearbeiteten Plan, mit dem wir sofort loslegen können.",
+      "cost": "Ein kostenpflichtiges Abo in meinem Stack; für dich ist es im Coaching enthalten.",
+      "group": "KI-Team",
+      "learn": "Ich bringe dir bei, wie du deine eigene KI um solche Vorbereitung bittest.",
+      "name": "Lumo AI",
+      "officialLinks": [
+        {
+          "label": "Lumo AI",
+          "url": "https://lumo.proton.me"
+        }
+      ],
+      "order": 24,
+      "plainName": "der Vorbereiter",
+      "slug": "lumo",
+      "what": "Meine feste KI zur Vorbereitung: Pläne, Texte und Bauaufträge so aufsetzen, dass die Ausführung leicht wird."
+    },
+    {
+      "aliases": [
+        "ChatGPT Dots / Code",
+        "ChatGPT Dots",
+        "Dots",
+        "ChatGPT",
+        "Codex"
+      ],
+      "benefit": "Ein Assistent, der selbstständig weiterarbeitet und mit einem Ergebnis oder einer Entscheidung für dich zurückkommt, während der Baumeister deine Website oder dein Tool im Repo anpasst.",
+      "cost": "ChatGPT-Grundlagen sind kostenlos; Dots steckt in kostenpflichtigen Plänen wie Plus. Ich nutze ChatGPT als Kontrolle und Reserve, nicht als Fixkosten.",
+      "group": "KI-Team",
+      "learn": "Wir geben deinem Assistenten eine klare Verantwortung und schauen gemeinsam, was er liefert.",
+      "name": "ChatGPT Dots / Code",
+      "officialLinks": [
+        {
+          "label": "ChatGPT",
+          "url": "https://chatgpt.com"
+        },
+        {
+          "label": "ChatGPT Dots",
+          "url": "https://chatgpt.com/dots"
+        },
+        {
+          "label": "OpenAI Codex",
+          "url": "https://openai.com/codex/"
+        }
+      ],
+      "order": 25,
+      "plainName": "OpenAIs Assistent, immer an",
+      "slug": "chatgpt",
+      "what": "ChatGPT ist OpenAIs bekannter KI-Assistent. Mit Dots bekommt er einen eigenen Computer in der Cloud und arbeitet zwischen Gesprächen an einem Ziel weiter. Code (Codex) ist der Baumeister, der in deinem Code arbeitet."
+    },
+    {
+      "aliases": [
+        "Gemini Agents",
+        "Gemini",
+        "Antigravity"
+      ],
+      "benefit": "Schnell ein gutes erstes Design und Hilfe in den Google-Tools, die du schon nutzt.",
+      "cost": "In meinem Google Workspace enthalten; die Basisversion ist kostenlos.",
+      "group": "KI-Team",
+      "learn": "Wir richten Gemini auf deinem Konto ein, mit deinen Dokumenten als Grundlage.",
+      "name": "Gemini Agents / Antigravity",
+      "officialLinks": [
+        {
+          "label": "Gemini",
+          "url": "https://gemini.google.com"
+        },
+        {
+          "label": "Google Antigravity",
+          "url": "https://antigravity.google/"
+        }
+      ],
+      "order": 26,
+      "plainName": "Design und Agenten von Google",
+      "slug": "gemini",
+      "what": "Gemini ist Googles KI-Assistent für Fragen, Texte und Design. Gemini Agents und Antigravity sind die Arbeitsseite: Agenten, die Pläne machen, Code schreiben und Aufgaben ausführen, in der App, im Terminal oder in der Cloud."
+    },
+    {
+      "aliases": [
+        "Claude Duet / Code",
+        "Claude Duet",
+        "Duet",
+        "Claude Code",
+        "Claude"
+      ],
+      "benefit": "Stark bei langen Texten, sorgfältigem Nachdenken und Code-Prüfung. Ein gutes zweites Augenpaar neben dem Baumeister.",
+      "cost": "Die Grundlagen sind kostenlos; Duet und Code stecken in kostenpflichtigen Plänen. Ich nutze Claude vor allem als Kontrolle, ohne festes Abo.",
+      "group": "KI-Team",
+      "learn": "Wir lassen Claude bei einem echten Stück Arbeit mitsehen und vergleichen es ehrlich mit den anderen Assistenten.",
+      "name": "Claude Duet / Code",
+      "officialLinks": [
+        {
+          "label": "Claude",
+          "url": "https://claude.ai"
+        },
+        {
+          "label": "Claude Duet",
+          "url": "https://claude.ai/duet"
+        },
+        {
+          "label": "Claude Code",
+          "url": "https://claude.com/product/claude-code"
+        }
+      ],
+      "order": 27,
+      "plainName": "Anthropics proaktiver Assistent",
+      "slug": "claude",
+      "what": "Claude ist Anthropics KI. Duet ist der proaktive Assistent, der von sich aus meldet, was Aufmerksamkeit braucht, und auf seinem eigenen Cloud-Computer weiterarbeitet; Claude Code ist der Baumeister im Terminal. Achtung: Duet ist in Europa noch nicht verfügbar, es gibt eine Warteliste."
+    },
+    {
+      "aliases": [
+        "GitHub Copilot",
+        "Copilot",
+        "Codespaces"
+      ],
+      "benefit": "Schneller bauen und überall arbeiten, ohne erst einen Computer einzurichten.",
+      "cost": "Copilot hat eine kostenlose Basisversion; Codespaces rechnet Nutzungszeit ab. Ich nutze es als Extra, nicht als Basis.",
+      "group": "KI-Team",
+      "learn": "Praktisch, wenn du ab und zu in dein Repo schauen willst, ohne etwas zu installieren.",
+      "name": "GitHub Copilot / Codespaces",
+      "officialLinks": [
+        {
+          "label": "GitHub Copilot",
+          "url": "https://github.com/features/copilot"
+        },
+        {
+          "label": "GitHub Codespaces",
+          "url": "https://github.com/features/codespaces"
+        }
+      ],
+      "order": 28,
+      "plainName": "Hilfe in deinem Code und ein Arbeitsplatz in der Cloud",
+      "slug": "copilot",
+      "what": "Copilot ist GitHubs KI-Hilfe, die in deinem Code mitschreibt und mitdenkt. Codespaces ist ein kompletter Arbeitsplatz in der Cloud, damit du von jedem Gerät aus in deinem Repo arbeiten kannst."
+    },
+    {
+      "aliases": [
+        "Grok Bots",
+        "Grok Bot",
+        "Grok"
+      ],
+      "benefit": "Mehrere kleine Assistenten, jeder mit einer Aufgabe, zum Beispiel Recherche, Nachfassen oder ein Start in den Tag.",
+      "cost": "Grok-Grundlagen können kostenlos sein; Bots stecken in kostenpflichtigen Plänen. Ich verfolge es als Option, ohne Fixkosten.",
+      "group": "KI-Team",
+      "learn": "Wir vergleichen ehrlich, ob ein Bot neben deinem bestehenden Assistenten etwas bringt.",
+      "name": "Grok Bots",
+      "officialLinks": [
+        {
+          "label": "Grok",
+          "url": "https://grok.com"
+        },
+        {
+          "label": "Grok Bot",
+          "url": "https://x.ai/bot"
+        }
+      ],
+      "order": 29,
+      "plainName": "KI-Teamkollegen von xAI",
+      "slug": "grok",
+      "what": "Grok ist xAIs KI. Grok Bots sind benannte KI-Teamkollegen, jeder mit eigener Aufgabe, die auf einem gemeinsamen Cloud-Computer arbeiten und weitermachen, wenn du weg bist."
+    },
+    {
+      "aliases": [
+        "Muse Assistent",
+        "Muse"
+      ],
+      "benefit": "Nichts bleibt liegen: Termine, Kosten und offene Punkte werden im Blick behalten.",
+      "cost": "Ein kostenpflichtiger Assistent in meinem Stack.",
+      "group": "KI-Team",
+      "learn": "Einen solchen Assistenten richten wir auch für dich ein, auf deinen Konten.",
+      "name": "Muse Assistent",
+      "officialLinks": [
+        {
+          "label": "Muse",
+          "url": "https://muse.ai"
+        }
+      ],
+      "order": 30,
+      "plainName": "der persönliche Assistent",
+      "slug": "muse",
+      "what": "Mein Assistent für Kalender, E-Mail, Admin, Erinnerungen und das Prüfen von Ergebnissen."
+    },
+    {
+      "aliases": [
+        "Muse Code"
+      ],
+      "benefit": "Schneller bauen, ohne Qualität zu verlieren, weil jede Änderung in GitHub sichtbar bleibt.",
+      "cost": "Ein kostenpflichtiges Abo, in meinem Stack bewusst günstig gehalten.",
+      "group": "KI-Team",
+      "learn": "Das musst du nicht lernen; du siehst aber genau, was gebaut wird.",
+      "name": "Muse Code",
+      "officialLinks": [
+        {
+          "label": "Muse Code",
+          "url": "https://dev.meta.ai/products/muse-code"
+        }
+      ],
+      "order": 31,
+      "plainName": "der Baumeister im Terminal",
+      "slug": "muse-code",
+      "what": "Ein KI-Baumeister, der im Code eines Repos arbeitet: bauen, testen und anpassen, mit mir als Kontrolleur."
+    },
+    {
+      "aliases": [
+        "Vibe von Mistral",
+        "Vibe Mistral",
+        "Vibe",
+        "Mistral"
+      ],
+      "benefit": "Eine europäische KI als zusätzlicher Mitdenker und Kontrolleur, ohne Abo daran.",
+      "cost": "Eine kostenlose Version gibt es; kostenpflichtig geht auch, aber das habe ich gestoppt. Achte auf die Privatsphäre-Einstellung zum Training. Die stellen wir gemeinsam richtig ein.",
+      "group": "KI-Team",
+      "learn": "Wir nutzen Vibe als zweite Meinung zu einem Plan oder Text.",
+      "name": "Vibe von Mistral",
+      "officialLinks": [
+        {
+          "label": "Vibe (Mistral)",
+          "url": "https://chat.mistral.ai"
+        },
+        {
+          "label": "Mistral AI",
+          "url": "https://mistral.ai"
+        }
+      ],
+      "order": 32,
+      "plainName": "die französische KI, kostenlose Version",
+      "slug": "vibe",
+      "what": "Vibe ist Mistrals KI-Assistent aus Frankreich, früher Le Chat. Ich nutze die kostenlose Version; mein kostenpflichtiges Abo habe ich bewusst gestoppt, weil kostenlos für meinen Einsatz reichte."
+    },
+    {
+      "aliases": [
+        "Devin AI",
+        "Devin"
+      ],
+      "benefit": "Er zeigt, was eigenständige Baumeister können, aber auch, warum Prüfen und Kosten im Blick behalten nötig bleiben.",
+      "cost": "Kostenpflichtig; bei mir stoppt er, weil Lumo und Muse Code die Arbeit übernehmen.",
+      "group": "KI-Team",
+      "learn": "Das musst du nicht lernen; du siehst aber, wie ich Baumeister anleite und prüfe.",
+      "name": "Devin AI",
+      "officialLinks": [
+        {
+          "label": "Devin",
+          "url": "https://devin.ai"
+        }
+      ],
+      "order": 33,
+      "plainName": "der eigenständige Baumeister",
+      "slug": "devin",
+      "what": "Devin ist ein KI-Baumeister, der selbstständig an einem Auftrag in einem Repo arbeitet und eine fertige Änderung liefert. In meinem Stack läuft er aus; ich lasse das Abo stoppen."
+    },
+    {
+      "aliases": [
+        "Replit AI",
+        "Replit",
+        "Cline"
+      ],
+      "benefit": "Eine Idee schnell als funktionierende App sehen, ohne etwas zu installieren. Praktisch für eine erste Testversion.",
+      "cost": "Kostenlos zum Starten; kostenpflichtig für mehr Leistung und Veröffentlichen. Ich nutze es als Versuch, nicht als feste Basis.",
+      "group": "KI-Team",
+      "learn": "Wir machen gemeinsam eine kleine Test-App aus deiner Idee und entscheiden erst danach über echtes Bauen.",
+      "name": "Replit AI",
+      "officialLinks": [
+        {
+          "label": "Replit",
+          "url": "https://replit.com"
+        }
+      ],
+      "order": 34,
+      "plainName": "Apps im Browser bauen",
+      "slug": "replit",
+      "what": "Replit ist ein Online-Arbeitsplatz, um mit KI-Hilfe Apps zu bauen, direkt im Browser. Es hat Cline übernommen, den Baumeister, den ich früher genutzt habe."
+    },
+    {
+      "aliases": [
+        "Perplexity"
+      ],
+      "benefit": "Entscheidungen auf Basis von Quellen statt Bauchgefühl.",
+      "cost": "Die Grundlagen sind kostenlos; ich nutze es als Recherche-Ebene.",
+      "group": "KI-Team",
+      "learn": "Ich bringe dir bei, die richtigen Fragen zu stellen und Quellen zu prüfen.",
+      "name": "Perplexity",
+      "officialLinks": [
+        {
+          "label": "Perplexity",
+          "url": "https://www.perplexity.ai"
+        }
+      ],
+      "order": 35,
+      "plainName": "der Faktenfinder",
+      "slug": "perplexity",
+      "what": "Eine Such-KI, die Antworten gleich mit Quellen liefert, praktisch zum Prüfen von Fakten und Preisen."
+    },
+    {
+      "aliases": [
+        "Figma",
+        "v0",
+        "Google Stitch",
+        "Stitch"
+      ],
+      "benefit": "Du siehst im Voraus, was du bekommst, und kannst anpassen, solange es noch günstig ist.",
+      "cost": "Figma ist in meinem Stack ein kostenpflichtiges Jahresabo; v0 und Stitch können kostenlos starten.",
+      "group": "KI-Team",
+      "learn": "Wir skizzieren deine Seite gemeinsam und bauen sie erst danach wirklich.",
+      "name": "Figma, v0 & Google Stitch",
+      "officialLinks": [
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com"
+        },
+        {
+          "label": "v0",
+          "url": "https://v0.app"
+        },
+        {
+          "label": "Google Stitch",
+          "url": "https://stitch.withgoogle.com"
+        }
+      ],
+      "order": 36,
+      "plainName": "erst sehen, dann bauen",
+      "slug": "figma",
+      "what": "Design-Tools, um eine Website erst als Bild zu machen und zu besprechen, bevor Code ins Spiel kommt."
+    },
+    {
+      "aliases": [
+        "Google Workspace",
+        "Gmail",
+        "Calendar",
+        "Drive"
+      ],
+      "benefit": "Professionell mailen und zusammenarbeiten, und dein Assistent kann sicher darauf zugreifen.",
+      "cost": "Kostenpflichtig pro Nutzer; ich nutze es täglich.",
+      "group": "Büro & Dateien",
+      "learn": "Wir richten deine Domain, E-Mail und deinen Kalender in einem Zug richtig ein.",
+      "name": "Google Workspace",
+      "officialLinks": [
+        {
+          "label": "Google Workspace",
+          "url": "https://workspace.google.com"
+        }
+      ],
+      "order": 37,
+      "plainName": "das Büro",
+      "slug": "google-workspace",
+      "what": "Gmail, Calendar, Drive und Docs auf deiner eigenen Domain, sauber miteinander verbunden."
+    },
+    {
+      "aliases": [
+        "Proton Drive"
+      ],
+      "benefit": "Deine wichtigsten Dokumente sicher, getrennt vom Rest.",
+      "cost": "Kostenlos zum Starten; kostenpflichtig für mehr Platz.",
+      "group": "Büro & Dateien",
+      "learn": "Wir entscheiden gemeinsam, was in den Tresor gehört und was nicht.",
+      "name": "Proton Drive",
+      "officialLinks": [
+        {
+          "label": "Proton Drive",
+          "url": "https://proton.me/drive"
+        }
+      ],
+      "order": 38,
+      "plainName": "der Tresor",
+      "slug": "proton-drive",
+      "what": "Verschlüsselter Speicher für wichtige Dateien und Backups, in den nur du hineinkommst."
+    },
+    {
+      "aliases": [
+        "Dropbox"
+      ],
+      "benefit": "Übersichtliche Zusammenarbeit, auch wenn mehrere Menschen oder KIs an deinem Projekt arbeiten.",
+      "cost": "Die kostenlose Basisversion reicht für diese Durchreichestelle.",
+      "group": "Büro & Dateien",
+      "learn": "Ich bringe dir eine Ordnerstruktur bei, die Ruhe bringt.",
+      "name": "Dropbox",
+      "officialLinks": [
+        {
+          "label": "Dropbox",
+          "url": "https://www.dropbox.com"
+        }
+      ],
+      "order": 39,
+      "plainName": "die Durchreichestelle",
+      "slug": "dropbox",
+      "what": "Ein neutraler Ort, an dem meine KIs Arbeit aneinander weitergeben: Vorbereitung, Bauen und Prüfen, sauber in Ordnern."
+    },
+    {
+      "aliases": [
+        "Obsidian"
+      ],
+      "benefit": "Dein Wissen bleibt deins und lässt sich auch in zehn Jahren noch öffnen, ohne Abo.",
+      "cost": "Kostenlos für deinen eigenen Gebrauch.",
+      "group": "Büro & Dateien",
+      "learn": "Wir richten eine einfache Struktur für deine Ideen und Abläufe ein.",
+      "name": "Obsidian",
+      "officialLinks": [
+        {
+          "label": "Obsidian",
+          "url": "https://obsidian.md"
+        }
+      ],
+      "order": 40,
+      "plainName": "das zweite Gehirn",
+      "slug": "obsidian",
+      "what": "Notizen und Wissen lokal als einfache Textdateien gespeichert, miteinander verknüpft."
+    },
+    {
+      "aliases": [
+        "Slack",
+        "Telegram",
+        "Beeper"
+      ],
+      "benefit": "Du siehst auf einen Blick, was passiert ist und was Aufmerksamkeit braucht.",
+      "cost": "Die Grundlagen sind kostenlos; manche Extras sind kostenpflichtig und werden bewusst durchgetauscht.",
+      "group": "Büro & Dateien",
+      "learn": "Wir richten einen Benachrichtigungskanal ein, der zu dir passt.",
+      "name": "Slack, Telegram & Beeper",
+      "officialLinks": [
+        {
+          "label": "Slack",
+          "url": "https://slack.com"
+        },
+        {
+          "label": "Telegram",
+          "url": "https://telegram.org"
+        },
+        {
+          "label": "Beeper",
+          "url": "https://www.beeper.com"
+        }
+      ],
+      "order": 41,
+      "plainName": "Benachrichtigungen an einem Ort",
+      "slug": "communicatie",
+      "what": "Kanäle, in denen Benachrichtigungen aus Automatisierung und von Assistenten hereinkommen, gebündelt statt verstreut."
+    },
+    {
+      "aliases": [
+        "bewusst gestoppt"
+      ],
+      "benefit": "Von dieser Lektion profitierst du: kein Stapel Abos, nur was wirklich funktioniert.",
+      "cost": "Gestoppt heißt: null Euro. So soll es sein, wenn etwas nichts mehr bringt.",
+      "group": "Büro & Dateien",
+      "learn": "Wir schauen gemeinsam, welche Abos du streichen kannst.",
+      "name": "Bewusst gestoppt oder kostenlos",
+      "officialLinks": [],
+      "order": 42,
+      "plainName": "kostenbewusst wählen",
+      "slug": "gestopt",
+      "what": "Tools, die ich genutzt und bewusst gestoppt, abgebaut oder auf kostenlos zurückgebracht habe: Vibe von Mistral läuft jetzt kostenlos, Devin stoppt, und Cline ist Teil von Replit geworden."
+    }
+  ]
+}

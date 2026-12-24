@@ -25,6 +25,9 @@ const files = [
   { rel: "index.html", contentType: "text/html; charset=utf-8" },
   { rel: "content.json", contentType: "application/json; charset=utf-8" },
   { rel: "content.en.json", contentType: "application/json; charset=utf-8" },
+  { rel: "content.de.json", contentType: "application/json; charset=utf-8" },
+  { rel: "content.fr.json", contentType: "application/json; charset=utf-8" },
+  { rel: "content.es.json", contentType: "application/json; charset=utf-8" },
   { rel: "llms.txt", contentType: "text/plain; charset=utf-8" },
 ];
 for (const f of files) {

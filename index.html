@@ -637,6 +637,7 @@ section[data-view="assistent"] .assist__card .go,
 <li><button type="button" role="option" data-lang="en" aria-selected="false">EN</button></li>
 <li><button type="button" role="option" data-lang="de" aria-selected="false">DE</button></li>
 <li><button type="button" role="option" data-lang="fr" aria-selected="false">FR</button></li>
+<li><button type="button" role="option" data-lang="es" aria-selected="false">ES</button></li>
 <li class="dd__note" id="langNote">Vertaalde versie volgt</li>
 </ul></div>
 <div class="dd" id="ddTheme">
@@ -663,7 +664,83 @@ klaar om later los te koppelen (statisch of Payload CMS). -->
 var currentShowView = null;
 function renderSite(C, lang){
 var U = C.ui || {};
-var T = lang==='en' ? {
+var T = lang==='de' ? {
+assistantBtn:'Persönlicher Assistent', more:'Mehr Erklärung', official:'Offizielle Website',
+allTerms:'Alle Begriffe, einzeln erklärt', allTools:'Alle Werkzeuge, einzeln erklärt',
+benefit:'Was du davon hast', costQ:'Kostenlos oder bezahlt?', learnTogether:'So lernen wir es zusammen',
+moreTools:'Mehr Werkzeuge', ownBuild:'Eigenbau, keine offizielle Website. Gebaut mit <a href="#tool-n8n">n8n</a> auf meinem eigenen Server.',
+moreToolsText:'Das ist ein Stück des ganzen Stacks. Auf der <a href="#stack">Stack-Seite</a> steht alles beisammen, und in <a href="./llms.txt">llms.txt</a> dieselbe Erklärung als reiner Text für KI.',
+wantThis:'Willst du das auch für dein Unternehmen oder Projekt?', intake:'Kostenloses Kennenlernen planen (20 Min.)',
+contactAria:'Zum Kontaktformular',
+dienstNote:'Alle Fachwörter oben verlinken auf ihre eigene Erklärseite. Zurück zu <a href="#werk">allen sechs Teilen</a> oder sieh dir den <a href="#stack">ganzen Stack</a> an.',
+voorbeeldLabel:'03 \u00b7 Assistent \u00b7 Beispiel',
+voorbeeldNote:'Zurück zu <a href="#assistent">allen vier Beispielen</a> oder sieh dir den <a href="#stack">ganzen Stack</a> an.',
+stapLabel:'04 \u00b7 Vorgehen \u00b7 Schritt ', stapBack:'Zurück zu <a href="#aanpak">allen vier Schritten</a>',
+stapNext:' oder weiter zu <a href="#stap-', stapWord:'Schritt ',
+tariefLabel:'05 \u00b7 Tarif \u00b7 ',
+tariefNote:'Zurück zu <a href="#tarief">allen vier Tarifen</a> oder sieh dir erst das <a href="#aanpak">Vorgehen in vier Schritten</a> an.',
+inPractice:'In der Praxis', further:'Weiter schauen',
+furtherText:'Alle Begriffe stehen beisammen bei <a href="#mensentaal">Jargon</a>, und alle Werkzeuge auf der <a href="#stack">Stack-Seite</a>. Fachwörter in diesem Text verlinken auf ihre eigene Erklärung.',
+wantTogether:'Willst du das zusammen an deinem eigenen Projekt einrichten?',
+fName:'Dein Name', fNamePh:'Z. B. Sam', fEmail:'Deine E-Mail-Adresse', fEmailPh:'du@beispiel.de',
+fStart:'Womit willst du starten?', fIntake:'Kostenloses Kennenlernen (20 Min.)', fDontKnow:'Ich weiß es noch nicht',
+fBuild:'Was willst du bauen?', fBuildPh:'In zwei Sätzen: was soll entstehen?',
+fStuck:'Wo hängst du gerade fest?', fStuckPh:'Domain, Hosting, WordPress, Assistent\u2026',
+fSend:'Anfrage senden', fNote:'Senden öffnet dein eigenes E-Mail-Programm mit allem ausgefüllt. Deine Daten gehen nirgendwo sonst hin.',
+mailHi:'Hallo BENjamin,', mailName:'Name: ', mailStart:'Starten mit: ', mailBuild:'Was ich bauen will:',
+mailStuck:'Wo ich festhänge:', mailSubject:'Anfrage über datalabcoach.nl \u2014 '
+} : lang==='fr' ? {
+assistantBtn:'Assistant personnel', more:'Plus d\'explication', official:'Site officiel',
+allTerms:'Tous les termes, expliqués un par un', allTools:'Tous les outils, expliqués un par un',
+benefit:'Ce que tu en retires', costQ:'Gratuit ou payant ?', learnTogether:'Comment on l\'apprend ensemble',
+moreTools:'Plus d\'outils', ownBuild:'Construction maison, pas de site officiel. Construit avec <a href="#tool-n8n">n8n</a> sur mon propre serveur.',
+moreToolsText:'C\'est une pièce de toute la stack. Sur la <a href="#stack">page Stack</a> tout est réuni, et dans <a href="./llms.txt">llms.txt</a> la même explication en texte brut pour l\'IA.',
+wantThis:'Tu veux ça aussi pour ton entreprise ou ton projet ?', intake:'Planifier un premier échange gratuit (20 min)',
+contactAria:'Vers le formulaire de contact',
+dienstNote:'Tous les mots techniques ci-dessus mènent à leur propre page d\'explication. Retour aux <a href="#werk">six parties</a> ou voir <a href="#stack">toute la stack</a>.',
+voorbeeldLabel:'03 \u00b7 Assistant \u00b7 Exemple',
+voorbeeldNote:'Retour aux <a href="#assistent">quatre exemples</a> ou voir <a href="#stack">toute la stack</a>.',
+stapLabel:'04 \u00b7 Approche \u00b7 Étape ', stapBack:'Retour aux <a href="#aanpak">quatre étapes</a>',
+stapNext:' ou continuer vers <a href="#stap-', stapWord:'étape ',
+tariefLabel:'05 \u00b7 Tarif \u00b7 ',
+tariefNote:'Retour aux <a href="#tarief">quatre tarifs</a> ou voir d\'abord l\'<a href="#aanpak">approche en quatre étapes</a>.',
+inPractice:'En pratique', further:'Continuer à explorer',
+furtherText:'Tous les termes sont réunis sur <a href="#mensentaal">Jargon</a>, et tous les outils sur la <a href="#stack">page Stack</a>. Les mots techniques de ce texte mènent à leur propre explication.',
+wantTogether:'Tu veux mettre ça en place ensemble sur ton propre projet ?',
+fName:'Ton nom', fNamePh:'Par ex. Sam', fEmail:'Ton adresse e-mail', fEmailPh:'toi@exemple.fr',
+fStart:'Par quoi veux-tu commencer ?', fIntake:'Premier échange gratuit (20 min)', fDontKnow:'Je ne sais pas encore',
+fBuild:'Que veux-tu construire ?', fBuildPh:'En deux phrases : qu\'est-ce qui doit exister ?',
+fStuck:'Où es-tu bloqué en ce moment ?', fStuckPh:'Domaine, hébergement, WordPress, assistant\u2026',
+fSend:'Envoyer la demande', fNote:'L\'envoi ouvre ton propre programme e-mail avec tout déjà rempli. Tes données ne vont nulle part ailleurs.',
+mailHi:'Bonjour BENjamin,', mailName:'Nom : ', mailStart:'Commencer par : ', mailBuild:'Ce que je veux construire :',
+mailStuck:'Où je suis bloqué :', mailSubject:'Demande via datalabcoach.nl \u2014 '
+} : lang==='es' ? {
+assistantBtn:'Asistente personal', more:'Más explicación', official:'Sitio web oficial',
+allTerms:'Todos los términos, explicados uno a uno', allTools:'Todas las herramientas, explicadas una a una',
+benefit:'Qué te aporta', costQ:'¿Gratis o de pago?', learnTogether:'Cómo lo aprendemos juntos',
+moreTools:'Más herramientas', ownBuild:'Construcción propia, sin sitio oficial. Hecho con <a href="#tool-n8n">n8n</a> en mi propio servidor.',
+moreToolsText:'Esto es una pieza de todo el stack. En la <a href="#stack">página Stack</a> está todo junto, y en <a href="./llms.txt">llms.txt</a> la misma explicación como texto plano para IA.',
+wantThis:'¿Quieres esto también para tu empresa o proyecto?', intake:'Reservar una primera llamada gratuita (20 min)',
+contactAria:'Al formulario de contacto',
+dienstNote:'Todas las palabras técnicas de arriba enlazan a su propia página de explicación. Volver a <a href="#werk">las seis partes</a> o ver <a href="#stack">todo el stack</a>.',
+voorbeeldLabel:'03 \u00b7 Asistente \u00b7 Ejemplo',
+voorbeeldNote:'Volver a <a href="#assistent">los cuatro ejemplos</a> o ver <a href="#stack">todo el stack</a>.',
+stapLabel:'04 \u00b7 Enfoque \u00b7 Paso ', stapBack:'Volver a <a href="#aanpak">los cuatro pasos</a>',
+stapNext:' o seguir a <a href="#stap-', stapWord:'paso ',
+tariefLabel:'05 \u00b7 Tarifa \u00b7 ',
+tariefNote:'Volver a <a href="#tarief">las cuatro tarifas</a> o ver primero el <a href="#aanpak">enfoque en cuatro pasos</a>.',
+inPractice:'En la práctica', further:'Seguir explorando',
+furtherText:'Todos los términos están juntos en <a href="#mensentaal">Jerga</a>, y todas las herramientas en la <a href="#stack">página Stack</a>. Las palabras técnicas de este texto enlazan a su propia explicación.',
+wantTogether:'¿Quieres montar esto juntos en tu propio proyecto?',
+fName:'Tu nombre', fNamePh:'Por ej. Sam', fEmail:'Tu correo electrónico', fEmailPh:'tu@ejemplo.es',
+fStart:'¿Con qué quieres empezar?', fIntake:'Primera llamada gratuita (20 min)', fDontKnow:'Aún no lo sé',
+fBuild:'¿Qué quieres construir?', fBuildPh:'En dos frases: ¿qué tiene que haber?',
+fStuck:'¿Dónde estás atascado ahora?', fStuckPh:'Dominio, alojamiento, WordPress, asistente\u2026',
+fSend:'Enviar solicitud', fNote:'Enviar abre tu propio programa de correo con todo ya rellenado. Tus datos no van a ningún otro sitio.',
+mailHi:'Hola BENjamin,', mailName:'Nombre: ', mailStart:'Empezar con: ', mailBuild:'Lo que quiero construir:',
+mailStuck:'Dónde estoy atascado:', mailSubject:'Solicitud vía datalabcoach.nl \u2014 '
+} : lang==='en' ? {
+
 assistantBtn:'Personal assistant', more:'More explanation', official:'Official website',
 allTerms:'All terms, explained one by one', allTools:'All tools, explained one by one',
 benefit:'What you get out of it', costQ:'Free or paid?', learnTogether:'How we learn it together',
@@ -1320,7 +1397,8 @@ var flags = {
 nl:'<svg viewBox="0 0 18 12" width="18" height="12"><rect width="18" height="4" fill="#AE1C28"/><rect y="4" width="18" height="4" fill="#fff"/><rect y="8" width="18" height="4" fill="#21468B"/></svg>',
 en:'<svg viewBox="0 0 18 12" width="18" height="12"><rect width="18" height="12" fill="#012169"/><path d="M0 0l18 12M18 0L0 12" stroke="#fff" stroke-width="2.4"/><path d="M0 0l18 12M18 0L0 12" stroke="#C8102E" stroke-width="1.2"/><path d="M9 0v12M0 6h18" stroke="#fff" stroke-width="3.4"/><path d="M9 0v12M0 6h18" stroke="#C8102E" stroke-width="1.8"/></svg>',
 de:'<svg viewBox="0 0 18 12" width="18" height="12"><rect width="18" height="4" fill="#000"/><rect y="4" width="18" height="4" fill="#DD0000"/><rect y="8" width="18" height="4" fill="#FFCE00"/></svg>',
-fr:'<svg viewBox="0 0 18 12" width="18" height="12"><rect width="6" height="12" fill="#0055A4"/><rect x="6" width="6" height="12" fill="#fff"/><rect x="12" width="6" height="12" fill="#EF4135"/></svg>'
+fr:'<svg viewBox="0 0 18 12" width="18" height="12"><rect width="6" height="12" fill="#0055A4"/><rect x="6" width="6" height="12" fill="#fff"/><rect x="12" width="6" height="12" fill="#EF4135"/></svg>',
+es:'<svg viewBox="0 0 18 12" width="18" height="12"><rect width="18" height="12" fill="#AA151B"/><rect y="3" width="18" height="6" fill="#F1BF00"/></svg>'
 };
 var flagEl = document.getElementById('langFlag');
 var note = document.getElementById('langNote');
@@ -1333,21 +1411,20 @@ b.setAttribute('aria-selected', b.dataset.lang===code?'true':'false');
 var f = flags[b.dataset.lang];
 if(f && !b.querySelector('svg')) b.insertAdjacentHTML('afterbegin', f+' ');
 });
-if(code==='nl' || code==='en') note.classList.remove('show');
-else note.classList.add('show');
+note.classList.remove('show');
 try{localStorage.setItem('dlc-lang',code);}catch(e){}
 }
 langBtns.forEach(function(b){b.addEventListener('click',function(){
 var code = b.dataset.lang;
 setLang(code);
-if(code==='nl' || code==='en'){
+{
 closeAll(null);
 document.querySelector('#ddLang .dd__btn').focus();
 loadLang(code);
 }
 });});
 var savedLang=null; try{savedLang=localStorage.getItem('dlc-lang');}catch(e){}
-var initLang = (savedLang==='en') ? 'en' : 'nl';
+var initLang = ['en','de','fr','es'].indexOf(savedLang)>=0 ? savedLang : 'nl';
 setLang(initLang);
 var themeBtns = document.querySelectorAll('#ddTheme [data-theme]');
 function setTheme(t){
@@ -1364,14 +1441,19 @@ document.querySelector('#ddTheme .dd__btn').focus();
 });});
 setTheme(document.documentElement.dataset.theme||'light');
 function loadLang(code){
-var file = (code==='en') ? 'content.en.json' : 'content.json';
+var file = (code==='nl') ? 'content.json' : 'content.'+code+'.json';
 document.documentElement.lang = code;
 var dl=document.querySelector('#ddLang .dd__btn'), dt=document.querySelector('#ddTheme .dd__btn');
-if(dl) dl.setAttribute('aria-label', code==='en'?'Choose language':'Taal kiezen');
-if(dt) dt.setAttribute('aria-label', code==='en'?'Choose theme':'Thema kiezen');
+var AR={nl:['Taal kiezen','Thema kiezen','Tekst kleiner','Tekst groter'],
+en:['Choose language','Choose theme','Smaller text','Larger text'],
+de:['Sprache wählen','Thema wählen','Text kleiner','Text größer'],
+fr:['Choisir la langue','Choisir le thème','Texte plus petit','Texte plus grand'],
+es:['Elegir idioma','Elegir tema','Texto más pequeño','Texto más grande']}[code]||[];
+if(dl) dl.setAttribute('aria-label', AR[0]);
+if(dt) dt.setAttribute('aria-label', AR[1]);
 var fm=document.getElementById('fsMinus'), fp=document.getElementById('fsPlus');
-if(fm) fm.setAttribute('aria-label', code==='en'?'Smaller text':'Tekst kleiner');
-if(fp) fp.setAttribute('aria-label', code==='en'?'Larger text':'Tekst groter');
+if(fm) fm.setAttribute('aria-label', AR[2]);
+if(fp) fp.setAttribute('aria-label', AR[3]);
 fetch(file).then(function(r){
 if(!r.ok) throw new Error('HTTP '+r.status);
 return r.json();
@@ -1383,7 +1465,7 @@ document.getElementById('app').innerHTML='<section class="sec"><h2>Even geduld</
 });
 }
 var startLang=null; try{startLang=localStorage.getItem('dlc-lang');}catch(e){}
-loadLang(startLang==='en'?'en':'nl');
+loadLang(['en','de','fr','es'].indexOf(startLang)>=0?startLang:'nl');
 </script>
 <script>
 /* Ronde 46: tekstgrootte 5 standen via root font-size,
