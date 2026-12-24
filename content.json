@@ -909,6 +909,21 @@
         {
           "text": "Korte actielijst achteraf"
         }
+      ],
+      "detailIntro": "Eén gerichte sessie om je grootste blokkade weg te halen. DNS oplossen, VPS controleren of een pagina live krijgen.",
+      "detailBlocks": [
+        {
+          "title": "Voor wie dit past",
+          "text": "Je hebt één concrete blokkade: DNS die niet klopt, een VPS die je wilt laten controleren of een pagina die live moet. Je wilt dat in één sessie oplossen en snappen wat er gebeurde."
+        },
+        {
+          "title": "Wat je krijgt",
+          "text": "60 minuten 1-op-1 met live scherm delen, direct op jouw eigen project. Achteraf krijg je een korte actielijst, zodat je zelf verder kunt."
+        },
+        {
+          "title": "Prijs en stoppen",
+          "text": "€ 27,50 incl. btw voor de sessie. Geen abonnement en niets dat vanzelf doorloopt; daarna beslis je zelf of je meer wilt."
+        }
       ]
     },
     {
@@ -929,6 +944,21 @@
         },
         {
           "text": "Alles blijft in jouw eigendom"
+        }
+      ],
+      "detailIntro": "We bouwen stap voor stap door tot je site echt live staat. Domein, hosting, bouw, CMS en deploy in jouw eigen tempo.",
+      "detailBlocks": [
+        {
+          "title": "Voor wie dit past",
+          "text": "Je wilt je hele site echt live krijgen en stap voor stap bouwen: domein, hosting, bouw, CMS en deploy, in jouw eigen tempo en op jouw eigen accounts."
+        },
+        {
+          "title": "Wat je krijgt",
+          "text": "Meerdere sessies met een helder pakketbedrag vooraf en geen losse verrassingsuren. Alles wat we bouwen blijft in jouw eigendom."
+        },
+        {
+          "title": "Prijs en stoppen",
+          "text": "€ 135–265 incl. btw, afhankelijk van wat er nodig is; dat bedrag spreken we vooraf af. Het traject stopt automatisch, er verlengt niets vanzelf."
         }
       ]
     },
@@ -951,6 +981,21 @@
         {
           "text": "Ideaal als stok achter de deur"
         }
+      ],
+      "detailIntro": "Jij bouwt zelf door en stelt tussendoor vragen. Ik denk mee en wijs je binnen één werkdag de juiste kant op.",
+      "detailBlocks": [
+        {
+          "title": "Voor wie dit past",
+          "text": "Je bouwt zelf door en wilt tussendoor vragen kunnen stellen via mail of chat, zonder elke keer een sessie te plannen."
+        },
+        {
+          "title": "Wat je krijgt",
+          "text": "Ik denk mee en wijs je binnen één werkdag de juiste kant op. Handig als stok achter de deur om echt door te bouwen."
+        },
+        {
+          "title": "Prijs en stoppen",
+          "text": "€ 19,50 incl. btw voor een vaste periode, bijvoorbeeld 30 dagen. Het verlengt nooit vanzelf; stoppen hoeft dus niet, het eindigt gewoon."
+        }
       ]
     },
     {
@@ -971,6 +1016,21 @@
         },
         {
           "text": "Direct zelf beheren"
+        }
+      ],
+      "detailIntro": "Een eigen Payload CMS of WordPress-inrichting plus een overzichtelijk CRM — zodat je zelf klanten en inhoud bijhoudt.",
+      "detailBlocks": [
+        {
+          "title": "Voor wie dit past",
+          "text": "Je site staat, maar je wilt zelf klanten en inhoud bijhouden in een overzichtelijk systeem in plaats van losse lijstjes en mailboxen."
+        },
+        {
+          "title": "Wat je krijgt",
+          "text": "Een eigen Payload CMS of WordPress-inrichting plus een overzichtelijk CRM, ingericht op jouw werkwijze, met een korte overdrachtssessie zodat je direct zelf beheert."
+        },
+        {
+          "title": "Prijs en stoppen",
+          "text": "€ 250–400 incl. btw als uitbreiding, afhankelijk van de inrichting. Geen verplichte doorlopende kosten bij mij; je accounts en gegevens blijven van jou."
         }
       ]
     }

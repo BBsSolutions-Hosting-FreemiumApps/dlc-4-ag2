@@ -899,7 +899,32 @@
       "isFeatured": false,
       "stopsAutomatically": true,
       "description": "A focused 1-on-1 session to unblock one specific problem or set up your foundation.",
-      "highlights": []
+      "highlights": [
+        {
+          "text": "Live screen sharing"
+        },
+        {
+          "text": "Directly on your own project"
+        },
+        {
+          "text": "Short action list afterwards"
+        }
+      ],
+      "detailIntro": "A focused 1-on-1 session to unblock one specific problem or set up your foundation.",
+      "detailBlocks": [
+        {
+          "title": "Who this fits",
+          "text": "You have one concrete blocker: DNS that is not right, a VPS you want checked, or a page that needs to go live. You want to solve it in one session and understand what happened."
+        },
+        {
+          "title": "What you get",
+          "text": "60 minutes 1-on-1 with live screen sharing, directly on your own project. Afterwards you receive a short action list so you can continue yourself."
+        },
+        {
+          "title": "Price and stopping",
+          "text": "€ 27.50 incl. VAT for the session. No subscription and nothing that continues by itself; afterwards you decide if you want more."
+        }
+      ]
     },
     {
       "order": 2,
@@ -910,7 +935,32 @@
       "isFeatured": true,
       "stopsAutomatically": true,
       "description": "Step-by-step guidance to get your complete website, hosting or assistant live.",
-      "highlights": []
+      "highlights": [
+        {
+          "text": "Clear package price upfront"
+        },
+        {
+          "text": "No surprise hourly billing"
+        },
+        {
+          "text": "Everything stays your property"
+        }
+      ],
+      "detailIntro": "Step-by-step guidance to get your complete website, hosting or assistant live.",
+      "detailBlocks": [
+        {
+          "title": "Who this fits",
+          "text": "You want your complete site really live, built step by step: domain, hosting, build, CMS and deploy, at your pace and on your own accounts."
+        },
+        {
+          "title": "What you get",
+          "text": "Multiple sessions with a clear package price upfront and no surprise hourly billing. Everything we build stays your property."
+        },
+        {
+          "title": "Price and stopping",
+          "text": "€ 135–265 incl. VAT, depending on what is needed; we agree that amount upfront. The trajectory stops automatically, nothing renews by itself."
+        }
+      ]
     },
     {
       "order": 3,
@@ -921,7 +971,32 @@
       "isFeatured": false,
       "stopsAutomatically": true,
       "description": "Short remote check or fix when you just need a quick push in the right direction.",
-      "highlights": []
+      "highlights": [
+        {
+          "text": "Fixed period (e.g. 30 days)"
+        },
+        {
+          "text": "Never renews by itself"
+        },
+        {
+          "text": "A helpful push to keep building"
+        }
+      ],
+      "detailIntro": "Short remote check or fix when you just need a quick push in the right direction.",
+      "detailBlocks": [
+        {
+          "title": "Who this fits",
+          "text": "You keep building yourself and want to ask questions by mail or chat in between, without scheduling a session every time."
+        },
+        {
+          "title": "What you get",
+          "text": "I think along and point you in the right direction within one working day. Useful as a push to actually keep building."
+        },
+        {
+          "title": "Price and stopping",
+          "text": "€ 19.50 incl. VAT for a fixed period, for example 30 days. It never renews by itself, so there is nothing to cancel; it simply ends."
+        }
+      ]
     },
     {
       "order": 4,
@@ -932,7 +1007,32 @@
       "isFeatured": false,
       "stopsAutomatically": true,
       "description": "Complete setup of a headless CMS, CRM or automation workflow tailored to your business.",
-      "highlights": []
+      "highlights": [
+        {
+          "text": "Set up for your way of working"
+        },
+        {
+          "text": "Short handover session"
+        },
+        {
+          "text": "Manage it yourself right away"
+        }
+      ],
+      "detailIntro": "Complete setup of a headless CMS, CRM or automation workflow tailored to your business.",
+      "detailBlocks": [
+        {
+          "title": "Who this fits",
+          "text": "Your site is live, but you want to keep track of customers and content in one clear system instead of separate lists and mailboxes."
+        },
+        {
+          "title": "What you get",
+          "text": "Your own Payload CMS or WordPress setup plus a clear CRM, set up for your way of working, with a short handover session so you manage it yourself right away."
+        },
+        {
+          "title": "Price and stopping",
+          "text": "€ 250–400 incl. VAT as an extension, depending on the setup. No mandatory ongoing costs with me; your accounts and data stay yours."
+        }
+      ]
     }
   ],
   "assistantExamples": [

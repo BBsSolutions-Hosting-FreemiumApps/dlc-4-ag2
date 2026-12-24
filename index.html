@@ -254,6 +254,13 @@ section[data-view="aanpak"] .route__list li:hover{border-color:var(--band-accent
 section[data-view="aanpak"] .route__list li:hover h3{color:var(--band-accent)}
 @media (max-width:1024px){
 section[data-view="aanpak"] .route__list a{padding:12px}}
+/* Ronde 9: tariefblokken als hele-blok links, zelfde uitstraling
+   op mobiel, tablet en desktop als assistent/aanpak. */
+section[data-view="tarief"] .fare__row .go{display:flex;align-items:center;gap:8px;
+margin-top:12px;font:500 var(--fs-xs)/1.6 var(--font-mono);
+letter-spacing:.1em;text-transform:uppercase;color:var(--band-accent)}
+section[data-view="tarief"] a.fare__row:hover{border-color:var(--band-accent)}
+section[data-view="tarief"] a.fare__row:hover h3{color:var(--band-accent)}
 </style>
 </head>
 <body>
@@ -449,11 +456,12 @@ var tarief = '<section class="sec view" id="tarief" data-view="tarief" hidden><d
 + '<h2>'+headline(H.tariefSection.headline)+'</h2>'
 + '<p class="sec__intro rise">'+linkify(H.tariefSection.intro)+'</p></div>'
 + '<div class="fare">' + C.pricingTiers.slice().sort(byOrder).map(function(t){
-var hl = (t.highlights||[]).map(function(x){return linkify(x.text);}).join(' · ');
-return '<div class="fare__row rise'+(t.isFeatured?' is-featured':'')+'" data-slug="'+esc(t.slug)+'">'
+var hl = (t.highlights||[]).map(function(x){return esc(x.text);}).join(' · ');
+return '<a class="fare__row rise'+(t.isFeatured?' is-featured':'')+'" data-slug="'+esc(t.slug)+'" href="#tarief-'+esc(t.slug)+'">'
 + '<div><h3>'+esc(t.name)+'</h3><span class="format">'+esc(t.formatLabel)+'</span></div>'
-+ '<div><p>'+linkify(t.description)+'</p>'+(hl?'<p>'+hl+'</p>':'')+'</div>'
-+ '<span class="price">'+esc(t.priceLabel)+'</span></div>';
++ '<div><p>'+esc(t.description)+'</p>'+(hl?'<p>'+hl+'</p>':'')+'</div>'
++ '<span class="price">'+esc(t.priceLabel)+'</span>'
++ '<span class="go">Meer uitleg <i aria-hidden="true">→</i></span></a>';
 }).join('') + '</div>'
 + '<div class="fare__note rise"><p>'+linkify(H.tariefSection.footnote)+'</p></div></section>';
 var stack = '<section class="sec view" id="stack" data-view="stack" hidden>'
@@ -561,6 +569,23 @@ return '<div class="assist__card rise"><h3>'+esc(b.title)+'</h3><p>'+linkify(b.t
 + '<span aria-hidden="true">→</span></a></div>'
 + '</section>';
 }).join('');
+var tariefViews = C.pricingTiers.slice().sort(byOrder).map(function(t){
+return '<section class="sec view" id="tarief-'+esc(t.slug)+'" data-view="tarief-'+esc(t.slug)+'" hidden>'
++ '<div class="sec__head"><span class="label">05 · Tarief · '+esc(t.formatLabel)+' · '+esc(t.priceLabel)+'</span>'
++ '<h2>'+headline(t.name+'.')+'</h2>'
++ '<p class="sec__intro rise">'+linkify(t.detailIntro)+'</p></div>'
++ '<div class="assist__grid">'
++ t.detailBlocks.map(function(b){
+return '<div class="assist__card rise"><h3>'+esc(b.title)+'</h3><p>'+linkify(b.text)+'</p></div>';
+}).join('')
++ '</div>'
++ '<div class="assist__note rise">'+'<a class="logo-link" href="#contact" aria-label="Naar het contactformulier">'
++ '<svg class="logo2" role="img" aria-label="datalabcoach logo"><use href="#logo-plain"/></svg></a>'
++ '<p>Terug naar <a href="#tarief">alle vier de tarieven</a> of bekijk eerst de <a href="#aanpak">aanpak in vier stappen</a>.</p>'
++ '<a class="btn btn--solid" href="#contact">Plan gratis intake (20 min) '
++ '<span aria-hidden="true">→</span></a></div>'
++ '</section>';
+}).join('');
 var emailHtml = esc(S.email).replace('@','<i>@</i>');
 
 var termViews = (C.glossary||[]).slice().sort(byOrder).map(function(g){
@@ -604,7 +629,7 @@ return '<li>'+esc(f.label)+' <span>'+esc(f.value)+'</span></li>';}).join('')
 + '<a class="btn" href="'+esc(S.mailtoHref)+'">'+esc(H.contactSection.ctaLabel)
 + ' <span aria-hidden="true">→</span></a></div>'
 + '</div></section>';
-document.getElementById('app').innerHTML = hero + werk + assistent + gloss + aanpak + tarief + contact + stack + toolViews + dienstViews + termViews + voorbeeldViews + stapViews;
+document.getElementById('app').innerHTML = hero + werk + assistent + gloss + aanpak + tarief + contact + stack + toolViews + dienstViews + termViews + voorbeeldViews + stapViews + tariefViews;
 var cf = document.getElementById('contactForm');
 if(cf) cf.addEventListener('submit', function(ev){
 ev.preventDefault();
@@ -621,7 +646,8 @@ var VIEWS = ['top','werk','assistent','mensentaal','aanpak','tarief','contact','
 .concat(C.services.map(function(s){ return 'dienst-'+s.slug; }))
 .concat((C.glossary||[]).map(function(g){ return 'term-'+g.slug; }))
 .concat(C.assistantExamples.map(function(e){ return 'voorbeeld-'+e.slug; }))
-.concat(C.processSteps.map(function(p){ return 'stap-'+p.slug; }));
+.concat(C.processSteps.map(function(p){ return 'stap-'+p.slug; }))
+.concat(C.pricingTiers.map(function(t){ return 'tarief-'+t.slug; }));
 function showView(){
 var name = (location.hash||'').replace('#','') || 'top';
 if(VIEWS.indexOf(name)<0) name = 'top';
