@@ -1,5 +1,16 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 5: band-stijl zoals Mensentaal voor 01/02/04/05
+- Werk, Assistent, Aanpak en Tarief in dezelfde band-vlak opzet
+  als Mensentaal: --band achtergrond volle breedte, --band-fg en
+  --band-muted tekst, --band-line scheidingslijnen, zelfde padding
+  en kopgrootte. Content en routes ongewijzigd.
+- --band-accent toegevoegd zodat accenten en vaktaallinks op het
+  bandvlak in alle 5 thema's minimaal 4,5:1 halen (Licht 6,11:1).
+- Assistent en Aanpak schalen niet meer via fitView; alle
+  hoofdpagina's scrollen normaal op leesbare grootte.
+- Alleen index.html; niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 4: indexcontrast en contact/tarief zonder schaling
 - Omschrijvingen en label in de mensentaal-index gebruiken
   --band-muted in plaats van --muted (alleen binnen .gloss):

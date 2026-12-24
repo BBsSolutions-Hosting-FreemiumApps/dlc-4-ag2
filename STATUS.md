@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 4 restpunten contrast/contact
+Laatst bijgewerkt: 24 december 2026, ronde 5 band-stijl hoofdpagina's
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -54,8 +54,9 @@ Laatst bijgewerkt: 24 december 2026, ronde 4 restpunten contrast/contact
       GitHub Pages desktop gecontroleerd pass; Cloudflare-upload
       wacht nog op Bens aparte go
 - [x] Ronde 3 squash-gemerged (main edfaf29)
-- [ ] Ronde 4 restpunten: mensentaal-index band-muted, contact en
-      tarief niet schalen; Ben checkt in Chrome voor Cloudflare-go
+- [x] Ronde 4 squash-gemerged (main a641c5d)
+- [ ] Ronde 5: werk/assistent/aanpak/tarief in mensentaal-bandstijl;
+      Ben checkt in Chrome voor Cloudflare-go
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -99,3 +100,21 @@ Laatst bijgewerkt: 24 december 2026, ronde 4 restpunten contrast/contact
   meer: normaal scrollen. Alleen assistent, aanpak en detail-
   pagina's houden de korte-pagina-fit.
 - Niet geupload naar Cloudflare; wacht op Bens go na Chrome-check.
+
+## Ronde 5 — band-stijl voor 01/02/04/05 (24 dec 2026)
+- Werk, Assistent, Aanpak en Tarief krijgen dezelfde band-vlak
+  opzet als Mensentaal: --band over volle breedte, inhoud op
+  max-breedte met dezelfde padding, --band-fg/--band-muted tekst,
+  --band-line lijnen, koppen op --fs-h2. Content, routes en links
+  ongewijzigd; alleen CSS in index.html.
+- Nieuw --band-accent per thema voor accenten/links op bandvlak
+  (Licht #E87A45 = 6,11:1, was accent 3,39:1). Alle tekst op
+  bandvlak nu >= 4,5:1 in Licht/Grijs/Warm/Donker/AI:
+  band-fg 6,46-18,78, band-muted 5,92-7,46, band-accent
+  5,08-14,99. Mensentaal-index band-muted was al ronde 4.
+- fitView schaalt nu geen enkele hoofdpagina meer (assistent en
+  aanpak erbij); alleen detailpagina's houden de korte-fit.
+  Normaal scrollen op leesbare grootte, geen hover-translate
+  op Werk (overflow-risico).
+- Niet geupload naar Cloudflare; wacht op Bens go na Chrome-check
+  op 375x667, 820x1180 en 1440x900 (scrollWidth <= clientWidth).
