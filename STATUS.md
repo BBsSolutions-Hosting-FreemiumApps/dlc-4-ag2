@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 34 licht overal + home midden
+Laatst bijgewerkt: 24 december 2026, ronde 35 korte pagina's scrollbaar tot footer
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -85,7 +85,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 34 licht overal + home midden
 - [x] Ronde 31 squash-gemerged (main 7f1a6e6)
 - [x] Ronde 32 squash-gemerged (main bb755b9)
 - [x] Ronde 33 squash-gemerged (main 5d9ce61)
-- [ ] Ronde 34: licht overal + home midden; PR, Ben akkoord
+- [x] Ronde 34 squash-gemerged (main a5a3c88)
+- [ ] Ronde 35: korte pagina's scrollbaar tot footer; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -384,4 +385,11 @@ Laatst bijgewerkt: 24 december 2026, ronde 34 licht overal + home midden
   donkere tekst, contrast >=4,75:1.
 - Home-tekst links verticaal in het midden,
   evenveel witruimte boven als onder, zoals Engels.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 35 — korte pagina's scrollbaar (24 dec 2026)
+- Ben: pagina's zonder scroll toch scrollbaar maken,
+  zodat scrollen bij de zichtbare footer uitkomt;
+  bovenin blijft footer verborgen.
+- Elke view minimaal schermhoogte + 150px.
 - Niet gemerged of geupload; wacht op akkoord.
