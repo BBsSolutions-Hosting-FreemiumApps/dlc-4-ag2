@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 45: witruimte Assistent
+- Tool-sectie sluit direct aan onder voorbeeldkaarten.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — live op Cloudflare
 - Stand ronde 43 geupload naar dlc-4-ag2.bbss.pro op Bens go.
 

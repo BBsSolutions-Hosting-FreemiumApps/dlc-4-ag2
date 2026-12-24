@@ -510,6 +510,16 @@ body.dlc-scrolled .brandwrap{min-height:40px}
 body.dlc-scrolled .brandwrap .logo1{height:24px;width:54px}
 body.dlc-scrolled .burger{width:40px;height:40px}
 body.dlc-scrolled .dd__btn{min-height:40px;min-width:40px}}
+/* Ronde 45: geen lege witruimte op Assistent desktop.
+   Kop beslaat alle rijen, rechterkolom loopt door:
+   voorbeeldkaarten, subkopje en tools compact achter
+   elkaar (32px). Mensentaal zelfde rijafstand. */
+@media (min-width:981px){
+section[data-view="assistent"]{row-gap:32px}
+section[data-view="assistent"] .sec__head{grid-row:1/span 4}
+section[data-view="assistent"]>.label{margin-top:0}
+.gloss__in{row-gap:32px}
+.gloss__in>.label{margin-top:0!important}}
 </style>
 </head>
 <body>

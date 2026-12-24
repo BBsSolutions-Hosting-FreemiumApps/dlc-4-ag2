@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, live op Cloudflare na ronde 43
+Laatst bijgewerkt: 24 december 2026, ronde 45 witruimte Assistent
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -96,6 +96,7 @@ Laatst bijgewerkt: 24 december 2026, live op Cloudflare na ronde 43
 - [x] Ronde 42 squash-gemerged (main 0de74d9)
 - [x] Ronde 43 squash-gemerged (main 6d0000f)
 - [x] Upload Cloudflare 24 dec 2026 op Bens go (deployment 715127d8), live byte-identiek gecontroleerd
+- [ ] Ronde 45: witruimte Assistent; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -469,3 +470,9 @@ Laatst bijgewerkt: 24 december 2026, live op Cloudflare na ronde 43
 - Op Bens go geupload naar dlc-4-ag2.bbss.pro.
 - index/content/content.en/llms live byte-identiek.
 - noindex blijft; datalabcoach.nl ongemoeid.
+
+## Ronde 45 — witruimte Assistent (24 dec 2026)
+- Kop beslaat alle rijen desktop, rechterkolom doorlopend.
+- Gap kaarten-subkopje 421/480 naar 32px; Mensentaal 84 naar 32px.
+- Getest NL+EN 4 viewports: 16 checks pass.
+- Niet gemerged of geupload; wacht op akkoord.
