@@ -1,6 +1,9 @@
-// Deployt datalabcoach fase 0 naar Cloudflare Pages-project datalab-museai
-// met custom domain datalab-museai.bbss.pro. Eén cloudflare execute-call.
-// Alleen index.html + content.json gaan mee; STATUS/CHANGELOG blijven lokaal.
+// Deployt dlc-4-ag2 (Antigravity-variant) naar Cloudflare Pages-project
+// dlc-4-ag2 met custom domain dlc-4-ag2.bbss.pro. Direct Upload, geen
+// GitHub-koppeling en geen automatische deploy bij een commit.
+// Mee: index.html + content.json + content.en.json + llms.txt.
+// Alleen draaien na Bens expliciete go, met DEPLOY_GO=ja in de omgeving:
+//   DEPLOY_GO=ja node deploy-pages.mjs
 import { readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
@@ -8,14 +11,19 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const here = dirname(fileURLToPath(import.meta.url));
-const project = "datalab-museai";
-const domain = "datalab-museai.bbss.pro";
+if (process.env.DEPLOY_GO !== "ja") {
+  console.error("Gestopt: deploy alleen na Bens expliciete go. Draai met DEPLOY_GO=ja als die go er is.");
+  process.exit(1);
+}
+const project = "dlc-4-ag2";
+const domain = "dlc-4-ag2.bbss.pro";
 const zoneName = "bbss.pro";
-const message = "datalabcoach: klikbare ticker, 36 toolpagina's, llms.txt submenu (noindex)";
+const message = "dlc-4-ag2: gelijk aan variant 004, EN-switch behouden (noindex)";
 
 const files = [
   { rel: "index.html", contentType: "text/html; charset=utf-8" },
   { rel: "content.json", contentType: "application/json; charset=utf-8" },
+  { rel: "content.en.json", contentType: "application/json; charset=utf-8" },
   { rel: "llms.txt", contentType: "text/plain; charset=utf-8" },
 ];
 for (const f of files) {

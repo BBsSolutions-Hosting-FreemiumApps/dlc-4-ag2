@@ -165,3 +165,38 @@
   datalabcoach blijft hoofdbron voor live. index.html, content.json
   en llms.txt inhoudelijk ongemoeid gelaten in deze ronde.
 
+
+## 24 dec 2026 — Antigravity-fixes en NL/EN-switch (repo)
+- Commit b88de72: JS uit style verwijderd, dode paginate-code weg,
+  prijzen in het contactformulier dynamisch uit content.json,
+  UTF-8 expliciet in generate-llms.py.
+- Commit 2521b4e: werkende NL/EN-taalswitch met content.en.json.
+  Nog deels vertaald: diensten, termen, assistent en stack zijn
+  nog Nederlands en formulierlabels staan hardcoded in index.html.
+  Op de Cloudflare-preview stond deze versie nog niet; alleen de
+  GitHub Pages-preview toonde EN.
+
+## 24 dec 2026 — Ronde 1 optie A: veilig + gelijk aan 004
+- Audit tegen datalabcoach variant 004 (main dcf4b2d): content.json
+  en llms.txt waren al byte-identiek; index liep achter op grijs
+  thema, desktop-fit en compact contact/mensentaal.
+- Docs van dlc2-identiteit naar dlc-4-ag2 herschreven (STATUS,
+  README, AGENTS, CONTEXT, SPEC, _config, stages 00 en 05).
+  dlc2 blijft een aparte ICM-testworkspace.
+- deploy-pages.mjs wijst nu naar Pages-project dlc-4-ag2 en
+  dlc-4-ag2.bbss.pro, neemt content.en.json mee en stopt zonder
+  DEPLOY_GO=ja. Niet gedraaid in deze ronde.
+- Grijs thema licht zoals 004, bandvlak extra lichter voor
+  contrast; toelichting onder het contactformulier gebruikt nu
+  band-muted in plaats van muted.
+- Compacte CSS uit 004 overgenomen (stack/mensentaal/contact,
+  geen horizontale scrollbar). Passend schalen vanaf 768px;
+  op mobiel uit, daar normaal scrollen op leesbare grootte en
+  geen horizontale overflow op Stack.
+- Taal-/themamenu-bug gefixt: handlers stonden in renderSite en
+  werden bij elke taalwissel opnieuw geregistreerd, waardoor een
+  menu in een klik opende en sloot. Nu eenmalig buiten renderSite,
+  met ArrowDown/ArrowUp/Home/End/Escape en focus terug op de knop.
+- llms.txt-links relatief (./llms.txt) voor subpaths.
+- EN-code behouden; EN afmaken is de volgende ronde.
+- Nog niet geupload naar de preview; dat gebeurt pas na Bens go.
