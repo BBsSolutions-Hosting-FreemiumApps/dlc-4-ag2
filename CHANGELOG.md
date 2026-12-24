@@ -1,5 +1,10 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 35: korte pagina's scrollbaar tot footer
+- Elke pagina minimaal schermhoogte + 150px.
+- Footer bovenin verborgen, zichtbaar na scrollen.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 34: licht overal + home midden
 - Thema Licht: pagina's 01-06 ook licht.
 - Home-tekst verticaal gecentreerd.
