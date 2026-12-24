@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 27 aanpak zoals tarief
+Laatst bijgewerkt: 24 december 2026, ronde 28 tarief voetnoot gecentreerd
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -78,7 +78,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 27 aanpak zoals tarief
 - [x] Ronde 24 squash-gemerged (main 7400192)
 - [x] Ronde 25 squash-gemerged (main d5da3ab)
 - [x] Ronde 26 squash-gemerged (main 3ac1ed2)
-- [ ] Ronde 27: aanpak zoals tarief; PR, Ben akkoord
+- [x] Ronde 27 squash-gemerged (main 081a4af)
+- [ ] Ronde 28: tarief voetnoot gecentreerd; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -331,4 +332,10 @@ Laatst bijgewerkt: 24 december 2026, ronde 27 aanpak zoals tarief
   als pagina 5.
 - Titel gecentreerd over hele breedte, 4 stappen op
   desktop naast elkaar over volle breedte.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 28 — tarief voetnoot gecentreerd (24 dec 2026)
+- Ben: 'Twijfel je? Begin met de gratis intake...' net
+  zoals hero-tekst over hele breedte en gecentreerd.
+- Voetnoot onder tariefblokken volle breedte gecentreerd.
 - Niet gemerged of geupload; wacht op akkoord.

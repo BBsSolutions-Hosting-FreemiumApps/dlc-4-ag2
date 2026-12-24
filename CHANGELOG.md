@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 28: tarief voetnoot gecentreerd
+- Voetnoot onder tariefblokken over hele breedte gecentreerd.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 27: aanpak zoals tarief
 - Aanpak: titel gecentreerd, 4 blokken op rij zoals Tarief.
 - Niet gemerged, niet geupload naar Cloudflare.
