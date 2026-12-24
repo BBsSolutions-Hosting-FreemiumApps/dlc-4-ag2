@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 22 termenindex alfabetisch
+Laatst bijgewerkt: 24 december 2026, ronde 23 contact formulier halverwege
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -73,7 +73,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 22 termenindex alfabetisch
 - [x] Ronde 19 squash-gemerged (main 7d08b47)
 - [x] Ronde 20 squash-gemerged (main e06423f)
 - [x] Ronde 21 squash-gemerged (main b7046b7)
-- [ ] Ronde 22: termenindex alfabetisch; PR, Ben akkoord
+- [x] Ronde 22 squash-gemerged (main f8c3691)
+- [ ] Ronde 23: contact formulier halverwege; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -295,4 +296,11 @@ Laatst bijgewerkt: 24 december 2026, ronde 22 termenindex alfabetisch
 - Ben: termen onder Domein/Hosting/Server op alfabetische
   volgorde. Index sorteert nu op termnaam (NL); de 6
   uitgelichte blokken bovenaan ongewijzigd.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 23 — contact formulier halverwege (24 dec 2026)
+- Ben: formulier mag halverwege het scherm starten, nu
+  teveel witruimte links ervan.
+- Desktop: tekst links 5 kolommen, feiten+formulier vanaf
+  kolom 6 (midden) tot rechts. Tablet/mobiel ongewijzigd.
 - Niet gemerged of geupload; wacht op akkoord.

@@ -375,6 +375,11 @@ section[data-view="assistent"] .sec__head .label,
 section[data-view="assistent"] .sec__head h2,
 section[data-view="assistent"] .sec__intro{
 align-self:flex-start;text-align:left;margin-left:0;width:100%}}
+/* Ronde 23: Contact formulier start halverwege het scherm. */
+@media (min-width:981px){
+.contact__left{grid-column:1/span 5;min-width:0}
+.contact__right{grid-column:6/-1;min-width:0}
+.contact .mailto{font-size:clamp(1.2rem,2.2vw,2rem)}}
 </style>
 </head>
 <body>
