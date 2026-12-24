@@ -452,6 +452,39 @@ row-gap:clamp(18px,3vw,36px)}
 /* Ronde 35: ook korte pagina's scrollbaar tot footer. */
 .view{min-height:calc(100% + 150px)}
 .view--home{height:auto;min-height:calc(100% + 150px)}
+/* Ronde 38: mobiele header 3 kolommen (<=768px).
+   Links thema, midden logo+hamburger als een pil,
+   rechts taal. Desktop/tablet ongewijzigd. */
+.brandwrap{display:contents}
+@media (max-width:768px){
+.top__in{display:grid;grid-template-columns:1fr auto 1fr;
+align-items:center;gap:8px;height:auto;min-height:62px;
+padding:8px 12px;flex-wrap:nowrap}
+.ctrls{display:contents}
+#ddTheme{grid-column:1;grid-row:1;justify-self:start}
+#ddLang{grid-column:3;grid-row:1;justify-self:end}
+.brandwrap{display:inline-flex;grid-column:2;grid-row:1;
+align-items:center;gap:2px;border:1px solid var(--line);
+border-radius:999px;padding:0 4px 0 10px;min-height:44px}
+.brandwrap .mark{display:inline-flex;align-items:center;min-height:44px}
+.brandwrap .logo1{height:30px;width:68px}
+.burger{display:inline-flex;flex-direction:column;justify-content:center;
+gap:4px;width:44px;height:44px;padding:12px;background:transparent;
+border:0;border-radius:999px;cursor:pointer;margin:0}
+.burger span{display:block;height:2px;background:var(--fg)}
+.nav{display:none}
+body.nav-open .nav{grid-column:1/-1;grid-row:2;display:flex;
+flex-direction:column;width:100%;overflow:visible;
+padding:8px 0 14px;gap:2px}
+body.nav-open .nav a{padding:12px 2px;border-bottom:1px solid var(--line)}
+body.nav-open .nav a .n{display:inline}
+.nav__home{display:block;border-top:2px solid var(--accent);
+border-bottom:0!important;margin-top:8px;color:var(--accent)}
+.dd__btn{min-width:44px;min-height:44px;justify-content:center}
+#ddTheme .dd__menu{left:0;right:auto}
+#ddLang .dd__menu{right:0;left:auto}
+body.dlc-scrolled .top__in{height:auto;padding-top:6px;padding-bottom:6px}
+}
 </style>
 </head>
 <body>
@@ -475,7 +508,7 @@ row-gap:clamp(18px,3vw,36px)}
 <circle cx="22" cy="32" r="3.2" class="lg-dark-fill"/>
 <text x="44" y="39.5" class="lg-word">coach</text></symbol>
 </defs></svg>
-<a class="mark" href="#top" id="brand" aria-label="datalabcoach, naar boven"></a>
+<div class="brandwrap"><a class="mark" href="#top" id="brand" aria-label="datalabcoach, naar boven"></a><button class="burger" id="burger" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="nav" aria-label="Menu openen"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button></div>
 <nav class="nav" id="nav" aria-label="Hoofdmenu"></nav>
 <div class="ctrls">
 <div class="dd" id="ddLang">
@@ -496,7 +529,7 @@ row-gap:clamp(18px,3vw,36px)}
 <li><button type="button" role="option" data-theme="dark" aria-selected="false">Omgekeerd <small>donker, invert van licht</small></button></li>
 <li><button type="button" role="option" data-theme="ai" aria-selected="false">AI <small>terminal-modus</small></button></li>
 </ul></div>
-</div><button class="burger" id="burger" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="nav" aria-label="Menu openen"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button></div></header>
+</div></div></header>
 <main id="app"></main>
 <div class="strip" id="strip"></div>
 <footer class="foot"><div class="foot__in">

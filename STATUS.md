@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 37 tekstband halve snelheid na klik
+Laatst bijgewerkt: 24 december 2026, ronde 38 mobiele header 3 kolommen
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -88,7 +88,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 37 tekstband halve snelheid na klik
 - [x] Ronde 34 squash-gemerged (main a5a3c88)
 - [x] Ronde 35 squash-gemerged (main 6440591)
 - [x] Ronde 36 squash-gemerged (main b761f80)
-- [ ] Ronde 37: tekstband halve snelheid na klik; PR, Ben akkoord
+- [x] Ronde 37 squash-gemerged (main 5043653)
+- [ ] Ronde 38: mobiele header 3 kolommen; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -416,4 +417,13 @@ Laatst bijgewerkt: 24 december 2026, ronde 37 tekstband halve snelheid na klik
   (geen duration-wissel, dus geen sprong).
 - Reduced-motion blijft stilstaan; links, positie,
   logo en layouts ongemoeid.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 38 — mobiele header 3 kolommen (24 dec 2026)
+- Ben: <=768px links thema, midden logo+hamburger
+  als een pil, rechts taal; desktop/tablet gelijk.
+- Grid 1fr auto 1fr, knoppen 44px, menu's binnen
+  scherm, Home onderin mobiel menu.
+- Getest 375x667 + desktop/tablet in Chromium:
+  18 checks pass, screenshots gemaakt.
 - Niet gemerged of geupload; wacht op akkoord.
