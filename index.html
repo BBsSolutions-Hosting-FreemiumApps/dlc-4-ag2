@@ -603,6 +603,12 @@ section[data-view="aanpak"] .route__list .go,
 section[data-view="tarief"] .fare__row .go,
 section[data-view="assistent"] .assist__card .go,
 .gloss__list .term .go{margin-top:auto!important;padding-top:12px}
+/* Ronde 53: menu strepen: 1 boven 01, 1 boven Home,
+   1 onder Home, geen dubbele. */
+body.nav-open .nav a:first-child{border-top:1px solid var(--line)}
+body.nav-open .nav a.nav__home{border-top:1px solid var(--accent);
+border-bottom:1px solid var(--accent)!important}
+body.nav-open .nav a:nth-last-child(2){border-bottom:0}
 </style>
 </head>
 <body>

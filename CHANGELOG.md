@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — ronde 53: menu strepen
+- Enkele streep boven 01 en boven/onder Home.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 25 dec 2026 — ronde 52: DE/FR/ES versies
 - Duitse, Franse en Spaanse versie in de taalswitch.
 - Niet gemerged, niet geupload naar Cloudflare.

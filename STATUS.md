@@ -515,3 +515,7 @@ Laatst bijgewerkt: 24 december 2026, ronde 52 DE/FR/ES versies
 - Deploy neemt 3 nieuwe JSON's mee.
 - Getest 3 talen desktop: pass, prijzen exact.
 - Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 53 — menu strepen (25 dec 2026)
+- 1 streep boven 01, 1 boven Home, 1 onder Home.
+- Mee in PR #52, niet gemerged of geupload.
