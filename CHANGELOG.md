@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — ronde 55: JSON-LD
+- Gestructureerde data Organization/Person/Service/FAQ.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 25 dec 2026 — ronde 54: logo, palet, robots
 - Logo groter, kleurpalet zichtbaar, robots.txt erbij.
 - Niet gemerged, niet geupload naar Cloudflare.

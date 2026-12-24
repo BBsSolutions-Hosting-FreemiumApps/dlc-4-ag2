@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 54 logo/palet/robots
+Laatst bijgewerkt: 24 december 2026, ronde 55 JSON-LD
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -527,4 +527,10 @@ Laatst bijgewerkt: 24 december 2026, ronde 54 logo/palet/robots
 - Grijs thema kaders donkerder/zichtbaar.
 - robots.txt exact Bens tekst, deploy neemt mee.
 - Getest 4 viewports: pass.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 55 — JSON-LD (25 dec 2026)
+- Schema.org Organization, Person, Service, FAQPage.
+- FAQ uit 6 mensentaal-begrippen, offers met prijzen.
+- Getest: parseert, geen JS-fouten.
 - Niet gemerged of geupload; wacht op akkoord.
