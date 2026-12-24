@@ -1,5 +1,10 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 20: Zelf verder
+- Stap 4 heet nu 'Zelf verder' in plaats van 'Zelf door'.
+- Alleen content.json, route ongewijzigd.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 19: menu Leer + Jargon
 - 01 Werk wordt Leer (Learn), 03 Mensentaal wordt Jargon.
 - Routes ongewijzigd.

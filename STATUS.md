@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 19 menu Leer + Jargon
+Laatst bijgewerkt: 24 december 2026, ronde 20 Zelf verder
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -70,7 +70,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 19 menu Leer + Jargon
 - [x] Ronde 16 squash-gemerged (main 0b6ba6a)
 - [x] Ronde 17 squash-gemerged (main 370e23a)
 - [x] Ronde 18 squash-gemerged (main 4d4aee2), live gemeten
-- [ ] Ronde 19: 01 Leer/Learn, 03 Jargon; PR, Ben akkoord
+- [x] Ronde 19 squash-gemerged (main 7d08b47)
+- [ ] Ronde 20: Zelf door wordt Zelf verder; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -274,3 +275,9 @@ Laatst bijgewerkt: 24 december 2026, ronde 19 menu Leer + Jargon
   Jargon (ook EN). Routes/hrefs ongewijzigd (#werk, #mensentaal).
 - Nav + eyebrows in beide JSON's, termlabel in index.html.
 - Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 20 — Zelf verder (24 dec 2026)
+- Ben: 'Zelf door' op 2 plekken vervangen door 'Zelf verder'
+  (aanpak-blok + stapkop, zelfde titelveld). Slug/route
+  #stap-zelf-door ongewijzigd.
+- Alleen content.json. Niet gemerged of geupload; wacht op akkoord.
