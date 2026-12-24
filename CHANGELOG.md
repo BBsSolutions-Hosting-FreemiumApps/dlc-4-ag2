@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — ronde 50: tekstband klik + snelheid
+- Woorden in tekstband weer aanklikbaar, balk langzamer.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 25 dec 2026 — ronde 49: menu groter gecentreerd
 - Subpagina's 02 onder 01 en 05 onder 04 in menu.
 - Niet gemerged, niet geupload naar Cloudflare.

@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 49 menu groter gecentreerd
+Laatst bijgewerkt: 24 december 2026, ronde 50 tekstband klik + snelheid
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -496,4 +496,10 @@ Laatst bijgewerkt: 24 december 2026, ronde 49 menu groter gecentreerd
 - Menu breder, teksten gecentreerd en groter.
 - 02 Jargon sub onder 01, 05 Tarief sub onder 04.
 - Getest desktop+mobiel: pass.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 50 — tekstband klik + snelheid (25 dec 2026)
+- Pointer-capture pas na sleep; klik op woord werkt weer.
+- Snelheid 145 naar 95px/s desktop, 132 naar 86 mobiel.
+- Getest klik + sleep desktop/mobiel: pass.
 - Niet gemerged of geupload; wacht op akkoord.
