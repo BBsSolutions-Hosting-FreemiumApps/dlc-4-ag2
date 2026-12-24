@@ -16,8 +16,8 @@
 | Onderwerp | Tools | Eindernst | Kern |
 |---|---|---|---|
 | Actuele stage ontbreekt in STATUS.md | 01,02,03,04,05,06 | P0 | CONTEXT verwijst naar STATUS, maar STATUS noemt geen stage; walk test faalt |
-| Open ronde niet gekoppeld aan stage | 02,05 | P0/P1 | Ronde 48/EN-open punt is niet in 1 stap naar stages/xx te herleiden |
-| STATUS/CHANGELOG/README/SPEC lopen achter | 01,02,04,05,06 | P1 | Ronde 48 staat open terwijl gemerged/geupload; Stand oud; 44/47 gat; EN-status tegenstrijdig |
+| Open ronde niet gekoppeld aan stage | 02,05 | P0 | Ronde 48/EN-open punt is niet in 1 stap naar stages/xx te herleiden. STATUS.md zegt open/niet gemerged, maar commit 114fe2d (#48) staat op main en is live; STATUS.md is achterhaald. |
+| STATUS/CHANGELOG/README/SPEC lopen achter | 01,02,04,05,06 | P1 | Ronde 48 staat open terwijl gemerged/geupload; Stand oud; 44/47 gat; EN-status tegenstrijdig. STATUS.md zegt open/niet gemerged, maar commit 114fe2d (#48) staat op main en is live; STATUS.md is achterhaald. |
 | Repo publiek + GitHub Pages auto vs “geen automatische deploy” | 01,02,03,04,05 | P1 | noindex is geen toegangsbeveiliging; Ben moet kiezen |
 | Stage-outputs ontbreken of zijn placeholder | 01,02,03,04 | P1/P2 | startinfo.md en auditrapport ontbreken; alleen LEESMIJ.md |
 | EN niet volledig / UI nog NL | 03,04,05,06 | P1/P2 CHECK | Antigravity ziet meer NL dan Devin; Perplexity deels; Replit ziet NL UI-labels |

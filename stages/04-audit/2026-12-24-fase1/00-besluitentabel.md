@@ -1,4 +1,7 @@
 ﻿# Fase 1 Review - 00-besluitentabel
+> "NU" = voorgestelde scope voor Devin; uitvoering pas na expliciete Ben-go (conform AGENTS.md).
+> S-04 en S-08 blijven CHECK voor Ben.
+> Bewijs ronde 48: commit 114fe2d (#48) op main en live; STATUS-tekst is achterhaald.
 - Datum: 2026-12-24
 - Repo: BBsSolutions-Hosting-FreemiumApps/dlc-4-ag2
 - Commit: 114fe2d
