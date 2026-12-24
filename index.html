@@ -520,6 +520,24 @@ section[data-view="assistent"] .sec__head{grid-row:1/span 4}
 section[data-view="assistent"]>.label{margin-top:0}
 .gloss__in{row-gap:32px}
 .gloss__in>.label{margin-top:0!important}}
+/* Ronde 46: tekstgrootte -/+ met 5 standen.
+   Desktop/tablet in de header, mobiel als pil
+   rechtsonder boven de tekstband. */
+.fsize{display:inline-flex;align-items:center;height:32px;
+border:1px solid var(--line);background:var(--bg)}
+.fsize button{width:28px;height:100%;background:transparent;
+border:0;color:var(--fg);cursor:pointer;font:600 1rem/1 var(--font-mono)}
+.fsize button:disabled{opacity:.3;cursor:default}
+.fsize button:not(:disabled):hover{color:var(--accent)}
+.fsize span{min-width:44px;text-align:center;
+font:500 var(--fs-xs)/1 var(--font-mono);letter-spacing:.08em}
+@media (min-width:769px) and (max-width:980px){
+.fsize span{min-width:36px}.fsize button{width:24px}
+.nav{gap:8px}}
+@media (max-width:768px){
+.fsize{position:fixed;right:12px;bottom:54px;z-index:45;
+height:44px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.fsize button{width:44px}}
 </style>
 </head>
 <body>
@@ -546,6 +564,7 @@ section[data-view="assistent"]>.label{margin-top:0}
 <div class="brandwrap"><a class="mark" href="#top" id="brand" aria-label="datalabcoach, naar boven"></a><button class="burger" id="burger" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="nav" aria-label="Menu openen"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button></div>
 <nav class="nav" id="nav" aria-label="Hoofdmenu"></nav>
 <div class="ctrls">
+<div class="fsize" role="group" aria-label="Tekstgrootte"><button type="button" id="fsMinus" aria-label="Tekst kleiner">−</button><span id="fsLabel" aria-live="polite">+2+</span><button type="button" id="fsPlus" aria-label="Tekst groter">+</button></div>
 <div class="dd" id="ddLang">
 <button class="dd__btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Taal kiezen"><span id="langFlag" aria-hidden="true"></span></button>
 <ul class="dd__menu dd__menu--lang" role="listbox" aria-label="Taal">
@@ -1271,6 +1290,9 @@ document.documentElement.lang = code;
 var dl=document.querySelector('#ddLang .dd__btn'), dt=document.querySelector('#ddTheme .dd__btn');
 if(dl) dl.setAttribute('aria-label', code==='en'?'Choose language':'Taal kiezen');
 if(dt) dt.setAttribute('aria-label', code==='en'?'Choose theme':'Thema kiezen');
+var fm=document.getElementById('fsMinus'), fp=document.getElementById('fsPlus');
+if(fm) fm.setAttribute('aria-label', code==='en'?'Smaller text':'Tekst kleiner');
+if(fp) fp.setAttribute('aria-label', code==='en'?'Larger text':'Tekst groter');
 fetch(file).then(function(r){
 if(!r.ok) throw new Error('HTTP '+r.status);
 return r.json();
@@ -1283,6 +1305,32 @@ document.getElementById('app').innerHTML='<section class="sec"><h2>Even geduld</
 }
 var startLang=null; try{startLang=localStorage.getItem('dlc-lang');}catch(e){}
 loadLang(startLang==='en'?'en':'nl');
+</script>
+<script>
+/* Ronde 46: tekstgrootte 5 standen via root font-size,
+   alle rem-teksten schalen proportioneel mee.
+   Standaard +2+ = 100%, keuze in localStorage. */
+(function(){
+var standen=[
+{label:'0',pct:88},{label:'+1',pct:94},{label:'+2+',pct:100},
+{label:'+3++',pct:112},{label:'++IV++',pct:125}];
+var idx=2;
+try{ var saved=parseInt(localStorage.getItem('dlc-fontsize'),10);
+if(saved>=0&&saved<standen.length) idx=saved; }catch(e){}
+var minus=document.getElementById('fsMinus'),
+plus=document.getElementById('fsPlus'),
+label=document.getElementById('fsLabel');
+function apply(){
+document.documentElement.style.fontSize=standen[idx].pct+'%';
+if(label) label.textContent=standen[idx].label;
+if(minus) minus.disabled=idx===0;
+if(plus) plus.disabled=idx===standen.length-1;
+try{ localStorage.setItem('dlc-fontsize',String(idx)); }catch(e){}
+}
+if(minus) minus.addEventListener('click',function(){ if(idx>0){idx--;apply();} });
+if(plus) plus.addEventListener('click',function(){ if(idx<standen.length-1){idx++;apply();} });
+apply();
+})();
 </script>
 </body>
 </html>

@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 46: tekstgrootte-knop
+- Site-breed -/+ met 5 standen, onthouden in browser.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 45: witruimte Assistent
 - Tool-sectie sluit direct aan onder voorbeeldkaarten.
 - Niet gemerged, niet geupload naar Cloudflare.
