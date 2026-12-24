@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 17 witruimte kopzinnen
+Laatst bijgewerkt: 24 december 2026, ronde 18 assistent 90vh + 2 kolommen
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -68,7 +68,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 17 witruimte kopzinnen
 - [x] Ronde 15 squash-gemerged (main 81913ab), live gemeten
       geen overlap op Assistent en Mensentaal
 - [x] Ronde 16 squash-gemerged (main 0b6ba6a)
-- [ ] Ronde 17: witruimte tussen kopzinnen; PR, Ben akkoord
+- [x] Ronde 17 squash-gemerged (main 370e23a)
+- [ ] Ronde 18: assistent links 90vh, blokken 2 kolommen; PR
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -257,3 +258,12 @@ Laatst bijgewerkt: 24 december 2026, ronde 17 witruimte kopzinnen
 - Tweede zin (em) in sectiekoppen als blok met margin-top .22em,
   alle pagina's gelijk. Alleen index.html.
 - Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 18 — assistent 90vh (24 dec 2026)
+- Ben: alleen deze pagina; linkerkant op elke desktop 90vh,
+  alle tekst leesbaar in een scherm; rechts blokken in
+  2 kolommen zoals gereedschappen eronder.
+- Kop hoogte min(90vh, scherm min header/band), verticaal
+  gecentreerd, kopgrootte hoogtebewust, intro compacter.
+  Voorbeeldblokken 2 kolommen. Tablet/mobiel ongewijzigd.
+- Alleen index.html. Niet gemerged of geupload; wacht op akkoord.

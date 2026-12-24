@@ -353,6 +353,19 @@ section[data-view="tarief"] .fare__note{grid-column:1/-1}}
    o.a. onder 'slaapt.' op Assistent voor 'Jij blijft de baas.' */
 .sec__head h2 em,.gloss__head h2 em,.route__head h2 em,.contact h2 em{
 display:block;margin-top:.22em}
+/* Ronde 18: alleen Assistent desktop: linkerkant 90vh met alle
+   tekst leesbaar in een scherm, voorbeeldblokken rechts in
+   2 kolommen zoals de gereedschappen eronder. */
+@media (min-width:981px){
+section[data-view="assistent"] .sec__head{
+height:min(90vh,calc(100dvh - 170px));
+display:flex;flex-direction:column;justify-content:center}
+section[data-view="assistent"] .sec__head h2{
+font-size:min(3.6rem,7.2vh);line-height:1.02}
+section[data-view="assistent"] .sec__intro{
+font-size:.98rem;line-height:1.45;margin-top:18px}
+section[data-view="assistent"] .assist__grid{
+grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
