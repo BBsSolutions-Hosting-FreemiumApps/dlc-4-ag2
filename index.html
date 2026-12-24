@@ -79,6 +79,18 @@ main{overflow-x:hidden}
 .stack__index a,.gloss__list .term{min-width:0;overflow-wrap:anywhere}
 main{overflow-x:hidden}
 }
+/* Hero past in een scherm, ook met de langere Nederlandse tekst.
+   Hoogtebewust: kop, zijtekst en knoppen schalen mee met de
+   vensterhoogte in plaats van onder de tekstband te verdwijnen. */
+@media (min-width:981px){
+.view--home .hero{padding-top:clamp(18px,3.5vh,44px);padding-bottom:clamp(14px,2.5vh,32px);row-gap:clamp(14px,2.6vh,34px)}
+.hero h1{font-size:min(var(--fs-hero),11.5vh)}
+.hero__side{gap:14px;padding-bottom:0}
+.hero__side p{font-size:clamp(1rem,1.2vw,1.16rem);line-height:1.42}
+.hero__cta{gap:10px;margin-top:2px}
+.hero__cta .btn{padding:12px 18px}
+.hero__trust{padding-top:12px}
+}
 </style>
 </head>
 <body>
