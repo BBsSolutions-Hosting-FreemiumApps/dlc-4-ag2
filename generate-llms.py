@@ -2,7 +2,7 @@
 """Genereer llms.txt uit content.json (enige bron)."""
 import json, pathlib
 base = pathlib.Path(__file__).parent
-c = json.loads((base / "content.json").read_text())
+c = json.loads((base / "content.json").read_text(encoding="utf-8"))
 site = "https://datalabcoach.nl"
 
 lines = [
@@ -80,5 +80,5 @@ lines += [
 "- Reactietijd: binnen 1 werkdag",
 "",
 ]
-(base / "llms.txt").write_text("\n".join(lines))
+(base / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
 print("llms.txt", (base / "llms.txt").stat().st_size, "bytes")
