@@ -1,5 +1,15 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 4: indexcontrast en contact/tarief zonder schaling
+- Omschrijvingen en label in de mensentaal-index gebruiken
+  --band-muted in plaats van --muted (alleen binnen .gloss):
+  Licht van 2,55:1 naar 6,82:1 op het donkere vlak.
+- fitView schaalt contact en tarief niet meer: geen horizontale
+  overflow op tablet/desktop (was scrollWidth 1.033/1.704px) en
+  tarief-intro blijft op normale grootte (was 10,46px geschaald).
+- Alleen index.html; inhoud ongewijzigd, niet geupload naar
+  Cloudflare.
+
 ## 24 dec 2026 — ronde 3: mobiel mensentaal, lange pagina's, contrast
 - Termenindex op Mensentaal loopt over de volle gridbreedte
   (grid-column 1/-1). Was op mobiel een kolom van 7,3px met
