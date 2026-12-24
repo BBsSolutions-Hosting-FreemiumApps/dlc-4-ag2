@@ -1,5 +1,10 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 36: logo-klik op scrollpositie
+- Scrollcheck op scrollTop in plaats van kop-zichtbaarheid.
+- Gescrold: logo scrolt terug naar boven, zelfde pagina.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 35: korte pagina's scrollbaar tot footer
 - Elke pagina minimaal schermhoogte + 150px.
 - Footer bovenin verborgen, zichtbaar na scrollen.
