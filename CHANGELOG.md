@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 27: aanpak zoals tarief
+- Aanpak: titel gecentreerd, 4 blokken op rij zoals Tarief.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 26: regelruimte kop
 - Meer witruimte tussen de regels van de tweede kopzin.
 - Niet gemerged, niet geupload naar Cloudflare.
