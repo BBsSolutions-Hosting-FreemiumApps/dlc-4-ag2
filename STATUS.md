@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 12 logo-gedrag + hamburgermenu
+Laatst bijgewerkt: 24 december 2026, ronde 13 mensentaal-blokken zonder onderstreping
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -62,8 +62,9 @@ Laatst bijgewerkt: 24 december 2026, ronde 12 logo-gedrag + hamburgermenu
 - [x] Ronde 9 squash-gemerged (main ec9a03f)
 - [x] Ronde 10 squash-gemerged (main 5656864)
 - [x] Ronde 11 squash-gemerged (main bdec3db)
-- [ ] Ronde 12: contextgevoelig logo (bezoeklogica per dag) +
-      Home onderin mobiel hamburgermenu; PR, Ben akkoord
+- [x] Ronde 12 squash-gemerged (main 8e2dfd9)
+- [ ] Ronde 13: witte tekst mensentaal-blokken niet
+      onderstreept; PR, Ben akkoord voor merge
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -214,4 +215,11 @@ Laatst bijgewerkt: 24 december 2026, ronde 12 logo-gedrag + hamburgermenu
 - Mobiel (<=720px): hamburgermenu i.p.v. horizontale navrij,
   Home als vaste laatste link onderin; sluiten via link,
   buitenklik of Escape. Desktop ongewijzigd.
+- Alleen index.html. Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 13 — mensentaal zonder onderstreping (24 dec 2026)
+- Bens screenshot: alle tekst in de 6 mensentaal-blokken was
+  onderstreept omdat het hele blok een link is en de algemene
+  termlink-stijl doorwerkte. Nu text-decoration:none op a.term
+  en kinderen; hover/rand/Meer uitleg-kleur ongewijzigd.
 - Alleen index.html. Niet gemerged of geupload; wacht op akkoord.

@@ -1,5 +1,10 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 13: mensentaal zonder onderstreping
+- Witte tekst in de 6 mensentaal-blokken niet meer onderstreept.
+- Alleen index.html.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 12: logo-gedrag + hamburgermenu
 - Logo contextgevoelig: Home bovenaan naar Contact, voorbij
   het bovengedeelte terug naar boven, andere pagina's bovenaan

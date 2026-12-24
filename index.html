@@ -319,6 +319,10 @@ body.nav-open .nav a{padding:12px 2px;border-bottom:1px solid var(--line)}
 body.nav-open .nav a .n{display:inline}
 .nav__home{display:block;border-top:2px solid var(--accent);
 border-bottom:0!important;margin-top:8px;color:var(--accent)}}
+/* Ronde 13: geen onderstreping in mensentaal-blokken; het hele
+   blok is een link, maar tekst hoort eruit te zien als tekst. */
+section[data-view="mensentaal"] a.term,
+section[data-view="mensentaal"] a.term *{text-decoration:none!important}
 </style>
 </head>
 <body>
