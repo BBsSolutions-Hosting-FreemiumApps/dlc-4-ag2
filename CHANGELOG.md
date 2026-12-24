@@ -1,5 +1,11 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 14: termenindex rechts onder blokken
+- Termenindex op Mensentaal loopt niet meer door de sticky
+  kop heen; staat rechts onder de blokken (desktop).
+- Alleen index.html.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 13: mensentaal zonder onderstreping
 - Witte tekst in de 6 mensentaal-blokken niet meer onderstreept.
 - Alleen index.html.

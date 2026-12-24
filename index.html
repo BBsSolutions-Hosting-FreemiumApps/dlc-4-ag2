@@ -323,6 +323,13 @@ border-bottom:0!important;margin-top:8px;color:var(--accent)}}
    blok is een link, maar tekst hoort eruit te zien als tekst. */
 section[data-view="mensentaal"] a.term,
 section[data-view="mensentaal"] a.term *{text-decoration:none!important}
+/* Ronde 14: termenindex rechts onder de blokken, niet volle
+   breedte onder de sticky kop (overlap bij scrollen op desktop).
+   Tablet/mobiel blijft volle breedte, kop is daar niet sticky. */
+@media (min-width:981px){
+.gloss__in>.label,.gloss__in>.stack__index{
+grid-column:5/-1;min-width:0}
+.gloss .stack__index{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 </head>
 <body>
