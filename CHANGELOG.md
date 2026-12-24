@@ -1,5 +1,14 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 12: logo-gedrag + hamburgermenu
+- Logo contextgevoelig: Home bovenaan naar Contact, voorbij
+  het bovengedeelte terug naar boven, andere pagina's bovenaan
+  naar Home (1e bezoek van de dag) of Contact (vanaf 2e bezoek
+  die dag). Bezoeken geteld per kalenderdag met sessievlag.
+- Mobiel hamburgermenu met Home als vaste link onderin.
+- Alleen index.html.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 11: gereedschappen aanklikbaar
 - De 4 gereedschappen op Assistent zijn blokken die als geheel
   naar hun toolpagina linken; links in de tekst en naar de

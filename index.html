@@ -302,6 +302,23 @@ section[data-view="assistent"] .assist__tools li.tool-card{padding:12px}}
 @media (max-width:640px){
 section[data-view="assistent"] .assist__tools{
 grid-template-columns:minmax(0,1fr)}}
+/* Ronde 12: hamburgermenu op mobiel, Home onderin. Desktop
+   ongewijzigd: burger en Home-link alleen onder 720px. */
+.burger{display:none}
+.nav__home{display:none}
+@media (max-width:720px){
+.burger{order:3;display:inline-flex;flex-direction:column;justify-content:center;
+gap:5px;width:42px;height:42px;padding:10px;margin-left:8px;
+background:transparent;border:1px solid var(--line);border-radius:8px;cursor:pointer}
+.burger span{display:block;height:2px;background:var(--fg)}
+.ctrls{order:2}
+.nav{display:none}
+body.nav-open .nav{order:4;display:flex;flex-direction:column;width:100%;
+overflow:visible;padding:8px 0 14px;gap:2px}
+body.nav-open .nav a{padding:12px 2px;border-bottom:1px solid var(--line)}
+body.nav-open .nav a .n{display:inline}
+.nav__home{display:block;border-top:2px solid var(--accent);
+border-bottom:0!important;margin-top:8px;color:var(--accent)}}
 </style>
 </head>
 <body>
@@ -346,7 +363,7 @@ grid-template-columns:minmax(0,1fr)}}
 <li><button type="button" role="option" data-theme="dark" aria-selected="false">Omgekeerd <small>donker, invert van licht</small></button></li>
 <li><button type="button" role="option" data-theme="ai" aria-selected="false">AI <small>terminal-modus</small></button></li>
 </ul></div>
-</div></div></header>
+</div><button class="burger" id="burger" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="nav" aria-label="Menu openen"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button></div></header>
 <main id="app"></main>
 <div class="strip" id="strip"></div>
 <footer class="foot"><div class="foot__in">
@@ -377,7 +394,7 @@ if(md) md.setAttribute('content', S.seo.description);
 document.getElementById('brand').innerHTML = '<svg class="logo1" role="img" aria-label="datalabcoach logo"><use href="#logo-badge"/></svg>';
 document.getElementById('nav').innerHTML = S.navigation.map(function(n){
 return '<a href="'+esc(n.href)+'"><span class="n">'+esc(n.code)+'</span>'+esc(n.label)+'</a>';
-}).join('');
+}).join('') + '<a class="nav__home" href="#top">Home</a>';
 document.getElementById('footBrand').innerHTML = '<svg class="logo1" role="img" aria-label="datalabcoach logo"><use href="#logo-badge"/></svg>';
 document.getElementById('copyright').textContent = S.copyright;
 document.getElementById('footTagline').textContent = S.footerTagline;
@@ -748,6 +765,93 @@ items.forEach(function(el){io.observe(el);});
    geregistreerd. Anders hangt elke taalwissel opnieuw clickhandlers
    op dezelfde headerknoppen en opent/sluit een menu in een klik. */
 window.addEventListener('hashchange', function(){ if(currentShowView) currentShowView(); });
+/* Ronde 12: contextgevoelig logo + bezoeklogica per kalenderdag.
+   Eenmalig geregistreerd, buiten renderSite: geen dubbele listeners
+   bij taalwissel. localStorage: datum + visitCount; sessionStorage
+   voorkomt dat navigeren binnen een bezoek opnieuw telt. */
+var dlcVisitCount = (function(){
+function today(){ var d=new Date();
+return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+try{
+var t=today(), raw=localStorage.getItem('dlc-visit'), rec=null;
+try{ rec=JSON.parse(raw); }catch(e){}
+var inSession = sessionStorage.getItem('dlc-visit-session')===t;
+if(!rec || rec.date!==t){ rec={date:t,count:1}; }
+else if(!inSession){ rec={date:t,count:(parseInt(rec.count,10)||0)+1}; }
+localStorage.setItem('dlc-visit',JSON.stringify(rec));
+sessionStorage.setItem('dlc-visit-session',t);
+return rec.count;
+}catch(e){ return 1; }
+})();
+var dlcBrand=document.getElementById('brand');
+var dlcApp=document.getElementById('app');
+function dlcPastTop(){
+var name=(location.hash||'').replace('#','')||'top';
+var view=document.querySelector('[data-view="'+name+'"]');
+if(!view || view.hidden) return dlcApp.scrollTop>320;
+var head = name==='top' ? view
+: view.querySelector('.sec__head,.gloss__head,.route__head,.contact__left');
+if(!head) return dlcApp.scrollTop>320;
+var header=document.querySelector('.top');
+var limit=(header?header.getBoundingClientRect().bottom:62)+8;
+return head.getBoundingClientRect().bottom<=limit;
+}
+function dlcLogoAction(){
+var name=(location.hash||'').replace('#','')||'top';
+if(dlcPastTop()) return 'top';
+if(name==='top') return 'contact';
+return dlcVisitCount>=2 ? 'contact' : 'home';
+}
+function dlcUpdateLogo(){
+if(!dlcBrand) return;
+var a=dlcLogoAction();
+dlcBrand.dataset.action=a;
+if(a==='contact'){ dlcBrand.setAttribute('href','#contact'); dlcBrand.setAttribute('aria-label','Naar contact'); }
+else if(a==='top'){ dlcBrand.setAttribute('href','#top'); dlcBrand.setAttribute('aria-label','Terug naar boven'); }
+else{ dlcBrand.setAttribute('href','#top'); dlcBrand.setAttribute('aria-label','Naar home'); }
+}
+if(dlcBrand) dlcBrand.addEventListener('click',function(ev){
+dlcUpdateLogo();
+if(dlcBrand.dataset.action==='top'){
+ev.preventDefault();
+var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+dlcApp.scrollTo({top:0,behavior:reduced?'auto':'smooth'});
+}
+});
+var dlcScrollTick=false;
+dlcApp.addEventListener('scroll',function(){
+if(dlcScrollTick) return; dlcScrollTick=true;
+requestAnimationFrame(function(){ dlcScrollTick=false; dlcUpdateLogo(); });
+},{passive:true});
+window.addEventListener('hashchange',function(){
+requestAnimationFrame(dlcUpdateLogo); setTimeout(dlcUpdateLogo,60);
+});
+window.addEventListener('resize',dlcUpdateLogo);
+dlcUpdateLogo();
+/* Mobiel hamburgermenu: Home staat onderin (laatste link in nav). */
+var dlcBurger=document.getElementById('burger');
+var dlcNav=document.getElementById('nav');
+function dlcCloseNav(){
+document.body.classList.remove('nav-open');
+if(dlcBurger){ dlcBurger.setAttribute('aria-expanded','false');
+dlcBurger.setAttribute('aria-label','Menu openen'); }
+}
+if(dlcBurger) dlcBurger.addEventListener('click',function(){
+var open=document.body.classList.toggle('nav-open');
+dlcBurger.setAttribute('aria-expanded',open?'true':'false');
+dlcBurger.setAttribute('aria-label',open?'Menu sluiten':'Menu openen');
+});
+if(dlcNav) dlcNav.addEventListener('click',function(ev){
+if(ev.target.closest('a')) dlcCloseNav();
+});
+document.addEventListener('click',function(ev){
+if(document.body.classList.contains('nav-open') &&
+!ev.target.closest('#nav') && !ev.target.closest('#burger')) dlcCloseNav();
+});
+document.addEventListener('keydown',function(ev){
+if(ev.key==='Escape') dlcCloseNav();
+});
+
 var resizeT;
 window.addEventListener('resize', function(){
 clearTimeout(resizeT); resizeT = setTimeout(function(){ if(currentShowView) currentShowView(); }, 200);
