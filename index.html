@@ -575,6 +575,20 @@ body.dlc-scrolled .burger{width:40px;height:40px}
 @media (max-width:768px){
 .fsize{margin-left:0}
 .top__in{padding:8px 12px}}
+/* Ronde 49: menu groter, teksten gecentreerd.
+   02 Jargon sub onder 01, 05 Tarief sub onder 04,
+   nummers blijven staan. */
+body.nav-open .nav{width:min(640px,100%);padding:14px 0 20px}
+body.nav-open .nav a{text-align:center;font-size:1.3rem;
+letter-spacing:.1em;padding:16px 2px}
+body.nav-open .nav a.nav__sub{font-size:1.02rem;color:var(--muted);
+padding:10px 2px}
+body.nav-open .nav a.nav__sub::before{content:'\21B3 ';
+color:var(--accent)}
+body.nav-open .nav a.nav__sub .n{color:var(--muted)}
+@media (max-width:768px){
+body.nav-open .nav a{font-size:1.18rem;padding:14px 2px}
+body.nav-open .nav a.nav__sub{font-size:.95rem}}
 </style>
 </head>
 <body>
@@ -700,7 +714,8 @@ var md = document.querySelector('meta[name="description"]');
 if(md) md.setAttribute('content', S.seo.description);
 document.getElementById('brand').innerHTML = '<svg class="logo1" role="img" aria-label="datalabcoach logo"><use href="#logo-badge"/></svg>';
 document.getElementById('nav').innerHTML = S.navigation.map(function(n){
-return '<a href="'+esc(n.href)+'"><span class="n">'+esc(n.code)+'</span>'+esc(n.label)+'</a>';
+var sub=(n.code==='02'||n.code==='05')?' class="nav__sub"':'';
+return '<a'+sub+' href="'+esc(n.href)+'"><span class="n">'+esc(n.code)+'</span>'+esc(n.label)+'</a>';
 }).join('') + '<a class="nav__home" href="#top">Home</a>';
 document.getElementById('footBrand').innerHTML = '<svg class="logo1" role="img" aria-label="datalabcoach logo"><use href="#logo-badge"/></svg>';
 document.getElementById('copyright').textContent = S.copyright;
