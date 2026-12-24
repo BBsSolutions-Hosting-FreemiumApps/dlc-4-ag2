@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 21 assistent bovenaan + Lessen
+Laatst bijgewerkt: 24 december 2026, ronde 22 termenindex alfabetisch
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -72,7 +72,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 21 assistent bovenaan + Lessen
 - [x] Ronde 18 squash-gemerged (main 4d4aee2), live gemeten
 - [x] Ronde 19 squash-gemerged (main 7d08b47)
 - [x] Ronde 20 squash-gemerged (main e06423f)
-- [ ] Ronde 21: assistent bovenaan, 01 Lessen; PR, Ben akkoord
+- [x] Ronde 21 squash-gemerged (main b7046b7)
+- [ ] Ronde 22: termenindex alfabetisch; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -288,4 +289,10 @@ Laatst bijgewerkt: 24 december 2026, ronde 21 assistent bovenaan + Lessen
   01 Leer wordt 01 Lessen (EN Lessons).
 - Kop bovenaan uitgelijnd i.p.v. verticaal gecentreerd,
   label/intro links. 90vh en 2 kolommen behouden.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 22 — termenindex alfabetisch (24 dec 2026)
+- Ben: termen onder Domein/Hosting/Server op alfabetische
+  volgorde. Index sorteert nu op termnaam (NL); de 6
+  uitgelichte blokken bovenaan ongewijzigd.
 - Niet gemerged of geupload; wacht op akkoord.
