@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 24 menu 02 Jargon 03 Assistent
+Laatst bijgewerkt: 24 december 2026, ronde 25 tarief titel gecentreerd
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -75,7 +75,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 24 menu 02 Jargon 03 Assistent
 - [x] Ronde 21 squash-gemerged (main b7046b7)
 - [x] Ronde 22 squash-gemerged (main f8c3691)
 - [x] Ronde 23 squash-gemerged (main da54d5e)
-- [ ] Ronde 24: menu 02 Jargon, 03 Assistent; PR, Ben akkoord
+- [x] Ronde 24 squash-gemerged (main 7400192)
+- [ ] Ronde 25: tarief titel gecentreerd; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -309,4 +310,10 @@ Laatst bijgewerkt: 24 december 2026, ronde 24 menu 02 Jargon 03 Assistent
 ## Ronde 24 — menu omgewisseld (24 dec 2026)
 - Ben: 02 Assistent wordt 03, 03 Jargon wordt 02.
 - Menuvolgorde en paginalabels omgewisseld, links gelijk.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 25 — tarief titel gecentreerd (24 dec 2026)
+- Ben: op 05 de titel/hero over hele breedte gecentreerd
+  in plaats van links uitgelijnd.
+- Label, kop en intro gecentreerd; blokken ongewijzigd.
 - Niet gemerged of geupload; wacht op akkoord.
