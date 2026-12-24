@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 31 lessen hover-rand
+Laatst bijgewerkt: 24 december 2026, ronde 32 voetnoot + menunummers
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -82,7 +82,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 31 lessen hover-rand
 - [x] Ronde 28 squash-gemerged (main 31ac85c)
 - [x] Ronde 29 squash-gemerged (main adaa212)
 - [x] Ronde 30 squash-gemerged (main 01e1d96)
-- [ ] Ronde 31: lessen hover-rand; PR, Ben akkoord
+- [x] Ronde 31 squash-gemerged (main 7f1a6e6)
+- [ ] Ronde 32: voetnoot + menunummers; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -361,4 +362,11 @@ Laatst bijgewerkt: 24 december 2026, ronde 31 lessen hover-rand
 - Ben: bij pagina 1 moeten blokken ook oranje randje
   krijgen als je erover zweeft, zoals andere pagina's.
 - Werk/Lessen-blokken hover/focus oranje rand + kop.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 32 — voetnoot + menunummers (24 dec 2026)
+- Ben terecht: tarief-voetnoot stond nog smal links.
+  Oorzaak: p in eerste gridkolom van de note.
+- p nu grid-column 1/-1 volle breedte gecentreerd.
+- Menunummers: 02 Jargon, 03 Assistent (codes omgewisseld).
 - Niet gemerged of geupload; wacht op akkoord.

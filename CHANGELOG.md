@@ -1,5 +1,10 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 32: voetnoot + menunummers
+- Tarief-voetnoot echt volle breedte gecentreerd.
+- Menunummers 02 Jargon en 03 Assistent hersteld.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 31: lessen hover-rand
 - Lessen-blokken oranje rand bij hover zoals andere pagina's.
 - Niet gemerged, niet geupload naar Cloudflare.
