@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 1 optie A
+Laatst bijgewerkt: 24 december 2026, ronde 2 hero NL
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -48,8 +48,10 @@ Laatst bijgewerkt: 24 december 2026, ronde 1 optie A
   "gefixt op alle schermen"-claim.
 
 ## Open punten
-- [ ] Ben merget de ronde-1-PR squash-only en geeft daarna
-      apart go voor upload naar dlc-4-ag2.bbss.pro
+- [x] Ronde 1 squash-gemerged naar main (91589e9) op Bens
+      goedkeuring; mergen voortaan altijd squash, nooit normaal
+- [ ] Ronde 2 hero NL: Ben beoordeelt de PR, daarna squash-merge
+      en apart go voor upload naar dlc-4-ag2.bbss.pro
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en

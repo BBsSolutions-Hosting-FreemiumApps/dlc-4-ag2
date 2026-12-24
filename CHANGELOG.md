@@ -200,3 +200,15 @@
 - llms.txt-links relatief (./llms.txt) voor subpaths.
 - EN-code behouden; EN afmaken is de volgende ronde.
 - Nog niet geupload naar de preview; dat gebeurt pas na Bens go.
+
+## 24 dec 2026 — Ronde 2: Nederlandse hero past in beeld
+- Ben zag op de GitHub Pages-preview dat de Engelse hero netjes
+  in een scherm past, maar de Nederlandse kop te laag stond en
+  onder de tekstband verdween. Oorzaak: de Nederlandse zijtekst
+  is bijna twee keer zo lang als de Engelse (304 tegen 156
+  tekens), waardoor de hero hoger werd dan het venster.
+- Fix alleen in CSS, tekst ongewijzigd: vanaf 981px is de hero
+  hoogtebewust (kopgrootte maximaal 11,5vh, compactere zijtekst,
+  knoppen, rijafstand en padding). Zo tonen NL en EN allebei
+  compleet boven tekstband en footer.
+- Nog niet geupload naar Cloudflare; upload alleen op Bens go.
