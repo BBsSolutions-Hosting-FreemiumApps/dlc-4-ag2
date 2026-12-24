@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 42: nette punten Devin-audit
+- llms, favicon, dode code, contrast, mobiele header.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 41: brekende punten Devin-audit
 - Tablet-overflow, footer, tekstband, Lessen, logo-href.
 - Niet gemerged, niet geupload naar Cloudflare.
