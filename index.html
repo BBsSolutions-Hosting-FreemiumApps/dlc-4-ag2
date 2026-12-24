@@ -409,6 +409,20 @@ section[data-view="tarief"] .fare__note{
 grid-column:1/-1;text-align:center}
 section[data-view="tarief"] .fare__note p{
 margin-left:auto;margin-right:auto;max-width:72ch;text-align:center}
+/* Ronde 29: footer pas bij scrollen, header verkleint sticky. */
+.top__in{transition:height .3s var(--ease)}
+.mark .logo1{transition:height .3s var(--ease),width .3s var(--ease)}
+body.dlc-scrolled .top__in{height:46px}
+body.dlc-scrolled .mark .logo1{height:30px;width:auto}
+.foot{max-height:0;overflow:hidden;opacity:0;visibility:hidden;
+transform:translateY(12px);
+transition:max-height .35s var(--ease),opacity .3s var(--ease),
+transform .35s var(--ease),visibility 0s linear .35s}
+body.dlc-scrolled .foot{max-height:140px;opacity:1;visibility:visible;
+transform:none;transition:max-height .35s var(--ease),
+opacity .3s var(--ease),transform .35s var(--ease)}
+@media (max-width:720px){
+body.dlc-scrolled .top__in{height:auto;padding-top:6px}}
 </style>
 </head>
 <body>
@@ -893,6 +907,7 @@ if(name==='top') return 'contact';
 return dlcVisitCount>=2 ? 'contact' : 'home';
 }
 function dlcUpdateLogo(){
+document.body.classList.toggle('dlc-scrolled',dlcApp.scrollTop>24);
 if(!dlcBrand) return;
 var a=dlcLogoAction();
 dlcBrand.dataset.action=a;
