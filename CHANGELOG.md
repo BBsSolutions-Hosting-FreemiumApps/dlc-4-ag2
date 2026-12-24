@@ -1,5 +1,10 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 38: mobiele header 3 kolommen
+- <=768px: thema links, logo+hamburger midden, taal rechts.
+- Desktop/tablet ongewijzigd.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 37: tekstband halve snelheid na klik
 - Na klik in tekstband: marquee op playbackRate 0,5.
 - Home weer normale snelheid, geen verspringen.
