@@ -1,5 +1,10 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 21: assistent bovenaan + Lessen
+- Geen grote witruimte meer boven de assistenttekst.
+- 01 Leer wordt 01 Lessen.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 20: Zelf verder
 - Stap 4 heet nu 'Zelf verder' in plaats van 'Zelf door'.
 - Alleen content.json, route ongewijzigd.

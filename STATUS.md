@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 20 Zelf verder
+Laatst bijgewerkt: 24 december 2026, ronde 21 assistent bovenaan + Lessen
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -71,7 +71,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 20 Zelf verder
 - [x] Ronde 17 squash-gemerged (main 370e23a)
 - [x] Ronde 18 squash-gemerged (main 4d4aee2), live gemeten
 - [x] Ronde 19 squash-gemerged (main 7d08b47)
-- [ ] Ronde 20: Zelf door wordt Zelf verder; PR, Ben akkoord
+- [x] Ronde 20 squash-gemerged (main e06423f)
+- [ ] Ronde 21: assistent bovenaan, 01 Lessen; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -281,3 +282,10 @@ Laatst bijgewerkt: 24 december 2026, ronde 20 Zelf verder
   (aanpak-blok + stapkop, zelfde titelveld). Slug/route
   #stap-zelf-door ongewijzigd.
 - Alleen content.json. Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 21 — assistent bovenaan + Lessen (24 dec 2026)
+- Ben: niet zoveel witruimte boven de assistenttekst;
+  01 Leer wordt 01 Lessen (EN Lessons).
+- Kop bovenaan uitgelijnd i.p.v. verticaal gecentreerd,
+  label/intro links. 90vh en 2 kolommen behouden.
+- Niet gemerged of geupload; wacht op akkoord.

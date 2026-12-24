@@ -366,6 +366,15 @@ section[data-view="assistent"] .sec__intro{
 font-size:.98rem;line-height:1.45;margin-top:18px}
 section[data-view="assistent"] .assist__grid{
 grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Ronde 21: Assistent tekst bovenaan, geen grote witruimte
+   erboven; label en intro links uitgelijnd. */
+@media (min-width:981px){
+section[data-view="assistent"] .sec__head{
+justify-content:flex-start;padding-top:8px}
+section[data-view="assistent"] .sec__head .label,
+section[data-view="assistent"] .sec__head h2,
+section[data-view="assistent"] .sec__intro{
+align-self:flex-start;text-align:left;margin-left:0;width:100%}}
 </style>
 </head>
 <body>

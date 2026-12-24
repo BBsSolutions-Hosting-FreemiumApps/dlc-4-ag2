@@ -9,7 +9,7 @@
     "navigation": [
       {
         "code": "01",
-        "label": "Leer",
+        "label": "Lessen",
         "href": "#werk"
       },
       {
@@ -175,7 +175,7 @@
       "trustNote": "Geen abonnement · online met scherm delen · altijd op jouw eigen project"
     },
     "werkSection": {
-      "eyebrow": "01 — Leer",
+      "eyebrow": "01 — Lessen",
       "headline": "Zes dingen die je leert. In volgorde van pijn.",
       "intro": "Je hoeft ze niet alle zes te doen. We beginnen precies waar jouw project nu stilstaat."
     },
