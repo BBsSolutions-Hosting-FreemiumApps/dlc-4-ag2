@@ -1,5 +1,12 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 15: assistent-gereedschappen rechts
+- Label, gereedschappen en note op Assistent rechts onder de
+  voorbeeldblokken, niet meer door de sticky kop heen.
+- 01 Werk, 04 Aanpak en 05 Tarief ongemoeid.
+- Alleen index.html.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 14: termenindex rechts onder blokken
 - Termenindex op Mensentaal loopt niet meer door de sticky
   kop heen; staat rechts onder de blokken (desktop).
