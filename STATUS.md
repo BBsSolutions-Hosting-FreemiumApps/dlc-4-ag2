@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 5 band-stijl hoofdpagina's
+Laatst bijgewerkt: 24 december 2026, ronde 6 blokkenraster hoofdpagina's
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -55,8 +55,9 @@ Laatst bijgewerkt: 24 december 2026, ronde 5 band-stijl hoofdpagina's
       wacht nog op Bens aparte go
 - [x] Ronde 3 squash-gemerged (main edfaf29)
 - [x] Ronde 4 squash-gemerged (main a641c5d)
-- [ ] Ronde 5: werk/assistent/aanpak/tarief in mensentaal-bandstijl;
-      Ben checkt in Chrome voor Cloudflare-go
+- [x] Ronde 5 squash-gemerged (main 0d0c07d)
+- [ ] Ronde 6: blokkenraster zoals mensentaal-top op 01/02/04/05;
+      PR zonder merge, Ben akkoord + Chrome-check voor Cloudflare-go
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -118,3 +119,18 @@ Laatst bijgewerkt: 24 december 2026, ronde 5 band-stijl hoofdpagina's
   op Werk (overflow-risico).
 - Niet geupload naar Cloudflare; wacht op Bens go na Chrome-check
   op 375x667, 820x1180 en 1440x900 (scrollWidth <= clientWidth).
+
+## Ronde 6 — blokkenraster zoals Mensentaal-top (24 dec 2026)
+- Werk (6 diensten), Assistent (4 voorbeelden), Aanpak (4 stappen,
+  genummerd, bestaande volgorde) en Tarief (4 tarieven met prijs en
+  uitleg per blok) in hetzelfde raster als de 6 uitgelichte
+  begrippen op Mensentaal: desktop label/kop/intro links sticky,
+  rechts max 3 blokken; tablet (<=980px) intro boven 2 blokken;
+  mobiel (<=640px) 1 blok per rij. Gap 14px, padding 16/12px,
+  border band-line, radius 14px, kop 1,6rem, tekst 0,95rem.
+- Assistent-tools blijven aparte groep eronder over volle breedte,
+  met logo, links en contactknop in de note. Echt aantal items,
+  geen opvulblokken of extra index, niets geschrapt. Mensentaal
+  en Contact ongemoeid, kleuren/achtergrond ronde 5 behouden.
+- Alleen CSS in index.html. Niet gemerged of geupload; wacht op
+  Bens akkoord en Chrome-check 1440x900/820x1180/375x667.

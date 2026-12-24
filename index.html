@@ -171,6 +171,69 @@ section[data-view="werk"] :focus-visible,section[data-view="assistent"] :focus-v
 section[data-view="aanpak"] :focus-visible,section[data-view="tarief"] :focus-visible,
 section[data-view="mensentaal"] :focus-visible{outline-color:var(--band-accent)}
 section[data-view="mensentaal"] .stack__index a:hover h3{color:var(--band-accent)}
+/* Ronde 6: zelfde raster van compacte hoofdblokken als bovenaan
+   03 Mensentaal (6 uitgelichte begrippen): kop links, rechts
+   maximaal 3 blokken naast elkaar; tablet intro boven 2 blokken;
+   mobiel 1 blok per rij. Zelfde gap (14px), padding (16px, 12px
+   onder 1024px) en blokstijl als .gloss__list .term. Alleen CSS,
+   echt aantal items per pagina, geen opvulblokken. */
+section[data-view="werk"],section[data-view="assistent"],
+section[data-view="aanpak"],section[data-view="tarief"]{
+display:grid;grid-template-columns:repeat(12,minmax(0,1fr));
+gap:clamp(28px,4vw,56px) clamp(16px,2.4vw,40px);align-items:start}
+section[data-view="werk"] .sec__head,section[data-view="assistent"] .sec__head,
+section[data-view="tarief"] .sec__head{
+grid-column:1/span 4;display:block;margin-bottom:0;
+position:sticky;top:96px;align-self:start;min-width:0}
+section[data-view="werk"] .sec__head .label,
+section[data-view="assistent"] .sec__head .label,
+section[data-view="tarief"] .sec__head .label{display:block;margin-bottom:var(--s4)}
+section[data-view="werk"] .sec__intro,section[data-view="assistent"] .sec__intro,
+section[data-view="tarief"] .sec__intro{margin-top:var(--s4);max-width:32ch}
+section[data-view="aanpak"] .route__grid{display:contents}
+section[data-view="werk"] .werk,section[data-view="assistent"] .assist__grid,
+section[data-view="aanpak"] .route__list,section[data-view="tarief"] .fare{
+grid-column:5/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+gap:14px;border-top:0;margin-bottom:0;min-width:0}
+section[data-view="werk"] .werk li,section[data-view="assistent"] .assist__card,
+section[data-view="aanpak"] .route__list li,section[data-view="tarief"] .fare__row{
+display:block;border:1px solid var(--band-line);border-radius:14px;
+padding:16px;min-width:0;overflow-wrap:anywhere}
+section[data-view="werk"] .werk a{display:block;padding:0}
+section[data-view="werk"] .werk li:nth-child(even) a{padding-left:0}
+section[data-view="werk"] .werk h3,section[data-view="assistent"] .assist__card h3,
+section[data-view="aanpak"] .route__list h3,section[data-view="tarief"] .fare__row h3{
+font-size:1.6rem;line-height:1.1;margin-top:6px}
+section[data-view="werk"] .werk p,section[data-view="assistent"] .assist__card p,
+section[data-view="aanpak"] .route__list p,section[data-view="tarief"] .fare__row p{
+font-size:.95rem;margin-top:8px;max-width:none}
+section[data-view="werk"] .werk .go{display:flex;margin-top:12px;text-align:left}
+section[data-view="aanpak"] .route__list li{margin-left:0}
+section[data-view="aanpak"] .route__list li::before{
+display:block;font-size:2rem;line-height:1;margin-bottom:8px}
+section[data-view="tarief"] .fare__row .price{
+display:block;margin-top:12px;text-align:left;justify-self:start}
+section[data-view="tarief"] .fare__note{grid-column:5/-1;margin-top:0;min-width:0}
+section[data-view="tarief"] .fare__note p{grid-column:auto;max-width:none}
+section[data-view="assistent"]>.label,section[data-view="assistent"] .assist__tools,
+section[data-view="assistent"] .assist__note{grid-column:1/-1;min-width:0}
+section[data-view="assistent"]>.label{margin-top:8px}
+@media (max-width:1024px){
+section[data-view="werk"] .werk li,section[data-view="assistent"] .assist__card,
+section[data-view="aanpak"] .route__list li,section[data-view="tarief"] .fare__row{padding:12px}}
+@media (max-width:980px){
+section[data-view="werk"] .sec__head,section[data-view="assistent"] .sec__head,
+section[data-view="tarief"] .sec__head{grid-column:1/-1;position:static}
+section[data-view="werk"] .werk,section[data-view="assistent"] .assist__grid,
+section[data-view="aanpak"] .route__list,section[data-view="tarief"] .fare,
+section[data-view="tarief"] .fare__note{grid-column:1/-1}
+section[data-view="werk"] .werk,section[data-view="assistent"] .assist__grid,
+section[data-view="aanpak"] .route__list,section[data-view="tarief"] .fare{
+grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){
+section[data-view="werk"] .werk,section[data-view="assistent"] .assist__grid,
+section[data-view="aanpak"] .route__list,section[data-view="tarief"] .fare{
+grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
