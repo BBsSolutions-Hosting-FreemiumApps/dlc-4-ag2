@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 25 tarief titel gecentreerd
+Laatst bijgewerkt: 24 december 2026, ronde 26 regelruimte kop
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -76,7 +76,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 25 tarief titel gecentreerd
 - [x] Ronde 22 squash-gemerged (main f8c3691)
 - [x] Ronde 23 squash-gemerged (main da54d5e)
 - [x] Ronde 24 squash-gemerged (main 7400192)
-- [ ] Ronde 25: tarief titel gecentreerd; PR, Ben akkoord
+- [x] Ronde 25 squash-gemerged (main d5da3ab)
+- [ ] Ronde 26: regelruimte kop; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -316,4 +317,10 @@ Laatst bijgewerkt: 24 december 2026, ronde 25 tarief titel gecentreerd
 - Ben: op 05 de titel/hero over hele breedte gecentreerd
   in plaats van links uitgelijnd.
 - Label, kop en intro gecentreerd; blokken ongewijzigd.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 26 — regelruimte kop (24 dec 2026)
+- Ben: tussen 'In volgorde' en 'van pijn.' iets meer
+  witruimte. Regelafstand tweede kopzin ruimer (1.12),
+  gelijk op alle sectiekoppen.
 - Niet gemerged of geupload; wacht op akkoord.
