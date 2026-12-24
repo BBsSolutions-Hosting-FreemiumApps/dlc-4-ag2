@@ -103,6 +103,74 @@ main{overflow-x:hidden}
    Alleen binnen .gloss: op de Stack-pagina blijft muted op de lichte
    achtergrond juist goed. */
 .gloss .stack__index p,.gloss__in>.label{color:var(--band-muted)}
+/* Ronde 5: 01 Werk, 02 Assistent, 04 Aanpak en 05 Tarief krijgen
+   dezelfde band-vlak opzet als 03 Mensentaal: --band achtergrond over
+   de volle breedte, inhoud op dezelfde max-breedte en padding,
+   --band-fg/--band-muted tekst en --band-line scheidingslijnen.
+   --band-accent is het accent dat op het bandvlak in elk thema
+   minimaal 4,5:1 haalt (Licht accent was 3,39:1 op band). */
+:root,html[data-theme="light"]{--band-accent:#E87A45}
+html[data-theme="ereader"]{--band-accent:#3F1D0F}
+html[data-theme="warm"]{--band-accent:#E2774D}
+html[data-theme="dark"]{--band-accent:#E8622E}
+html[data-theme="ai"]{--band-accent:#00FFD0}
+section[data-view="werk"],section[data-view="assistent"],
+section[data-view="aanpak"],section[data-view="tarief"]{
+background:var(--band);color:var(--band-fg);max-width:none;min-height:100%;
+padding-top:24px;padding-bottom:24px;
+padding-inline:max(var(--pad),calc((100% - var(--maxw))/2 + var(--pad)))}
+section[data-view="werk"] .label,section[data-view="assistent"] .label,
+section[data-view="aanpak"] .label,section[data-view="tarief"] .label,
+section[data-view="werk"] .sec__intro,section[data-view="assistent"] .sec__intro,
+section[data-view="tarief"] .sec__intro,section[data-view="werk"] .werk p,
+section[data-view="assistent"] .assist__card p,
+section[data-view="assistent"] .assist__tools p,
+section[data-view="assistent"] .assist__note p,
+section[data-view="aanpak"] .route__head p,
+section[data-view="aanpak"] .route__list p,
+section[data-view="tarief"] .fare__row p,
+section[data-view="tarief"] .fare__note p{color:var(--band-muted)}
+section[data-view="werk"] .sec__head,section[data-view="assistent"] .sec__head,
+section[data-view="tarief"] .sec__head{margin-bottom:28px}
+section[data-view="werk"] .sec__head h2,section[data-view="assistent"] .sec__head h2,
+section[data-view="tarief"] .sec__head h2{font-size:var(--fs-h2)}
+section[data-view="werk"] h2 em,section[data-view="assistent"] h2 em,
+section[data-view="aanpak"] h2 em,section[data-view="tarief"] h2 em,
+section[data-view="mensentaal"] h2 em,
+section[data-view="werk"] .werk .n,
+section[data-view="assistent"] .assist__tools h3 small,
+section[data-view="aanpak"] .route__list .badge,
+section[data-view="aanpak"] .route__list li::before,
+section[data-view="tarief"] .fare__row .format,
+section[data-view="mensentaal"] .term dt small{color:var(--band-accent)}
+section[data-view="werk"] a[href^="#tool-"],section[data-view="werk"] a[href^="#term-"],
+section[data-view="assistent"] a[href^="#tool-"],section[data-view="assistent"] a[href^="#term-"],
+section[data-view="aanpak"] a[href^="#tool-"],section[data-view="aanpak"] a[href^="#term-"],
+section[data-view="tarief"] a[href^="#tool-"],section[data-view="tarief"] a[href^="#term-"],
+section[data-view="mensentaal"] a[href^="#tool-"],section[data-view="mensentaal"] a[href^="#term-"]{
+color:var(--band-accent);text-decoration:underline;text-underline-offset:3px}
+section[data-view="werk"] .werk,section[data-view="assistent"] .assist__tools,
+section[data-view="tarief"] .fare{border-top-color:var(--band-fg)}
+section[data-view="werk"] .werk li,section[data-view="assistent"] .assist__card,
+section[data-view="assistent"] .assist__tools li,
+section[data-view="aanpak"] .route__list li,
+section[data-view="tarief"] .fare__row{border-color:var(--band-line)}
+section[data-view="assistent"] .assist__card{border-top-color:var(--band-fg)}
+section[data-view="werk"] .werk a:hover{transform:none}
+section[data-view="tarief"] .fare__note p{font-size:1rem}
+section[data-view="assistent"] .btn{border-color:var(--band-fg);color:var(--band-fg)}
+section[data-view="assistent"] .btn--solid{background:var(--band-fg);color:var(--band)}
+section[data-view="assistent"] .lg-word{fill:var(--band-fg)}
+section[data-view="assistent"] .lg-badge{fill:var(--band-fg)}
+section[data-view="assistent"] .lg-cream{stroke:var(--band)}
+section[data-view="assistent"] .lg-dark{stroke:var(--band-fg)}
+section[data-view="assistent"] .lg-dark-fill{fill:var(--band-fg)}
+section[data-view="assistent"] .lg-small{fill:var(--band-fg)}
+section[data-view="assistent"] .lg-accent{stroke:var(--band-accent)}
+section[data-view="werk"] :focus-visible,section[data-view="assistent"] :focus-visible,
+section[data-view="aanpak"] :focus-visible,section[data-view="tarief"] :focus-visible,
+section[data-view="mensentaal"] :focus-visible{outline-color:var(--band-accent)}
+section[data-view="mensentaal"] .stack__index a:hover h3{color:var(--band-accent)}
 </style>
 </head>
 <body>
@@ -449,15 +517,15 @@ fitView(document.querySelector('[data-view="'+name+'"]'));
 }
 
 /* Pagina passend schalen vanaf tablet/desktop, alleen voor korte
-   pagina's. Op mobiel (<768px) uit en lange pagina's (werk,
-   mensentaal, stack, contact, tarief) schalen nooit: die scrollen normaal verticaal
+   pagina's. Op mobiel (<768px) uit en hoofdpagina's (werk, assistent,
+   mensentaal, aanpak, stack, contact, tarief) schalen nooit: die scrollen normaal verticaal
    op leesbare tekstgrootte, ook op tablet en desktop. Schalen maakte
    daar tekst 6-9px en gaf horizontale overflow. */
 function fitView(view){
 if(!view) return;
 view.style.transform = ''; view.style.width = ''; view.style.height = ''; view.style.marginBottom = '';
 view.querySelectorAll('.rise').forEach(function(el){ el.classList.add('is-in'); });
-if(window.innerWidth < 768 || ['top','werk','mensentaal','stack','contact','tarief'].indexOf(view.dataset.view) >= 0) return;
+if(window.innerWidth < 768 || ['top','werk','assistent','mensentaal','aanpak','stack','contact','tarief'].indexOf(view.dataset.view) >= 0) return;
 var main = document.getElementById('app');
 var avail = main.clientHeight - 8;
 var natural = view.scrollHeight;
