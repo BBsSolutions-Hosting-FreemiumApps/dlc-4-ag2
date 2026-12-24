@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 16 tarief 4 naast elkaar
+Laatst bijgewerkt: 24 december 2026, ronde 17 witruimte kopzinnen
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -67,8 +67,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 16 tarief 4 naast elkaar
 - [x] Ronde 14 squash-gemerged (main ca7b613)
 - [x] Ronde 15 squash-gemerged (main 81913ab), live gemeten
       geen overlap op Assistent en Mensentaal
-- [ ] Ronde 16: tarief 4 blokken naast elkaar desktop/laptop;
-      PR, Ben akkoord voor merge
+- [x] Ronde 16 squash-gemerged (main 0b6ba6a)
+- [ ] Ronde 17: witruimte tussen kopzinnen; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -251,3 +251,9 @@ Laatst bijgewerkt: 24 december 2026, ronde 16 tarief 4 naast elkaar
   niet sticky (anders overlap eerste blok). Note volle breedte.
   Tablet 2, mobiel 1 ongewijzigd. Prijzen exact ongewijzigd.
 - Alleen index.html. Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 17 — witruimte kop (24 dec 2026)
+- Ben: onder 'slaapt.' meer witruimte naar 'Jij blijft de baas.'
+- Tweede zin (em) in sectiekoppen als blok met margin-top .22em,
+  alle pagina's gelijk. Alleen index.html.
+- Niet gemerged of geupload; wacht op akkoord.

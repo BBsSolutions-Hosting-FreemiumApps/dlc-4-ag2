@@ -1,5 +1,11 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 17: witruimte kop
+- Meer witruimte tussen de twee zinnen in de paginakop,
+  onder meer onder 'slaapt.' op Assistent.
+- Alleen index.html.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 16: tarief 4 naast elkaar
 - De 4 tariefblokken staan op desktop/laptop naast elkaar
   over de volle breedte onder de kop.
