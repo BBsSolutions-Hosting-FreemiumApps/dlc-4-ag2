@@ -112,7 +112,8 @@ Fase 0 = één bestand, offline te openen. content.json naast dit bestand is dez
 klaar om later los te koppelen (statisch of Payload CMS). -->
 <script>
 "use strict";
-fetch('content.json').then(function(r){return r.json();}).then(function(C){
+function renderSite(C, lang){
+var U = C.ui || {};
 var S = C.siteSettings, H = C.homePage;
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){
 return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
@@ -464,15 +465,18 @@ b.setAttribute('aria-selected', b.dataset.lang===code?'true':'false');
 var f = flags[b.dataset.lang];
 if(f && !b.querySelector('svg')) b.insertAdjacentHTML('afterbegin', f+' ');
 });
-note.classList.toggle('show', code!=='nl');
+if(code==='nl' || code==='en') note.classList.remove('show');
+else note.classList.add('show');
 try{localStorage.setItem('dlc-lang',code);}catch(e){}
 }
 langBtns.forEach(function(b){b.addEventListener('click',function(){
-setLang(b.dataset.lang); 
-if(b.dataset.lang==='nl') closeAll(null);
+var code = b.dataset.lang;
+setLang(code);
+if(code==='nl' || code==='en'){ closeAll(null); loadLang(code); }
 });});
 var savedLang=null; try{savedLang=localStorage.getItem('dlc-lang');}catch(e){}
-setLang(savedLang||'nl');
+var initLang = (savedLang==='en') ? 'en' : 'nl';
+setLang(initLang);
 var themeBtns = document.querySelectorAll('#ddTheme [data-theme]');
 function setTheme(t){
 if(!t) t='light';
@@ -484,7 +488,22 @@ try{localStorage.setItem('dlc-theme',t);}catch(e){}
 themeBtns.forEach(function(b){b.addEventListener('click',function(){
 setTheme(b.dataset.theme);closeAll(null);});});
 setTheme(document.documentElement.dataset.theme||'light');
-}).catch(function(){document.getElementById('app').innerHTML='<section class="sec"><h2>Even geduld</h2><p>De inhoud kon niet laden. Ververs de pagina of mail naar info@datalabcoach.nl.</p></section>';});
+}
+function loadLang(code){
+var file = (code==='en') ? 'content.en.json' : 'content.json';
+document.documentElement.lang = code;
+fetch(file).then(function(r){
+if(!r.ok) throw new Error('HTTP '+r.status);
+return r.json();
+}).then(function(C){
+renderSite(C, code);
+}).catch(function(){
+if(code!=='nl'){ loadLang('nl'); return; }
+document.getElementById('app').innerHTML='<section class="sec"><h2>Even geduld</h2><p>De inhoud kon niet laden. Ververs de pagina of mail naar info@datalabcoach.nl.</p></section>';
+});
+}
+var startLang=null; try{startLang=localStorage.getItem('dlc-lang');}catch(e){}
+loadLang(startLang==='en'?'en':'nl');
 </script>
 </body>
 </html>
