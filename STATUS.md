@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 11 gereedschap-blokken aanklikbaar
+Laatst bijgewerkt: 24 december 2026, ronde 12 logo-gedrag + hamburgermenu
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -61,8 +61,9 @@ Laatst bijgewerkt: 24 december 2026, ronde 11 gereedschap-blokken aanklikbaar
 - [x] Ronde 8 squash-gemerged (main 638ca6a)
 - [x] Ronde 9 squash-gemerged (main ec9a03f)
 - [x] Ronde 10 squash-gemerged (main 5656864)
-- [ ] Ronde 11: 4 gereedschappen als aanklikbare blokken met
-      losse links erin; PR, Ben akkoord voor merge
+- [x] Ronde 11 squash-gemerged (main bdec3db)
+- [ ] Ronde 12: contextgevoelig logo (bezoeklogica per dag) +
+      Home onderin mobiel hamburgermenu; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -199,3 +200,18 @@ Laatst bijgewerkt: 24 december 2026, ronde 11 gereedschap-blokken aanklikbaar
   website" blijven los aanklikbaar via position+z-index boven
   de stretched link. Alleen index.html.
 - Niet gemerged of geupload; wacht op Bens akkoord.
+
+## Ronde 12 — logo-gedrag + hamburgermenu (24 dec 2026)
+- Bezoeklogica: localStorage dlc-visit {date YYYY-MM-DD,
+  visitCount} + sessionStorage-vlag; navigeren binnen een
+  bezoek telt niet opnieuw, nieuwe dag reset naar 1.
+- Logo: op Home bovenaan -> Contact; voorbij hero/bovengedeelte
+  (kop onder header) -> soepel naar boven (reduced-motion
+  gerespecteerd, scroll in #app); andere pagina's bovenaan ->
+  Home bij 1e bezoek van de dag, Contact vanaf 2e bezoek.
+  href/aria-label dynamisch: Naar contact / Terug naar boven /
+  Naar home. Listeners eenmalig buiten renderSite.
+- Mobiel (<=720px): hamburgermenu i.p.v. horizontale navrij,
+  Home als vaste laatste link onderin; sluiten via link,
+  buitenklik of Escape. Desktop ongewijzigd.
+- Alleen index.html. Niet gemerged of geupload; wacht op akkoord.
