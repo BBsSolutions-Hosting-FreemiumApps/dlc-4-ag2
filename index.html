@@ -493,6 +493,21 @@ scrollbar-width:none}
 .strip:active{cursor:grabbing}
 .strip__track{animation:none;will-change:transform}
 .strip a{-webkit-user-drag:none;user-select:none}
+/* Ronde 41: brekende punten uit Devin-audit.
+   Scrollruimte tot footer, tablet-header krimpt,
+   Lessen-blok heel klikbaar incl. rand. */
+main::after{content:'';display:block;height:160px}
+@media (min-width:769px) and (max-width:980px){
+.top__in{gap:12px;padding:0 16px}
+.top__in .logo1{width:72px;height:32px}
+.nav{gap:10px}
+.nav a{font-size:.66rem;letter-spacing:.06em;white-space:nowrap}
+.ctrls{gap:4px}
+.dd__btn{padding:0 6px}}
+section[data-view="werk"] .werk li{padding:0!important}
+section[data-view="werk"] .werk li a{display:block;height:100%;padding:16px}
+@media (max-width:1024px){
+section[data-view="werk"] .werk li a{padding:12px}}
 </style>
 </head>
 <body>
@@ -908,7 +923,7 @@ function fitView(view){
 if(!view) return;
 view.style.transform = ''; view.style.width = ''; view.style.height = ''; view.style.marginBottom = '';
 view.querySelectorAll('.rise').forEach(function(el){ el.classList.add('is-in'); });
-if(window.innerWidth < 768 || ['top','werk','assistent','mensentaal','aanpak','stack','contact','tarief'].indexOf(view.dataset.view) >= 0) return;
+return; /* Ronde 41: niets schaalt meer, alles scrollt normaal (audit Devin). */
 var main = document.getElementById('app');
 var avail = main.clientHeight - 8;
 var natural = view.scrollHeight;
@@ -977,7 +992,7 @@ if(!dlcBrand) return;
 var a=dlcLogoAction();
 dlcBrand.dataset.action=a;
 if(a==='contact'){ dlcBrand.setAttribute('href','#contact'); dlcBrand.setAttribute('aria-label','Naar contact'); }
-else if(a==='top'){ dlcBrand.setAttribute('href','#top'); dlcBrand.setAttribute('aria-label','Terug naar boven'); }
+else if(a==='top'){ var nm=(location.hash||'').replace('#','')||'top'; dlcBrand.setAttribute('href','#'+nm); dlcBrand.setAttribute('aria-label','Terug naar boven'); }
 else{ dlcBrand.setAttribute('href','#top'); dlcBrand.setAttribute('aria-label','Naar home'); }
 }
 if(dlcBrand) dlcBrand.addEventListener('click',function(ev){
@@ -1033,6 +1048,7 @@ var dlcStrip=document.getElementById('strip');
 if(dlcStrip){
 dlcStrip.addEventListener('pointerdown',function(ev){
 dlcStripDrag={x:ev.clientX,offset:dlcStripOffset,id:ev.pointerId};
+try{ dlcStrip.setPointerCapture(ev.pointerId); }catch(e){}
 dlcStripMoved=false;
 });
 dlcStrip.addEventListener('pointermove',function(ev){

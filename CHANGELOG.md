@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 41: brekende punten Devin-audit
+- Tablet-overflow, footer, tekstband, Lessen, logo-href.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 40: tekstband zelf scrollen/swipen
 - Handmatig horizontaal bewegen, daarna soepel verder.
 - Niet gemerged, niet geupload naar Cloudflare.
