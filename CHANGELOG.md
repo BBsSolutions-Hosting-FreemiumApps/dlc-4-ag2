@@ -1,5 +1,13 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 9: tariefblokken aanklikbaar
+- De 4 tariefblokken linken nu als geheel naar eigen
+  tariefpagina's (#tarief-...) met uitleg in 3 blokken,
+  teruglink en intake-knop; prijzen ongewijzigd incl. btw.
+- detailIntro/detailBlocks toegevoegd aan pricingTiers in
+  content.json en content.en.json; lege EN-highlights gevuld.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 8: aanpak-stappen aanklikbaar
 - De 4 stappen op Aanpak linken nu als geheel naar eigen
   stappagina's (#stap-...) met uitleg in 3 blokken, teruglink,

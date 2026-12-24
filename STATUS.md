@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 8 aanpak-stappen aanklikbaar
+Laatst bijgewerkt: 24 december 2026, ronde 9 tariefblokken aanklikbaar
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -58,8 +58,9 @@ Laatst bijgewerkt: 24 december 2026, ronde 8 aanpak-stappen aanklikbaar
 - [x] Ronde 5 squash-gemerged (main 0d0c07d)
 - [x] Ronde 6 squash-gemerged (main dee2837)
 - [x] Ronde 7 squash-gemerged (main 6b25de6)
-- [ ] Ronde 8: 4 aanpak-stappen aanklikbaar naar eigen
-      stappagina's; PR, Ben akkoord voor merge/Cloudflare
+- [x] Ronde 8 squash-gemerged (main 638ca6a)
+- [ ] Ronde 9: 4 tariefblokken aanklikbaar naar eigen
+      tariefpagina's; PR, Ben akkoord voor merge/Cloudflare
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -161,5 +162,18 @@ Laatst bijgewerkt: 24 december 2026, ronde 8 aanpak-stappen aanklikbaar
   logo, teruglink, link naar volgende stap en intake-knop.
 - slug/detailIntro/detailBlocks aan processSteps in content.json
   (NL) en content.en.json (EN, stappen waren al vertaald).
+  llms.txt opnieuw genereren geeft geen verschil.
+- Niet gemerged of geupload; wacht op Bens akkoord.
+
+## Ronde 9 — tariefblokken aanklikbaar (24 dec 2026)
+- De 4 tariefblokken zijn hele-blok links (naam, format, tekst,
+  highlights, prijs, "Meer uitleg ->"), zelfde uitstraling op
+  mobiel/tablet/desktop, naar #tarief-kickstart,
+  #tarief-boost-traject, #tarief-op-afstand en #tarief-cms-crm:
+  kop, intro, 3 blokken (voor wie / wat je krijgt / prijs en
+  stoppen), logo, teruglink en intake-knop. Prijzen exact
+  ongewijzigd incl. btw.
+- detailIntro/detailBlocks aan pricingTiers in beide JSON's
+  (NL+EN); lege EN-highlights meteen gevuld met vertaling.
   llms.txt opnieuw genereren geeft geen verschil.
 - Niet gemerged of geupload; wacht op Bens akkoord.
