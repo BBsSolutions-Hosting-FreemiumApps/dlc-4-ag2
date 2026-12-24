@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 13 mensentaal-blokken zonder onderstreping
+Laatst bijgewerkt: 24 december 2026, ronde 14 termenindex rechts onder blokken
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -63,8 +63,9 @@ Laatst bijgewerkt: 24 december 2026, ronde 13 mensentaal-blokken zonder onderstr
 - [x] Ronde 10 squash-gemerged (main 5656864)
 - [x] Ronde 11 squash-gemerged (main bdec3db)
 - [x] Ronde 12 squash-gemerged (main 8e2dfd9)
-- [ ] Ronde 13: witte tekst mensentaal-blokken niet
-      onderstreept; PR, Ben akkoord voor merge
+- [x] Ronde 13 squash-gemerged (main 2c64e75)
+- [ ] Ronde 14: termenindex rechts onder de blokken i.p.v.
+      volle breedte onder sticky kop; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -222,4 +223,12 @@ Laatst bijgewerkt: 24 december 2026, ronde 13 mensentaal-blokken zonder onderstr
   onderstreept omdat het hele blok een link is en de algemene
   termlink-stijl doorwerkte. Nu text-decoration:none op a.term
   en kinderen; hover/rand/Meer uitleg-kleur ongewijzigd.
+- Alleen index.html. Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 14 — termenindex rechts (24 dec 2026)
+- Bens screenshot (Firefox desktop): termenindex liep volle
+  breedte door de sticky kop links heen bij scrollen.
+- Desktop >980px: label + index in rechterkolom (5/-1) onder
+  de 6 blokken, index 3 kolommen. Tablet/mobiel ongewijzigd
+  volle breedte (kop daar niet sticky).
 - Alleen index.html. Niet gemerged of geupload; wacht op akkoord.
