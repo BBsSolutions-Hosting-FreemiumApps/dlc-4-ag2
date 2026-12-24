@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 31: lessen hover-rand
+- Lessen-blokken oranje rand bij hover zoals andere pagina's.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 30: labels aanpak tarief weg
 - Labels 04 Aanpak en 05 Tarief bovenin verwijderd.
 - Niet gemerged, niet geupload naar Cloudflare.

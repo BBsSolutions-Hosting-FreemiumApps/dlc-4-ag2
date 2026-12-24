@@ -427,6 +427,15 @@ body.dlc-scrolled .top__in{height:auto;padding-top:6px}}
 section[data-view="aanpak"] .route__head .label,
 section[data-view="tarief"] .sec__head .label{display:none}
 section[data-view="aanpak"] .route__head h2{margin-top:0}
+/* Ronde 31: lessen-blokken oranje rand bij hover zoals rest. */
+section[data-view="werk"] .werk li{
+transition:border-color .25s var(--ease)}
+section[data-view="werk"] .werk li:hover,
+section[data-view="werk"] .werk li:focus-within{
+border-color:var(--band-accent)}
+section[data-view="werk"] .werk li:hover h3,
+section[data-view="werk"] .werk li:focus-within h3{
+color:var(--band-accent)}
 </style>
 </head>
 <body>

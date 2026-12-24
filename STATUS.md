@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 30 labels aanpak tarief weg
+Laatst bijgewerkt: 24 december 2026, ronde 31 lessen hover-rand
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -81,7 +81,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 30 labels aanpak tarief weg
 - [x] Ronde 27 squash-gemerged (main 081a4af)
 - [x] Ronde 28 squash-gemerged (main 31ac85c)
 - [x] Ronde 29 squash-gemerged (main adaa212)
-- [ ] Ronde 30: labels aanpak tarief weg; PR, Ben akkoord
+- [x] Ronde 30 squash-gemerged (main 01e1d96)
+- [ ] Ronde 31: lessen hover-rand; PR, Ben akkoord
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -354,4 +355,10 @@ Laatst bijgewerkt: 24 december 2026, ronde 30 labels aanpak tarief weg
 - Ben: '04 — Aanpak' en '05 — Tarief' bovenin weg,
   neemt te veel ruimte in.
 - Alleen die twee labels verborgen, rest ongewijzigd.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 31 — lessen hover-rand (24 dec 2026)
+- Ben: bij pagina 1 moeten blokken ook oranje randje
+  krijgen als je erover zweeft, zoals andere pagina's.
+- Werk/Lessen-blokken hover/focus oranje rand + kop.
 - Niet gemerged of geupload; wacht op akkoord.
