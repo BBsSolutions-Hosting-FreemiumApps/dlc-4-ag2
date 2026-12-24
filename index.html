@@ -553,7 +553,7 @@ return '<a class="term rise" data-slug="'+esc(g.slug)+'" href="#term-'+esc(g.slu
 + '<span class="go">Meer uitleg <i aria-hidden="true">→</i></span></a>';
 }).join('') + '</div>'
 + '<p class="label" style="margin:28px 0 12px">Alle termen, één voor één uitgelegd</p>'
-+ '<ul class="stack__index">' + C.glossary.slice().sort(byOrder).map(function(g){
++ '<ul class="stack__index">' + C.glossary.slice().sort(function(a,b){return a.term.localeCompare(b.term,'nl')}).map(function(g){
 return '<li><a href="#term-'+esc(g.slug)+'"><h3>'+esc(g.term)+'</h3>'
 + '<p>'+esc(g.plainName)+'</p></a></li>';}).join('') + '</ul></div></section>';
 var aanpak = '<section class="sec view" id="aanpak" data-view="aanpak" hidden><div class="route__grid">'

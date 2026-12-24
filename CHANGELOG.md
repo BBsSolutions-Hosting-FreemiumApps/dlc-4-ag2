@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 22: termenindex alfabetisch
+- Alle termen in de index staan op alfabetische volgorde.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 24 dec 2026 — ronde 21: assistent bovenaan + Lessen
 - Geen grote witruimte meer boven de assistenttekst.
 - 01 Leer wordt 01 Lessen.
