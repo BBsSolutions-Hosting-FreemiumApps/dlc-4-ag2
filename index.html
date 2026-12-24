@@ -380,6 +380,15 @@ align-self:flex-start;text-align:left;margin-left:0;width:100%}}
 .contact__left{grid-column:1/span 5;min-width:0}
 .contact__right{grid-column:6/-1;min-width:0}
 .contact .mailto{font-size:clamp(1.2rem,2.2vw,2rem)}}
+/* Ronde 25: Tarief titel over hele breedte gecentreerd. */
+section[data-view="tarief"] .sec__head{
+grid-column:1/-1;text-align:center;justify-items:center}
+section[data-view="tarief"] .sec__head .label,
+section[data-view="tarief"] .sec__head h2,
+section[data-view="tarief"] .sec__intro{
+grid-column:1/-1;text-align:center}
+section[data-view="tarief"] .sec__intro{
+margin-left:auto;margin-right:auto;max-width:56ch}
 </style>
 </head>
 <body>
