@@ -6,6 +6,7 @@
 //   DEPLOY_GO=ja node deploy-pages.mjs
 import { readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
+import { gzipSync } from "node:zlib";
 import { execFileSync } from "node:child_process";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -29,7 +30,7 @@ const files = [
 for (const f of files) {
   const bytes = readFileSync(join(here, f.rel));
   f.hash = createHash("sha256").update(bytes).digest("hex").slice(0, 32);
-  f.b64 = bytes.toString("base64");
+  f.b64 = gzipSync(bytes, { level: 9 }).toString("base64"); // gzip: voorkomt E2BIG
   f.size = bytes.length;
 }
 const manifest = Object.fromEntries(files.map((f) => ["/" + f.rel, f.hash]));
@@ -79,7 +80,14 @@ for (const a of assets) {
   if (!prep.missing.includes(a.hash)) continue;
   run(`async () => {
     const jwt = ${JSON.stringify(jwt)};
-    const item = ${JSON.stringify({key: a.hash, value: a.b64, metadata: {contentType: a.contentType}, base64: true})};
+    const gz = Uint8Array.from(atob(${JSON.stringify(a.b64)}), c => c.charCodeAt(0));
+    const buf = await new Response(new Blob([gz]).stream()
+      .pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
+    let bin = ""; const u8 = new Uint8Array(buf);
+    for (let i = 0; i < u8.length; i += 32768)
+      bin += String.fromCharCode.apply(null, u8.subarray(i, i + 32768));
+    const item = {key: ${JSON.stringify(a.hash)}, value: btoa(bin),
+      metadata: {contentType: ${JSON.stringify(a.contentType)}}, base64: true};
     await cloudflare.request({method: "POST", path: "/pages/assets/upload",
       headers: {Authorization: "Bearer " + jwt}, body: [item]});
     return { uploaded: ${JSON.stringify(a.path)} };
