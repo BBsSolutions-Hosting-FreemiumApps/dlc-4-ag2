@@ -617,7 +617,7 @@ var hero =
 + '<p class="hero__trust rise">'+linkify(H.hero.trustNote)+'</p></section></div>';
 function tickerGroup(hidden){
 return '<div class="strip__group"'+(hidden?' aria-hidden="true"':'')+'>'
-+ S.marquee.map(function(m){
++ S.marquee.slice().sort(function(a,b){return a.label.localeCompare(b.label,'nl')}).map(function(m){
 return '<a href="'+esc(m.href||'#stack')+'"'+(hidden?' tabindex="-1"':'')
 + '>'+esc(m.label)+'</a>';}).join('') + '</div>';
 }
