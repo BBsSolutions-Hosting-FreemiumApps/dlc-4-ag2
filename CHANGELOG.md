@@ -1,5 +1,17 @@
 # CHANGELOG — datalabcoach.nl
 
+## 24 dec 2026 — ronde 6: blokkenraster zoals Mensentaal-top
+- Werk (6), Assistent (4 voorbeelden), Aanpak (4 genummerde
+  stappen) en Tarief (4, prijs en uitleg per blok) in hetzelfde
+  compacte blokkenraster als de uitgelichte begrippen op
+  Mensentaal: desktop kop links + 3 blokken, tablet 2 blokken,
+  mobiel 1 per rij, zelfde gap/padding/blokstijl.
+- Assistent-tools als aparte groep eronder met logo, links en
+  contactknop. Geen opvulblokken, geen inhoud geschrapt,
+  Mensentaal en Contact ongemoeid.
+- Alleen CSS in index.html; niet gemerged, niet geupload naar
+  Cloudflare.
+
 ## 24 dec 2026 — ronde 5: band-stijl zoals Mensentaal voor 01/02/04/05
 - Werk, Assistent, Aanpak en Tarief in dezelfde band-vlak opzet
   als Mensentaal: --band achtergrond volle breedte, --band-fg en
