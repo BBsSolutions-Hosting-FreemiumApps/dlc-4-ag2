@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 2 hero NL
+Laatst bijgewerkt: 24 december 2026, ronde 3 mobiel/tablet/contrast
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -50,16 +50,20 @@ Laatst bijgewerkt: 24 december 2026, ronde 2 hero NL
 ## Open punten
 - [x] Ronde 1 squash-gemerged naar main (91589e9) op Bens
       goedkeuring; mergen voortaan altijd squash, nooit normaal
-- [ ] Ronde 2 hero NL: Ben beoordeelt de PR, daarna squash-merge
-      en apart go voor upload naar dlc-4-ag2.bbss.pro
+- [x] Ronde 2 hero NL squash-gemerged (main 57adcac), live op
+      GitHub Pages desktop gecontroleerd pass; Cloudflare-upload
+      wacht nog op Bens aparte go
+- [ ] Ronde 3 (mobiel mensentaal, lange pagina's niet schalen,
+      contrast Grijs): PR klaarzetten, Ben checkt in echte Chrome
+      voor zijn Cloudflare-go
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
       knop "Persoonlijke assistent" hardcoded Nederlands
 - [ ] Repo is publiek en GitHub Pages beweegt mee met main;
       privé maken / Pages uitzetten is Bens instellingskeuze
-- [ ] Werk-pagina: bleke tekst/laag contrast live gezien,
-      nog niet apart gefixt of gemeten
+- [x] Werk-contrast in Grijs gemeten (3,88:1) en in ronde 3
+      verhoogd via donkerder muted; placeholders idem
 - [ ] Achterstand op hoofdbron per ronde opnieuw controleren;
       deze variant loopt niet automatisch mee met live-fixes
 
@@ -68,3 +72,18 @@ Laatst bijgewerkt: 24 december 2026, ronde 2 hero NL
 - Eén bouwer tegelijk; geen parallel werk met de hoofdbron-chat.
 - noindex blijft aan tot Ben "openbaar" zegt.
 - Nederlandse commits, Ben merget squash-only.
+
+## Ronde 3 — mobiel, tablet/desktop en contrast (24 dec 2026)
+- Bens Chrome-meting op main 57adcac (GitHub Pages): mobiel
+  termenindex Mensentaal in kolom van 7,3px, pagina 22.285px hoog;
+  tablet/desktop fitView schaalde Mensentaal/Stack/Werk naar
+  6,4-8,9px met horizontale overflow; Grijs intro/kaarttekst Werk
+  3,88:1 en placeholders 1,23:1. Menu's, toetsenbord, llms-links,
+  N8N-klik, 90 routes NL+EN en deploy-poort waren in orde.
+- Fix: indexlabel + termenindex grid-column 1/-1; fitView schaalt
+  werk/mensentaal/stack nooit meer (normaal scrollen op leesbare
+  grootte, alle breedtes); ereader muted/band-muted #1B1916
+  (4,69:1 op bg, 5,92:1 op band); placeholders expliciet muted
+  met opacity 1.
+- Nog niet geupload naar Cloudflare; eerst Bens Chrome-check na
+  merge, upload alleen op zijn aparte go.
