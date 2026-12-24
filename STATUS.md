@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 14 termenindex rechts onder blokken
+Laatst bijgewerkt: 24 december 2026, ronde 15 assistent-gereedschappen rechts
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -64,8 +64,9 @@ Laatst bijgewerkt: 24 december 2026, ronde 14 termenindex rechts onder blokken
 - [x] Ronde 11 squash-gemerged (main bdec3db)
 - [x] Ronde 12 squash-gemerged (main 8e2dfd9)
 - [x] Ronde 13 squash-gemerged (main 2c64e75)
-- [ ] Ronde 14: termenindex rechts onder de blokken i.p.v.
-      volle breedte onder sticky kop; PR, Ben akkoord
+- [x] Ronde 14 squash-gemerged (main ca7b613)
+- [ ] Ronde 15: assistent label/tools/note rechts onder
+      voorbeeldblokken; PR, Ben akkoord voor merge
 - [ ] EN afmaken: services, glossary, assistantExamples,
       assistantTools, stackGroups, freeVsPaid en stackTools in
       content.en.json zijn nog Nederlands; formulierlabels en
@@ -231,4 +232,12 @@ Laatst bijgewerkt: 24 december 2026, ronde 14 termenindex rechts onder blokken
 - Desktop >980px: label + index in rechterkolom (5/-1) onder
   de 6 blokken, index 3 kolommen. Tablet/mobiel ongewijzigd
   volle breedte (kop daar niet sticky).
+- Alleen index.html. Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 15 — assistent rechts (24 dec 2026)
+- Bens screenshots EN: 02 Assistent en 03 Mensentaal liepen
+  door elkaar; 01/04/05 goed, niets aan doen.
+- Zelfde oorzaak als ronde 14: label + gereedschappen + note
+  volle breedte onder sticky kop. Desktop >980px nu rechter-
+  kolom 5/-1 onder de voorbeeldblokken. Tablet/mobiel gelijk.
 - Alleen index.html. Niet gemerged of geupload; wacht op akkoord.

@@ -330,6 +330,15 @@ section[data-view="mensentaal"] a.term *{text-decoration:none!important}
 .gloss__in>.label,.gloss__in>.stack__index{
 grid-column:5/-1;min-width:0}
 .gloss .stack__index{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* Ronde 15: zelfde fix op Assistent als Mensentaal (ronde 14):
+   label, gereedschappen en note rechts onder de voorbeeldblokken,
+   niet volle breedte door de sticky kop heen. Desktop alleen;
+   01 Werk, 04 Aanpak en 05 Tarief ongemoeid. */
+@media (min-width:981px){
+section[data-view="assistent"]>.label,
+section[data-view="assistent"] .assist__tools,
+section[data-view="assistent"] .assist__note{
+grid-column:5/-1;min-width:0}}
 </style>
 </head>
 <body>
