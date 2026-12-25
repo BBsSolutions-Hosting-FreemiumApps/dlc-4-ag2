@@ -2,7 +2,7 @@
 // Allowlist, gelijk aan deploy-pages.mjs. Interne bestanden
 // (AGENTS.md, STATUS.md, CHANGELOG.md, stages/, _config/, scripts)
 // komen bewust NIET in dist/ terecht.
-import { cpSync, existsSync, mkdirSync, readdirSync, rmSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const root = process.cwd();
@@ -57,5 +57,16 @@ if (existsSync(paginaDir)) {
     }
   }
 }
+
+// 404.html: onbekende paden geven echt 404 in plaats van SPA-fallback
+writeFileSync(join(dist, "404.html"), `<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Pagina niet gevonden — datalabcoach.nl</title></head>
+<body><h1>Pagina niet gevonden</h1>
+<p>Deze pagina bestaat niet. <a href="/">Naar de homepage</a></p>
+</body></html>
+`);
+count++;
 
 console.log(`dist/ gebouwd: ${count} bestanden`);
