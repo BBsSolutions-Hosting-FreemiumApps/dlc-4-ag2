@@ -731,8 +731,11 @@ body.nav-open .top{position:sticky;top:0;z-index:40}
 /* Ronde 64: uitgeklapt menu als dicht paneel.
    Bij scrollen met open menu scheen de pagina door de
    menuregels heen; nu eigen achtergrond, rand en schaduw. */
-body.nav-open .top{z-index:60}
-body.nav-open .nav{background:var(--bg);
+body.nav-open .top{position:sticky;top:0;z-index:60}
+body.nav-open .nav{position:absolute;top:calc(100% + 2px);
+ left:50%;transform:translateX(-50%);
+ width:min(640px,calc(100vw - 24px));z-index:60;
+ background:var(--bg);
  border:1px solid var(--line);border-top:0;
  border-radius:0 0 18px 18px;
  box-shadow:0 24px 48px rgba(0,0,0,.35);
