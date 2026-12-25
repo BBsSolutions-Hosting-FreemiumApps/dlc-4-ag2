@@ -1,5 +1,10 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — Fase 1 PR 1: actuele stage (S-01, S-02)
+- STATUS.md: actuele stage bovenaan, open rondes per stage 0-5.
+- CONTEXT.md wijst naar die kop.
+- Merge- en uploadstand staat in STATUS.md (Open rondes per stage).
+
 ## 25 dec 2026 — ronde 62: hero-zin weg
 - Mobiel/tablet geen datalabcoach.nl-zin in hero.
 - Niet gemerged, niet geupload naar Cloudflare.

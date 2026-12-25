@@ -1,6 +1,26 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 62 hero-zin weg
+Laatst bijgewerkt: 25 december 2026, Fase 1 audit-fixes
+
+## Actuele stage
+Actuele stage: 4 Audit — Fase 1 audit-fixes (S-01, S-02, S-03, S-05,
+S-06, S-07, S-09, S-12), zie
+`stages/04-audit/2026-12-24-fase1/00-besluitentabel.md`.
+
+## Open rondes per stage
+Elke open ronde staat hier met één stage (0-5) uit `CONTEXT.md`.
+Een nieuwe ronde krijgt eerst hier een regel, dan pas bouwen.
+
+| Ronde | Stand | Stage | Wacht op |
+|---|---|---|---|
+| Fase 1 audit-fixes | stacked PR's, niet gemerged | 4 Audit | Bens squash-merge per PR |
+| S-04, S-08 | CHECK | 4 Audit | Bens besluit |
+| 57-62 | gemerged (main 78458fd), niet live | 5 Live | Bens upload-go |
+
+Afgerond in stage 5: t/m ronde 56. Ronde 48 (114fe2d, #48) en
+ronde 49-56 (t/m 4a4b990, #55) staan op main en zijn live op
+dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
+4a4b990 (gemeten 25 dec 2026).
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004

@@ -1,6 +1,8 @@
 # CONTEXT.md — routing dlc-4-ag2
 
-Eén stage tegelijk. Actuele stage staat in `STATUS.md`.
+Eén stage tegelijk. Actuele stage staat bovenaan `STATUS.md`
+(kop "Actuele stage"); daaronder staat elke open ronde met
+zijn stage uit de tabel hieronder.
 Route: statisch op Cloudflare Pages (Direct Upload), content.json
 als enige bron, content.en.json als Engelse variant.
 WordPress/Payload zijn hier alleen onderwerp van de coaching,
