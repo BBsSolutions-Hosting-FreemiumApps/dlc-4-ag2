@@ -1,5 +1,11 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — Fase 1 PR 2: overdracht (S-03, S-12)
+- STATUS/CHANGELOG: merge- en uploadstand per ronde gelijk aan main
+  en live, ronde 44 en 47 gemarkeerd, Stand en open punten bijgewerkt.
+- README begint bij AGENTS.md; README en SPEC met actuele EN-stand.
+- Merge- en uploadstand staat in STATUS.md (Open rondes per stage).
+
 ## 25 dec 2026 — Fase 1 PR 1: actuele stage (S-01, S-02)
 - STATUS.md: actuele stage bovenaan, open rondes per stage 0-5.
 - CONTEXT.md wijst naar die kop.
@@ -7,219 +13,224 @@
 
 ## 25 dec 2026 — ronde 62: hero-zin weg
 - Mobiel/tablet geen datalabcoach.nl-zin in hero.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 78458fd), niet live; wacht op Bens upload-go.
 
 ## 25 dec 2026 — ronde 61: mobiel header
 - Hamburger in beeld, 5 kleuren boven header.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 78458fd), niet live; wacht op Bens upload-go.
 
 ## 25 dec 2026 — ronde 60: +/- kleiner
 - Kleur links van +/-, deploy in batches.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 318f0c7), niet live; wacht op Bens upload-go.
 
 ## 25 dec 2026 — ronde 59: menu blijft open
 - Scroll-aanraking sluit menu niet.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 3872495), niet live; wacht op Bens upload-go.
 
 ## 25 dec 2026 — ronde 58: mobiel/tablet
 - Footer onderaan, taal in menu, switches links.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 7f6f844), niet live; wacht op Bens upload-go.
 
 ## 25 dec 2026 — ronde 57: switches, menu, pagina's
 - Footer-switches, uitklapbare subs, 90 statische pagina's + sitemap.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main faee3e8), niet live; wacht op Bens upload-go.
 
 ## 25 dec 2026 — ronde 56: logo, vlag, palet
 - Logo groter, ++V++++, vlag groter, palet-submenu's.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 4a4b990), live.
 
 ## 25 dec 2026 — ronde 55: JSON-LD
 - Gestructureerde data Organization/Person/Service/FAQ.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main c8db5d6), live.
 
 ## 25 dec 2026 — ronde 54: logo, palet, robots
 - Logo groter, kleurpalet zichtbaar, robots.txt erbij.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main db9bcfb), live.
 
 ## 25 dec 2026 — ronde 53: menu strepen
 - Enkele streep boven 01 en boven/onder Home.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main b7e6a9f), live.
 
 ## 25 dec 2026 — ronde 52: DE/FR/ES versies
 - Duitse, Franse en Spaanse versie in de taalswitch.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main b7e6a9f), live.
 
 ## 25 dec 2026 — ronde 51: meer-uitleg gelijk
 - MEER UITLEG staat onderaan op gelijke hoogte.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main dcfdc93), live.
 
 ## 25 dec 2026 — ronde 50: tekstband klik + snelheid
 - Woorden in tekstband weer aanklikbaar, balk langzamer.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main a8436b3), live.
 
 ## 25 dec 2026 — ronde 49: menu groter gecentreerd
 - Subpagina's 02 onder 01 en 05 onder 04 in menu.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main ebd7eb6), live.
 
 ## 24 dec 2026 — ronde 48: header alle formaten
 - Mobiele headerlook op tablet en desktop.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 114fe2d), live.
+
+## 24 dec 2026 — ronde 47: deploy-script gzip
+- deploy-pages.mjs gzipt assets tegen E2BIG; geen sitebestand.
+- Stand 25 dec 2026: squash-gemerged (main bb7c5f4).
 
 ## 24 dec 2026 — ronde 46: tekstgrootte-knop
 - Site-breed -/+ met 5 standen, onthouden in browser.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main fd33fec), live.
 
 ## 24 dec 2026 — ronde 45: witruimte Assistent
 - Tool-sectie sluit direct aan onder voorbeeldkaarten.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main af74c82), live.
 
-## 24 dec 2026 — live op Cloudflare
+## 24 dec 2026 — ronde 44: live op Cloudflare
+- Alleen docs (PR #44, main 29242e7).
 - Stand ronde 43 geupload naar dlc-4-ag2.bbss.pro op Bens go.
 
 ## 24 dec 2026 — ronde 43: EN afmaken
 - Volledige Engelse versie, incl. formulier en knoppen.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 6d0000f), live.
 
 ## 24 dec 2026 — ronde 42: nette punten Devin-audit
 - llms, favicon, dode code, contrast, mobiele header.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 0de74d9), live.
 
 ## 24 dec 2026 — ronde 41: brekende punten Devin-audit
 - Tablet-overflow, footer, tekstband, Lessen, logo-href.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 54e517d), live.
 
 ## 24 dec 2026 — ronde 40: tekstband zelf scrollen/swipen
 - Handmatig horizontaal bewegen, daarna soepel verder.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 2cf11d8), live.
 
 ## 24 dec 2026 — ronde 39: tekstband alfabetisch
 - Woorden in de tekstband op alfabetische volgorde.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main b6cd8f1), live.
 
 ## 24 dec 2026 — ronde 38: mobiele header 3 kolommen
 - <=768px: thema links, logo+hamburger midden, taal rechts.
 - Desktop/tablet ongewijzigd.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main cb5df92), live.
 
 ## 24 dec 2026 — ronde 37: tekstband halve snelheid na klik
 - Na klik in tekstband: marquee op playbackRate 0,5.
 - Home weer normale snelheid, geen verspringen.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 5043653), live.
 
 ## 24 dec 2026 — ronde 36: logo-klik op scrollpositie
 - Scrollcheck op scrollTop in plaats van kop-zichtbaarheid.
 - Gescrold: logo scrolt terug naar boven, zelfde pagina.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main b761f80), live.
 
 ## 24 dec 2026 — ronde 35: korte pagina's scrollbaar tot footer
 - Elke pagina minimaal schermhoogte + 150px.
 - Footer bovenin verborgen, zichtbaar na scrollen.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 6440591), live.
 
 ## 24 dec 2026 — ronde 34: licht overal + home midden
 - Thema Licht: pagina's 01-06 ook licht.
 - Home-tekst verticaal gecentreerd.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main a5a3c88), live.
 
 ## 24 dec 2026 — ronde 33: tarief-intro nieuwe regel
 - Tweede zin van tarief-intro op nieuwe regel.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 5d9ce61), live.
 
 ## 24 dec 2026 — ronde 32: voetnoot + menunummers
 - Tarief-voetnoot echt volle breedte gecentreerd.
 - Menunummers 02 Jargon en 03 Assistent hersteld.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main bb755b9), live.
 
 ## 24 dec 2026 — ronde 31: lessen hover-rand
 - Lessen-blokken oranje rand bij hover zoals andere pagina's.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 7f1a6e6), live.
 
 ## 24 dec 2026 — ronde 30: labels aanpak tarief weg
 - Labels 04 Aanpak en 05 Tarief bovenin verwijderd.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 01e1d96), live.
 
 ## 24 dec 2026 — ronde 29: footer bij scrollen
 - Footer pas zichtbaar bij scrollen, header verkleint sticky.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main adaa212), live.
 
 ## 24 dec 2026 — ronde 28: tarief voetnoot gecentreerd
 - Voetnoot onder tariefblokken over hele breedte gecentreerd.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 31ac85c), live.
 
 ## 24 dec 2026 — ronde 27: aanpak zoals tarief
 - Aanpak: titel gecentreerd, 4 blokken op rij zoals Tarief.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 081a4af), live.
 
 ## 24 dec 2026 — ronde 26: regelruimte kop
 - Meer witruimte tussen de regels van de tweede kopzin.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 3ac1ed2), live.
 
 ## 24 dec 2026 — ronde 25: tarief titel gecentreerd
 - Titel op Tarief over hele breedte gecentreerd.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main d5da3ab), live.
 
 ## 24 dec 2026 — ronde 24: menu 02 Jargon, 03 Assistent
 - Jargon en Assistent wisselen van plek in het menu.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 7400192), live.
 
 ## 24 dec 2026 — ronde 23: contact formulier halverwege
 - Formulier start halverwege het scherm, minder witruimte.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main da54d5e), live.
 
 ## 24 dec 2026 — ronde 22: termenindex alfabetisch
 - Alle termen in de index staan op alfabetische volgorde.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main f8c3691), live.
 
 ## 24 dec 2026 — ronde 21: assistent bovenaan + Lessen
 - Geen grote witruimte meer boven de assistenttekst.
 - 01 Leer wordt 01 Lessen.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main b7046b7), live.
 
 ## 24 dec 2026 — ronde 20: Zelf verder
 - Stap 4 heet nu 'Zelf verder' in plaats van 'Zelf door'.
 - Alleen content.json, route ongewijzigd.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main e06423f), live.
 
 ## 24 dec 2026 — ronde 19: menu Leer + Jargon
 - 01 Werk wordt Leer (Learn), 03 Mensentaal wordt Jargon.
 - Routes ongewijzigd.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 7d08b47), live.
 
 ## 24 dec 2026 — ronde 18: assistent 90vh
 - Alleen Assistent: linkerkant 90vh met alle tekst in een
   scherm, voorbeeldblokken rechts in 2 kolommen.
 - Alleen index.html.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 4d4aee2), live.
 
 ## 24 dec 2026 — ronde 17: witruimte kop
 - Meer witruimte tussen de twee zinnen in de paginakop,
   onder meer onder 'slaapt.' op Assistent.
 - Alleen index.html.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 370e23a), live.
 
 ## 24 dec 2026 — ronde 16: tarief 4 naast elkaar
 - De 4 tariefblokken staan op desktop/laptop naast elkaar
   over de volle breedte onder de kop.
 - Alleen index.html.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 0b6ba6a), live.
 
 ## 24 dec 2026 — ronde 15: assistent-gereedschappen rechts
 - Label, gereedschappen en note op Assistent rechts onder de
   voorbeeldblokken, niet meer door de sticky kop heen.
 - 01 Werk, 04 Aanpak en 05 Tarief ongemoeid.
 - Alleen index.html.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 81913ab), live.
 
 ## 24 dec 2026 — ronde 14: termenindex rechts onder blokken
 - Termenindex op Mensentaal loopt niet meer door de sticky
   kop heen; staat rechts onder de blokken (desktop).
 - Alleen index.html.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main ca7b613), live.
 
 ## 24 dec 2026 — ronde 13: mensentaal zonder onderstreping
 - Witte tekst in de 6 mensentaal-blokken niet meer onderstreept.
 - Alleen index.html.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 2c64e75), live.
 
 ## 24 dec 2026 — ronde 12: logo-gedrag + hamburgermenu
 - Logo contextgevoelig: Home bovenaan naar Contact, voorbij
@@ -228,21 +239,21 @@
   die dag). Bezoeken geteld per kalenderdag met sessievlag.
 - Mobiel hamburgermenu met Home als vaste link onderin.
 - Alleen index.html.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 8e2dfd9), live.
 
 ## 24 dec 2026 — ronde 11: gereedschappen aanklikbaar
 - De 4 gereedschappen op Assistent zijn blokken die als geheel
   naar hun toolpagina linken; links in de tekst en naar de
   officiele website blijven los aanklikbaar.
 - Alleen index.html.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main bdec3db), live.
 
 ## 24 dec 2026 — ronde 10: mensentaal-begrippen als blokken
 - De 6 uitgelichte begrippen op Mensentaal zijn nu hele-blok
   links met zichtbare rand, kop, uitleg en "Meer uitleg ->",
   zoals de blokken op de andere pagina's, ook op mobiel.
 - Alleen index.html; termenindex ongemoeid.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 5656864), live.
 
 ## 24 dec 2026 — ronde 9: tariefblokken aanklikbaar
 - De 4 tariefblokken linken nu als geheel naar eigen
@@ -250,7 +261,7 @@
   teruglink en intake-knop; prijzen ongewijzigd incl. btw.
 - detailIntro/detailBlocks toegevoegd aan pricingTiers in
   content.json en content.en.json; lege EN-highlights gevuld.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main ec9a03f), live.
 
 ## 24 dec 2026 — ronde 8: aanpak-stappen aanklikbaar
 - De 4 stappen op Aanpak linken nu als geheel naar eigen
@@ -259,7 +270,7 @@
   mobiel, tablet en desktop.
 - slug/detailIntro/detailBlocks toegevoegd aan processSteps in
   content.json en content.en.json.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 638ca6a), live.
 
 ## 24 dec 2026 — ronde 7: assistent-voorbeeldblokken aanklikbaar
 - De 4 blokken op Assistent linken nu als geheel naar eigen
@@ -268,7 +279,7 @@
   detailpagina-opzet.
 - slug/detailIntro/detailBlocks toegevoegd aan assistantExamples
   in content.json en content.en.json.
-- Niet gemerged, niet geupload naar Cloudflare.
+- Stand 25 dec 2026: squash-gemerged (main 6b25de6), live.
 
 ## 24 dec 2026 — ronde 6: blokkenraster zoals Mensentaal-top
 - Werk (6), Assistent (4 voorbeelden), Aanpak (4 genummerde
@@ -279,8 +290,7 @@
 - Assistent-tools als aparte groep eronder met logo, links en
   contactknop. Geen opvulblokken, geen inhoud geschrapt,
   Mensentaal en Contact ongemoeid.
-- Alleen CSS in index.html; niet gemerged, niet geupload naar
-  Cloudflare.
+- Alleen CSS in index.html. Stand 25 dec 2026: squash-gemerged (main dee2837), live.
 
 ## 24 dec 2026 — ronde 5: band-stijl zoals Mensentaal voor 01/02/04/05
 - Werk, Assistent, Aanpak en Tarief in dezelfde band-vlak opzet
@@ -291,7 +301,7 @@
   bandvlak in alle 5 thema's minimaal 4,5:1 halen (Licht 6,11:1).
 - Assistent en Aanpak schalen niet meer via fitView; alle
   hoofdpagina's scrollen normaal op leesbare grootte.
-- Alleen index.html; niet geupload naar Cloudflare.
+- Alleen index.html. Stand 25 dec 2026: squash-gemerged (main 0d0c07d), live.
 
 ## 24 dec 2026 — ronde 4: indexcontrast en contact/tarief zonder schaling
 - Omschrijvingen en label in de mensentaal-index gebruiken
@@ -300,8 +310,7 @@
 - fitView schaalt contact en tarief niet meer: geen horizontale
   overflow op tablet/desktop (was scrollWidth 1.033/1.704px) en
   tarief-intro blijft op normale grootte (was 10,46px geschaald).
-- Alleen index.html; inhoud ongewijzigd, niet geupload naar
-  Cloudflare.
+- Alleen index.html; inhoud ongewijzigd. Stand 25 dec 2026: squash-gemerged (main a641c5d), live.
 
 ## 24 dec 2026 — ronde 3: mobiel mensentaal, lange pagina's, contrast
 - Termenindex op Mensentaal loopt over de volle gridbreedte
@@ -314,8 +323,7 @@
 - Grijs thema: muted en band-muted donkerder (#1B1916), intro- en
   kaarttekst op Werk van 3,88:1 naar 4,69:1; veldplaceholders
   expliciet op muted met volle dekking (was 1,23:1 in Grijs).
-- Alleen index.html; inhoud en tekst ongewijzigd. Niet geupload
-  naar Cloudflare, dat wacht op Bens go na zijn Chrome-check.
+- Alleen index.html; inhoud en tekst ongewijzigd. Stand 25 dec 2026: squash-gemerged (main edfaf29), live.
 
 ## 23 dec 2026 — fase 0, inhoud als enige bron
 - Originele HTML omgebouwd: alle copy komt nu uit de aangeleverde JSON
@@ -516,7 +524,7 @@
   met ArrowDown/ArrowUp/Home/End/Escape en focus terug op de knop.
 - llms.txt-links relatief (./llms.txt) voor subpaths.
 - EN-code behouden; EN afmaken is de volgende ronde.
-- Nog niet geupload naar de preview; dat gebeurt pas na Bens go.
+- Stand 25 dec 2026: squash-gemerged (main 91589e9), live.
 
 ## 24 dec 2026 — Ronde 2: Nederlandse hero past in beeld
 - Ben zag op de GitHub Pages-preview dat de Engelse hero netjes
@@ -528,4 +536,4 @@
   hoogtebewust (kopgrootte maximaal 11,5vh, compactere zijtekst,
   knoppen, rijafstand en padding). Zo tonen NL en EN allebei
   compleet boven tekstband en footer.
-- Nog niet geupload naar Cloudflare; upload alleen op Bens go.
+- Stand 25 dec 2026: squash-gemerged (main 57adcac), live.

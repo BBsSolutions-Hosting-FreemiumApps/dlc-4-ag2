@@ -36,9 +36,14 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
   EN daarna afmaken. Extra meegenomen op Bens aanwijzing:
   mobiel geen fitView, taal-/themamenu-bug, llms.txt relatief,
   contrast en toetsenbord in de menu's.
-- Ronde 1 staat klaar in een branch/PR voor Bens squash-merge.
-  Nog niets geupload naar de preview; upload alleen op Bens go,
-  daarna live controleren (desktop, tablet, mobiel, thema's).
+- Stand 25 dec 2026: main op ronde 62 (78458fd). Live op
+  dlc-4-ag2.bbss.pro t/m ronde 56: index.html byte-identiek aan
+  4a4b990; content.json, content.en/de.json en llms.txt gelijk
+  aan main. pagina/ en sitemap.xml (ronde 57) staan nog niet live.
+- Fase 1-audit (24 dec, tegen 114fe2d): rapporten en besluiten in
+  `stages/04-audit/2026-12-24-fase1/`; fixes zie Actuele stage.
+- Upload alleen op Bens go, daarna live controleren (desktop,
+  tablet, mobiel, thema's).
 
 ## Wat ronde 1 doet
 - [x] Docs van dlc2-identiteit naar dlc-4-ag2 herschreven
@@ -72,7 +77,7 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
       goedkeuring; mergen voortaan altijd squash, nooit normaal
 - [x] Ronde 2 hero NL squash-gemerged (main 57adcac), live op
       GitHub Pages desktop gecontroleerd pass; Cloudflare-upload
-      wacht nog op Bens aparte go
+      gedaan bij livegang 24 dec 2026
 - [x] Ronde 3 squash-gemerged (main edfaf29)
 - [x] Ronde 4 squash-gemerged (main a641c5d)
 - [x] Ronde 5 squash-gemerged (main 0d0c07d)
@@ -117,14 +122,23 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
 - [x] Ronde 43 squash-gemerged (main 6d0000f)
 - [x] Upload Cloudflare 24 dec 2026 op Bens go (deployment 715127d8), live byte-identiek gecontroleerd
 - [x] Ronde 45 squash-gemerged (main af74c82) en geupload
-- [x] Ronde 46+47 squash-gemerged en geupload
-- [ ] Ronde 48: header alle formaten; PR, Ben akkoord
-- [ ] EN afmaken: services, glossary, assistantExamples,
-      assistantTools, stackGroups, freeVsPaid en stackTools in
-      content.en.json zijn nog Nederlands; formulierlabels en
-      knop "Persoonlijke assistent" hardcoded Nederlands
+- [x] Ronde 44 alleen docs livegang (main 29242e7)
+- [x] Ronde 46 squash-gemerged (main fd33fec) en geupload
+- [x] Ronde 47 alleen deploy-script gzip (main bb7c5f4)
+- [x] Ronde 48 squash-gemerged (main 114fe2d), live
+- [x] Ronde 49-56 squash-gemerged (t/m main 4a4b990), live
+- [ ] Ronde 57-62 squash-gemerged (t/m main 78458fd), niet live;
+      wacht op Bens upload-go (stage 5)
+- [x] EN afgemaakt in ronde 43 (main 6d0000f)
+- [ ] EN-restpunten (S-07): 4 stackTools-namen in content.en.json
+      en Nederlandse UI-teksten in EN-modus van index.html
+      (aria-labels, thema's, formulier, "Persoonlijke assistent");
+      fix volgt in Fase 1 PR 4
 - [ ] Repo is publiek en GitHub Pages beweegt mee met main;
       privé maken / Pages uitzetten is Bens instellingskeuze
+      (S-04, CHECK voor Ben)
+- [ ] llms.txt wijst naar datalabcoach.nl; domein is Bens besluit
+      (S-08, CHECK voor Ben)
 - [x] Werk-contrast in Grijs gemeten (3,88:1) en in ronde 3
       verhoogd via donkerder muted; placeholders idem
 - [ ] Achterstand op hoofdbron per ronde opnieuw controleren;
@@ -148,8 +162,7 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
   grootte, alle breedtes); ereader muted/band-muted #1B1916
   (4,69:1 op bg, 5,92:1 op band); placeholders expliciet muted
   met opacity 1.
-- Nog niet geupload naar Cloudflare; eerst Bens Chrome-check na
-  merge, upload alleen op zijn aparte go.
+- Stand 25 dec 2026: squash-gemerged (main edfaf29), live.
 
 ## Ronde 4 — twee restpunten (24 dec 2026)
 - Mensentaal-index omschrijvingen + label in Licht 2,55:1
@@ -161,7 +174,7 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
   schaalde naar 10,46px. Contact en tarief schalen nu ook nooit
   meer: normaal scrollen. Alleen assistent, aanpak en detail-
   pagina's houden de korte-pagina-fit.
-- Niet geupload naar Cloudflare; wacht op Bens go na Chrome-check.
+- Stand 25 dec 2026: squash-gemerged (main a641c5d), live.
 
 ## Ronde 5 — band-stijl voor 01/02/04/05 (24 dec 2026)
 - Werk, Assistent, Aanpak en Tarief krijgen dezelfde band-vlak
@@ -178,8 +191,7 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
   aanpak erbij); alleen detailpagina's houden de korte-fit.
   Normaal scrollen op leesbare grootte, geen hover-translate
   op Werk (overflow-risico).
-- Niet geupload naar Cloudflare; wacht op Bens go na Chrome-check
-  op 375x667, 820x1180 en 1440x900 (scrollWidth <= clientWidth).
+- Stand 25 dec 2026: squash-gemerged (main 0d0c07d), live.
 
 ## Ronde 6 — blokkenraster zoals Mensentaal-top (24 dec 2026)
 - Werk (6 diensten), Assistent (4 voorbeelden), Aanpak (4 stappen,
@@ -193,8 +205,7 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
   met logo, links en contactknop in de note. Echt aantal items,
   geen opvulblokken of extra index, niets geschrapt. Mensentaal
   en Contact ongemoeid, kleuren/achtergrond ronde 5 behouden.
-- Alleen CSS in index.html. Niet gemerged of geupload; wacht op
-  Bens akkoord en Chrome-check 1440x900/820x1180/375x667.
+- Alleen CSS in index.html. Stand 25 dec 2026: squash-gemerged (main dee2837), live.
 
 ## Ronde 7 — assistentblokken aanklikbaar (24 dec 2026)
 - De 4 voorbeeldblokken op Assistent zijn nu hele-blok links
@@ -209,7 +220,7 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
   assistantExamples in content.json en content.en.json (EN nog
   Nederlands, zoals de voorbeelden al waren; EN afmaken blijft
   aparte ronde). llms.txt opnieuw genereren geeft geen verschil.
-- Niet gemerged of geupload; wacht op Bens akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 6b25de6), live.
 
 ## Ronde 8 — aanpak-stappen aanklikbaar (24 dec 2026)
 - De 4 stappen op Aanpak zijn hele-blok links (nummer, badge,
@@ -221,7 +232,7 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
 - slug/detailIntro/detailBlocks aan processSteps in content.json
   (NL) en content.en.json (EN, stappen waren al vertaald).
   llms.txt opnieuw genereren geeft geen verschil.
-- Niet gemerged of geupload; wacht op Bens akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 638ca6a), live.
 
 ## Ronde 9 — tariefblokken aanklikbaar (24 dec 2026)
 - De 4 tariefblokken zijn hele-blok links (naam, format, tekst,
@@ -234,7 +245,7 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
 - detailIntro/detailBlocks aan pricingTiers in beide JSON's
   (NL+EN); lege EN-highlights meteen gevuld met vertaling.
   llms.txt opnieuw genereren geeft geen verschil.
-- Niet gemerged of geupload; wacht op Bens akkoord.
+- Stand 25 dec 2026: squash-gemerged (main ec9a03f), live.
 
 ## Ronde 10 — mensentaal-begrippen als blokken (24 dec 2026)
 - De 6 uitgelichte begrippen bovenaan Mensentaal zijn nu echte
@@ -244,7 +255,7 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
   uitleg en "Meer uitleg ->", hover in band-accent.
 - Alleen index.html (render + CSS), geen contentwijziging.
   Termenindex onderaan ongemoeid.
-- Niet gemerged of geupload; wacht op Bens akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 5656864), live.
 
 ## Ronde 11 — gereedschappen aanklikbaar (24 dec 2026)
 - De 4 gereedschappen op Assistent (n8n, Composio, Make.com,
@@ -254,7 +265,7 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
 - Links in de tekst (workflows, server, ...) en "Officiele
   website" blijven los aanklikbaar via position+z-index boven
   de stretched link. Alleen index.html.
-- Niet gemerged of geupload; wacht op Bens akkoord.
+- Stand 25 dec 2026: squash-gemerged (main bdec3db), live.
 
 ## Ronde 12 — logo-gedrag + hamburgermenu (24 dec 2026)
 - Bezoeklogica: localStorage dlc-visit {date YYYY-MM-DD,
@@ -269,14 +280,14 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
 - Mobiel (<=720px): hamburgermenu i.p.v. horizontale navrij,
   Home als vaste laatste link onderin; sluiten via link,
   buitenklik of Escape. Desktop ongewijzigd.
-- Alleen index.html. Niet gemerged of geupload; wacht op akkoord.
+- Alleen index.html. Stand 25 dec 2026: squash-gemerged (main 8e2dfd9), live.
 
 ## Ronde 13 — mensentaal zonder onderstreping (24 dec 2026)
 - Bens screenshot: alle tekst in de 6 mensentaal-blokken was
   onderstreept omdat het hele blok een link is en de algemene
   termlink-stijl doorwerkte. Nu text-decoration:none op a.term
   en kinderen; hover/rand/Meer uitleg-kleur ongewijzigd.
-- Alleen index.html. Niet gemerged of geupload; wacht op akkoord.
+- Alleen index.html. Stand 25 dec 2026: squash-gemerged (main 2c64e75), live.
 
 ## Ronde 14 — termenindex rechts (24 dec 2026)
 - Bens screenshot (Firefox desktop): termenindex liep volle
@@ -284,7 +295,7 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
 - Desktop >980px: label + index in rechterkolom (5/-1) onder
   de 6 blokken, index 3 kolommen. Tablet/mobiel ongewijzigd
   volle breedte (kop daar niet sticky).
-- Alleen index.html. Niet gemerged of geupload; wacht op akkoord.
+- Alleen index.html. Stand 25 dec 2026: squash-gemerged (main ca7b613), live.
 
 ## Ronde 15 — assistent rechts (24 dec 2026)
 - Bens screenshots EN: 02 Assistent en 03 Mensentaal liepen
@@ -292,7 +303,7 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
 - Zelfde oorzaak als ronde 14: label + gereedschappen + note
   volle breedte onder sticky kop. Desktop >980px nu rechter-
   kolom 5/-1 onder de voorbeeldblokken. Tablet/mobiel gelijk.
-- Alleen index.html. Niet gemerged of geupload; wacht op akkoord.
+- Alleen index.html. Stand 25 dec 2026: squash-gemerged (main 81913ab), live.
 
 ## Ronde 16 — tarief 4 naast elkaar (24 dec 2026)
 - Ben: op elke desktop/laptop de 4 tariefblokken naast elkaar
@@ -300,13 +311,13 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
 - Desktop >980px: fare volle breedte, 4 kolommen; kop erboven
   niet sticky (anders overlap eerste blok). Note volle breedte.
   Tablet 2, mobiel 1 ongewijzigd. Prijzen exact ongewijzigd.
-- Alleen index.html. Niet gemerged of geupload; wacht op akkoord.
+- Alleen index.html. Stand 25 dec 2026: squash-gemerged (main 0b6ba6a), live.
 
 ## Ronde 17 — witruimte kop (24 dec 2026)
 - Ben: onder 'slaapt.' meer witruimte naar 'Jij blijft de baas.'
 - Tweede zin (em) in sectiekoppen als blok met margin-top .22em,
   alle pagina's gelijk. Alleen index.html.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 370e23a), live.
 
 ## Ronde 18 — assistent 90vh (24 dec 2026)
 - Ben: alleen deze pagina; linkerkant op elke desktop 90vh,
@@ -315,69 +326,69 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
 - Kop hoogte min(90vh, scherm min header/band), verticaal
   gecentreerd, kopgrootte hoogtebewust, intro compacter.
   Voorbeeldblokken 2 kolommen. Tablet/mobiel ongewijzigd.
-- Alleen index.html. Niet gemerged of geupload; wacht op akkoord.
+- Alleen index.html. Stand 25 dec 2026: squash-gemerged (main 4d4aee2), live.
 
 ## Ronde 19 — menu hernoemen (24 dec 2026)
 - Ben: 01 Werk wordt Leer (EN Learn), 03 Mensentaal wordt
   Jargon (ook EN). Routes/hrefs ongewijzigd (#werk, #mensentaal).
 - Nav + eyebrows in beide JSON's, termlabel in index.html.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 7d08b47), live.
 
 ## Ronde 20 — Zelf verder (24 dec 2026)
 - Ben: 'Zelf door' op 2 plekken vervangen door 'Zelf verder'
   (aanpak-blok + stapkop, zelfde titelveld). Slug/route
   #stap-zelf-door ongewijzigd.
-- Alleen content.json. Niet gemerged of geupload; wacht op akkoord.
+- Alleen content.json. Stand 25 dec 2026: squash-gemerged (main e06423f), live.
 
 ## Ronde 21 — assistent bovenaan + Lessen (24 dec 2026)
 - Ben: niet zoveel witruimte boven de assistenttekst;
   01 Leer wordt 01 Lessen (EN Lessons).
 - Kop bovenaan uitgelijnd i.p.v. verticaal gecentreerd,
   label/intro links. 90vh en 2 kolommen behouden.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main b7046b7), live.
 
 ## Ronde 22 — termenindex alfabetisch (24 dec 2026)
 - Ben: termen onder Domein/Hosting/Server op alfabetische
   volgorde. Index sorteert nu op termnaam (NL); de 6
   uitgelichte blokken bovenaan ongewijzigd.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main f8c3691), live.
 
 ## Ronde 23 — contact formulier halverwege (24 dec 2026)
 - Ben: formulier mag halverwege het scherm starten, nu
   teveel witruimte links ervan.
 - Desktop: tekst links 5 kolommen, feiten+formulier vanaf
   kolom 6 (midden) tot rechts. Tablet/mobiel ongewijzigd.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main da54d5e), live.
 
 ## Ronde 24 — menu omgewisseld (24 dec 2026)
 - Ben: 02 Assistent wordt 03, 03 Jargon wordt 02.
 - Menuvolgorde en paginalabels omgewisseld, links gelijk.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 7400192), live.
 
 ## Ronde 25 — tarief titel gecentreerd (24 dec 2026)
 - Ben: op 05 de titel/hero over hele breedte gecentreerd
   in plaats van links uitgelijnd.
 - Label, kop en intro gecentreerd; blokken ongewijzigd.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main d5da3ab), live.
 
 ## Ronde 26 — regelruimte kop (24 dec 2026)
 - Ben: tussen 'In volgorde' en 'van pijn.' iets meer
   witruimte. Regelafstand tweede kopzin ruimer (1.12),
   gelijk op alle sectiekoppen.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 3ac1ed2), live.
 
 ## Ronde 27 — aanpak zoals tarief (24 dec 2026)
 - Ben: pagina 4 op dezelfde manier met blokken en hero
   als pagina 5.
 - Titel gecentreerd over hele breedte, 4 stappen op
   desktop naast elkaar over volle breedte.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 081a4af), live.
 
 ## Ronde 28 — tarief voetnoot gecentreerd (24 dec 2026)
 - Ben: 'Twijfel je? Begin met de gratis intake...' net
   zoals hero-tekst over hele breedte en gecentreerd.
 - Voetnoot onder tariefblokken volle breedte gecentreerd.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 31ac85c), live.
 
 ## Ronde 29 — footer bij scrollen (24 dec 2026)
 - Ben: footer niet zichtbaar in begin/hero, pas als je
@@ -385,31 +396,31 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
 - Footer verborgen bovenin, schuift in zodra #app
   scrollt; header 62 naar 46px, logo kleiner.
 - Tekstband blijft altijd zichtbaar.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main adaa212), live.
 
 ## Ronde 30 — labels aanpak tarief weg (24 dec 2026)
 - Ben: '04 — Aanpak' en '05 — Tarief' bovenin weg,
   neemt te veel ruimte in.
 - Alleen die twee labels verborgen, rest ongewijzigd.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 01e1d96), live.
 
 ## Ronde 31 — lessen hover-rand (24 dec 2026)
 - Ben: bij pagina 1 moeten blokken ook oranje randje
   krijgen als je erover zweeft, zoals andere pagina's.
 - Werk/Lessen-blokken hover/focus oranje rand + kop.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 7f1a6e6), live.
 
 ## Ronde 32 — voetnoot + menunummers (24 dec 2026)
 - Ben terecht: tarief-voetnoot stond nog smal links.
   Oorzaak: p in eerste gridkolom van de note.
 - p nu grid-column 1/-1 volle breedte gecentreerd.
 - Menunummers: 02 Jargon, 03 Assistent (codes omgewisseld).
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main bb755b9), live.
 
 ## Ronde 33 — tarief-intro nieuwe regel (24 dec 2026)
 - Ben: tweede zin intro op nieuwe regel, geen letterlijke br.
 - Intro NL+EN met regeleinde, pre-line, breder (92ch).
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 5d9ce61), live.
 
 ## Ronde 34 — licht overal + home midden (24 dec 2026)
 - Ben: bij Licht moeten 01 t/m 06 ook licht zijn,
@@ -417,14 +428,14 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
   donkere tekst, contrast >=4,75:1.
 - Home-tekst links verticaal in het midden,
   evenveel witruimte boven als onder, zoals Engels.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main a5a3c88), live.
 
 ## Ronde 35 — korte pagina's scrollbaar (24 dec 2026)
 - Ben: pagina's zonder scroll toch scrollbaar maken,
   zodat scrollen bij de zichtbare footer uitkomt;
   bovenin blijft footer verborgen.
 - Elke view minimaal schermhoogte + 150px.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 6440591), live.
 
 ## Ronde 36 — logo-klik op scrollpositie (24 dec 2026)
 - Ben: kop-zichtbaarheid werkt niet bij sticky kop
@@ -436,7 +447,7 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
   vanaf 2e bezoek->Contact, dagreset).
 - href/aria-label dynamisch; hamburger, rasters,
   inhoud en routes ongemoeid.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main b761f80), live.
 
 ## Ronde 37 — tekstband rustiger na klik (24 dec 2026)
 - Ben: na klik op link in tekstband blijft band
@@ -446,7 +457,7 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
   (geen duration-wissel, dus geen sprong).
 - Reduced-motion blijft stilstaan; links, positie,
   logo en layouts ongemoeid.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 5043653), live.
 
 ## Ronde 38 — mobiele header 3 kolommen (24 dec 2026)
 - Ben: <=768px links thema, midden logo+hamburger
@@ -455,18 +466,18 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
   scherm, Home onderin mobiel menu.
 - Getest 375x667 + desktop/tablet in Chromium:
   18 checks pass, screenshots gemaakt.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main cb5df92), live.
 
 ## Ronde 39 — tekstband alfabetisch (24 dec 2026)
 - Marquee-woorden sorteren op label (nl) bij render.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main b6cd8f1), live.
 
 ## Ronde 40 — tekstband zelf bewegen (24 dec 2026)
 - JS-offset i.p.v. CSS-animatie; swipe/sleep/wheel.
 - Pauze tijdens beweging, verder vanaf positie.
 - Sleep >6px onderdrukt klik; geen scrollbar/overflow.
 - Getest Chromium desktop+mobiel: 18 checks pass.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 2cf11d8), live.
 
 ## Ronde 41 — brekende punten Devin-audit (24 dec 2026)
 - fitView uit op detailpagina's, tablet-header krimpt.
@@ -474,21 +485,22 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
 - Tekstband pointer-capture, Lessen heel klikbaar,
   logo-href in scrollstand = huidige route.
 - Getest Chromium: 24 checks pass.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 54e517d), live.
 
 ## Ronde 42 — nette punten Devin-audit (24 dec 2026)
 - llms Zelf verder uit content.json, favicon inline.
 - Dode code weg, accentcontrast Licht 5,22 Grijs 4,57.
 - Mobiele header krimpt 62 naar 54px bij scrollen.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 0de74d9), live.
 
 ## Ronde 43 — EN afmaken (24 dec 2026)
 - Alle secties content.en.json Engels; UI-teksten
   taalafhankelijk in index.html.
 - Getest Chromium desktop+mobiel: 34 checks pass.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 6d0000f), live.
 
-## Livegang Cloudflare (24 dec 2026)
+## Ronde 44 — livegang Cloudflare (24 dec 2026)
+- Alleen docs (PR #44, main 29242e7).
 - Op Bens go geupload naar dlc-4-ag2.bbss.pro.
 - index/content/content.en/llms live byte-identiek.
 - noindex blijft; datalabcoach.nl ongemoeid.
@@ -497,48 +509,52 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
 - Kop beslaat alle rijen desktop, rechterkolom doorlopend.
 - Gap kaarten-subkopje 421/480 naar 32px; Mensentaal 84 naar 32px.
 - Getest NL+EN 4 viewports: 16 checks pass.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main af74c82), live.
 
 ## Ronde 46 — tekstgrootte-knop (24 dec 2026)
 - -/+ met 5 standen 0/+1/+2+/+3++/++IV++ (88-125%).
 - Standaard +2+, localStorage, aria-labels NL/EN.
 - Header desktop/tablet, mobiel pil rechtsonder.
 - Getest 3 viewports incl ++IV++ overflow: pass.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main fd33fec), live.
+
+## Ronde 47 — deploy-script gzip (24 dec 2026)
+- deploy-pages.mjs gzipt assets tegen E2BIG; geen sitebestand.
+- Stand 25 dec 2026: squash-gemerged (main bb7c5f4).
 
 ## Ronde 48 — header alle formaten (24 dec 2026)
 - 3 kolommen overal, nav alleen via hamburger, Home onderin.
 - Bovenaan logo+hamburger menu; gescrold logo Contact.
 - Getest 4 viewports: 48 checks pass.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 114fe2d), live.
 
 ## Ronde 49 — menu groter gecentreerd (25 dec 2026)
 - Menu breder, teksten gecentreerd en groter.
 - 02 Jargon sub onder 01, 05 Tarief sub onder 04.
 - Getest desktop+mobiel: pass.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main ebd7eb6), live.
 
 ## Ronde 50 — tekstband klik + snelheid (25 dec 2026)
 - Pointer-capture pas na sleep; klik op woord werkt weer.
 - Snelheid 145 naar 95px/s desktop, 132 naar 86 mobiel.
 - Getest klik + sleep desktop/mobiel: pass.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main a8436b3), live.
 
 ## Ronde 51 — meer-uitleg gelijk (25 dec 2026)
 - MEER UITLEG onderaan gelijk in alle kaarten.
 - Getest 5 pagina's desktop: go-bottoms per rij gelijk.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main dcfdc93), live.
 
 ## Ronde 52 — DE/FR/ES (25 dec 2026)
 - content.de/fr/es.json volledig vertaald, UI-teksten mee.
 - Taalswitch NL/EN/DE/FR/ES met vlaggen, onthouden.
 - Deploy neemt 3 nieuwe JSON's mee.
 - Getest 3 talen desktop: pass, prijzen exact.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main b7e6a9f), live.
 
 ## Ronde 53 — menu strepen (25 dec 2026)
 - 1 streep boven 01, 1 boven Home, 1 onder Home.
-- Mee in PR #52, niet gemerged of geupload.
+- Stand 25 dec 2026: squash-gemerged (main b7e6a9f), live.
 
 ## Ronde 54 — logo, palet, robots (25 dec 2026)
 - Logo header/footer helft groter.
@@ -547,13 +563,13 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
 - Grijs thema kaders donkerder/zichtbaar.
 - robots.txt exact Bens tekst, deploy neemt mee.
 - Getest 4 viewports: pass.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main db9bcfb), live.
 
 ## Ronde 55 — JSON-LD (25 dec 2026)
 - Schema.org Organization, Person, Service, FAQPage.
 - FAQ uit 6 mensentaal-begrippen, offers met prijzen.
 - Getest: parseert, geen JS-fouten.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main c8db5d6), live.
 
 ## Ronde 56 — logo, vlag, palet (25 dec 2026)
 - Logo header/footer nog 1,5x groter (68/90px).
@@ -561,7 +577,7 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
 - Vlag 33% groter, vullend in vierkant.
 - Palet: licht submenu onder grijs, ai onder donker.
 - Getest 4 viewports: pass.
-- Niet gemerged of geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 4a4b990), live.
 
 ## Ronde 57 — switches, menu, echte pagina's (25 dec 2026)
 - Tekstgrootte links van vlag; taal+vergroot ook in footer.
@@ -569,27 +585,27 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
 - Menu: 02/05 verborgen, pijl bij 01/04 klapt uit, rechts versprongen.
 - Header gescrold: alles boven de lijn.
 - 90 echte statische pagina's /pagina/<slug>/ + sitemap.xml.
-- Getest: pass. Niet gemerged/geupload; wacht op akkoord.
+- Getest: pass. Stand 25 dec 2026: squash-gemerged (main faee3e8), niet live; wacht op Bens upload-go.
 
 ## Ronde 58 — mobiel/tablet (25 dec 2026)
 - Footer pas zichtbaar helemaal onderaan (<=980px).
 - Taalswitch bovenin hamburgermenu, niet los in header.
 - +/- helemaal links, kleur knippert en klapt uit.
 - Getest 375/820/1440: pass.
-- Niet gemerged/geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 7f6f844), niet live; wacht op Bens upload-go.
 
 ## Ronde 59 — menu blijft open (25 dec 2026)
 - Scrollen sluit menu niet meer; menu scrollbaar in header.
-- Getest mobiel: open na scroll. Niet gemerged/geupload.
+- Getest mobiel: open na scroll. Stand 25 dec 2026: squash-gemerged (main 3872495), niet live; wacht op Bens upload-go.
 
 ## Ronde 60 — +/- kleiner, kleur links (25 dec 2026)
 - Mobiel/tablet +/- 78%, kleurswitch links ervan.
 - Deploy uploadt in batches (minder goedkeuringskaarten).
-- Niet gemerged/geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 318f0c7), niet live; wacht op Bens upload-go.
 
 ## Ronde 61 — mobiel header (25 dec 2026)
 - Hamburger weer in beeld, alle 5 kleuren boven header.
-- Getest 375px. Niet gemerged/geupload.
+- Getest 375px. Stand 25 dec 2026: squash-gemerged (main 78458fd), niet live; wacht op Bens upload-go.
 
 ## Ronde 62 — hero-zin weg mobiel/tablet (25 dec 2026)
-- Niet gemerged/geupload; wacht op akkoord.
+- Stand 25 dec 2026: squash-gemerged (main 78458fd), niet live; wacht op Bens upload-go.

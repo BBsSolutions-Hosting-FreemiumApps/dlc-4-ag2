@@ -4,14 +4,14 @@
   services (6), glossary (34), processSteps (4), pricingTiers (4),
   assistantExamples, assistantTools (4), stackGroups (6),
   freeVsPaid, stackTools (42).
-- `content.en.json` heeft dezelfde sleutels en aantallen en is de
-  Engelse variant. Stand 24 dec 2026: homePage, processSteps,
-  pricingTiers en siteSettings zijn vertaald; services, glossary,
-  assistantExamples, assistantTools, stackGroups, freeVsPaid en
-  stackTools zijn nog Nederlands. EN afmaken is een aparte ronde.
+- `content.en.json`, `content.de.json`, `content.fr.json` en
+  `content.es.json` hebben dezelfde sleutels en aantallen en zijn
+  de vertaalde varianten. EN is vertaald in ronde 43, DE/FR/ES in
+  ronde 52. Bekende EN-restpunten staan in STATUS.md (S-07).
 - `index.html` rendert alles uit de gekozen content (fetch), geen
-  copy hardcoded in secties. Bekende uitzondering: formulierlabels
-  staan nog hardcoded in het Nederlands in index.html.
+  copy hardcoded in secties. UI-teksten (formulier, knoppen,
+  aria-labels) staan per taal in index.html; bekende Nederlandse
+  restpunten in EN-modus staan in STATUS.md (S-07).
   Hash-routes, één scherm tegelijk. Passend schalen vanaf 768px
   (tablet/desktop); op mobiel (<768px) geen schaling maar normaal
   verticaal scrollen op leesbare tekstgrootte, zonder horizontale
@@ -28,6 +28,8 @@
 - Links naar llms.txt zijn relatief (`./llms.txt`), zodat een
   subpath zoals GitHub Pages /dlc-4-ag2/ ook werkt.
 - `llms.txt` wordt gegenereerd uit content.json, nooit handmatig.
+- `pagina/<slug>/` wordt gegenereerd uit content.json met
+  `generate-pages.py`, nooit handmatig.
 - noindex blijft aan tot Ben "openbaar" zegt.
 - Prijzen incl. btw zoals in content.json; niets verzinnen:
   Kickstart €27,50, Boost €135–265, Op afstand €19,50,
