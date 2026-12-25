@@ -728,6 +728,17 @@ body.nav-open .top{position:sticky;top:0;z-index:40}
  .palette__group{flex-direction:row;align-items:center;gap:10px}
  .palette__sub{margin-left:0}
 }
+/* Ronde 64: uitgeklapt menu als dicht paneel.
+   Bij scrollen met open menu scheen de pagina door de
+   menuregels heen; nu eigen achtergrond, rand en schaduw. */
+body.nav-open .top{z-index:60}
+body.nav-open .nav{background:var(--bg);
+ border:1px solid var(--line);border-top:0;
+ border-radius:0 0 18px 18px;
+ box-shadow:0 24px 48px rgba(0,0,0,.35);
+ padding:14px 28px 20px;margin-top:2px;
+ max-height:calc(100dvh - 110px);overflow-y:auto;
+ overscroll-behavior:contain}
 </style>
 <script type="application/ld+json">
 {
