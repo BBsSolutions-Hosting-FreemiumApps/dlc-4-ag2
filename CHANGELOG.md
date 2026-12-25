@@ -1,5 +1,10 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — Ronde 67: nummering menu en paginalabels logisch
+- Menuvolgorde bepaalt nummering: 01 Aanpak, 02 Lessen,
+  03 Jargon, 04 Assistent, 05 Tarief, 06 Contact.
+- Zelfde nummers in paginalabels (eyebrows), alle 5 talen.
+
 ## 25 dec 2026 — Ronde 66: menu-herindeling + oranje gloed in grijs thema
 - Menu: Aanpak met Lessen eronder, Jargon met Assistent
   eronder, Tarief met Contact eronder; subs altijd zichtbaar.

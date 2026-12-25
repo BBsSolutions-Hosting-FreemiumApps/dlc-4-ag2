@@ -8,22 +8,22 @@
     "copyright": "© 2026 datalabcoach.nl",
     "navigation": [
       {
-        "code": "04",
+        "code": "01",
         "label": "Aanpak",
         "href": "#aanpak"
       },
       {
-        "code": "01",
+        "code": "02",
         "label": "Lessen",
         "href": "#werk"
       },
       {
-        "code": "02",
+        "code": "03",
         "label": "Jargon",
         "href": "#mensentaal"
       },
       {
-        "code": "03",
+        "code": "04",
         "label": "Assistent",
         "href": "#assistent"
       },
@@ -175,17 +175,17 @@
       "trustNote": "Geen abonnement · online met scherm delen · altijd op jouw eigen project"
     },
     "werkSection": {
-      "eyebrow": "01 — Lessen",
+      "eyebrow": "02 — Lessen",
       "headline": "Zes dingen die je leert. In volgorde van pijn.",
       "intro": "Je hoeft ze niet alle zes te doen. We beginnen precies waar jouw project nu stilstaat."
     },
     "mensentaalSection": {
-      "eyebrow": "02 — Jargon",
+      "eyebrow": "03 — Jargon",
       "headline": "Dure woorden, gewone dingen.",
       "intro": "Geen dikke handleiding en geen jargon om indruk te maken. Zo leg ik elke term uit als we beginnen."
     },
     "aanpakSection": {
-      "eyebrow": "04 — Aanpak",
+      "eyebrow": "01 — Aanpak",
       "headline": "Vier stappen. Daarna kun je door zonder mij.",
       "intro": "Kort, praktisch en altijd live op jouw eigen project — nooit op een nepsite."
     },
@@ -221,7 +221,7 @@
       ]
     },
     "assistentSection": {
-      "eyebrow": "03 — Persoonlijke assistent",
+      "eyebrow": "04 — Persoonlijke assistent",
       "headline": "Een assistent die nooit slaapt. Jij blijft de baas.",
       "intro": "Geen kennis? Dan beginnen we bij één taak die elke week terugkomt en leg ik alles in gewone taal uit. Wel kennis? Dan bouwen we dieper, met koppelingen en controles op maat. In beide gevallen geldt: de assistent zet klaar, jij keurt goed en verstuurt.",
       "toolsTitle": "Vier gereedschappen, één keuze die bij jou past",

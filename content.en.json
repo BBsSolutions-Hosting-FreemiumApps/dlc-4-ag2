@@ -8,22 +8,22 @@
     "copyright": "© 2026 datalabcoach.nl",
     "navigation": [
       {
-        "code": "04",
+        "code": "01",
         "label": "Approach",
         "href": "#aanpak"
       },
       {
-        "code": "01",
+        "code": "02",
         "label": "Lessons",
         "href": "#werk"
       },
       {
-        "code": "02",
+        "code": "03",
         "label": "Jargon",
         "href": "#mensentaal"
       },
       {
-        "code": "03",
+        "code": "04",
         "label": "Assistant",
         "href": "#assistent"
       },
@@ -175,17 +175,17 @@
       "trustNote": "Online 1-on-1 via screen sharing · Fixed price agreed upfront · Incl. VAT"
     },
     "werkSection": {
-      "eyebrow": "01 · What you learn",
+      "eyebrow": "02 · What you learn",
       "headline": "Six building blocks. In order of pain.",
       "intro": "From domain and DNS to your own VPS, GitHub, Cloudflare, WordPress or headless Astro with Payload CMS. Click any block for a clear explanation."
     },
     "mensentaalSection": {
-      "eyebrow": "02 · Jargon",
+      "eyebrow": "03 · Jargon",
       "headline": "Expensive words. Simple things.",
       "intro": "DIY, DNS, VPS, CMS, CRM and headless explained without jargon. Click any term for the full story."
     },
     "aanpakSection": {
-      "eyebrow": "04 · Approach",
+      "eyebrow": "01 · Approach",
       "headline": "Four steps. Zero surprises.",
       "intro": "We work directly on your own project via screen sharing. You click and choose; I explain where and why."
     },
@@ -221,7 +221,7 @@
       ]
     },
     "assistentSection": {
-      "eyebrow": "03 · Personal assistant",
+      "eyebrow": "04 · Personal assistant",
       "headline": "An assistant that never sleeps. You stay in control.",
       "intro": "Automate recurring tasks without giving up control: capture inquiries, follow up on your calendar, prepare admin, or start your day with one summary.",
       "toolsTitle": "Tools we use for this",
