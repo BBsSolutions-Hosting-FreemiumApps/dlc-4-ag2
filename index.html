@@ -772,6 +772,21 @@ html[data-theme="ereader"] .btn:hover,
 html[data-theme="ereader"] .btn:active{
  border-color:#E8622E!important;
  box-shadow:0 0 0 2px rgba(232,98,46,.55),0 0 22px rgba(232,98,46,.45)!important}
+/* Ronde 68: vergrootglas boven +/-, subs ingeklapt met
+   uitklappijl die de subpagina noemt, pijl rechts voor
+   de cijfers van hoofditems. */
+body.nav-open .nav__row--sub{display:none}
+body.nav-open .nav__row--sub.show{display:flex}
+.nav__arrow{color:var(--accent);font-size:.9em}
+.nav__tog{width:auto;height:auto;border-radius:999px;
+ padding:3px 10px;display:inline-flex;gap:5px;align-items:center}
+.nav__tog-label{font:500 .68rem/1 var(--font-mono);
+ letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+@media (min-width:981px){
+ .fsize{flex-wrap:wrap;justify-content:center;row-gap:0;
+  border-radius:18px;padding-top:2px}
+ .fsize__icon{flex-basis:100%;justify-content:center;margin:0}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -1111,10 +1126,12 @@ document.title = S.seo.title;
 var md = document.querySelector('meta[name="description"]');
 if(md) md.setAttribute('content', S.seo.description);
 document.getElementById('brand').innerHTML = '<svg class="logo1" role="img" aria-label="datalabcoach logo"><use href="#logo-badge"/></svg>';
-document.getElementById('nav').innerHTML = S.navigation.map(function(n){
-var sub=(n.href==='#werk'||n.href==='#assistent'||n.href==='#contact')?' class="nav__sub"':'';
-var tog='';
-return '<span class="nav__row'+(sub?' nav__row--sub':'')+'"><a'+sub+' href="'+esc(n.href)+'"><span class="n">'+esc(n.code)+'</span>'+esc(n.label)+'</a>'+tog+'</span>';
+document.getElementById('nav').innerHTML = S.navigation.map(function(n,i){
+var sub=(n.href==='#werk'||n.href==='#assistent'||n.href==='#contact');
+var next=S.navigation[i+1];
+var tog=(!sub&&next)?'<button type="button" class="nav__tog" aria-expanded="false" aria-label="'+esc(next.label)+' tonen"><span class="nav__tog-label">'+esc(next.label)+'</span><span aria-hidden="true">▾</span></button>':'';
+var arrow=sub?'':'<span class="nav__arrow" aria-hidden="true">▸</span>';
+return '<span class="nav__row'+(sub?' nav__row--sub':'')+'">'+arrow+'<a'+(sub?' class="nav__sub"':'')+' href="'+esc(n.href)+'"><span class="n">'+esc(n.code)+'</span>'+esc(n.label)+'</a>'+tog+'</span>';
 }).join('') + '<a class="nav__home" href="#top">Home</a>';
 document.getElementById('footBrand').innerHTML = '<svg class="logo1" role="img" aria-label="datalabcoach logo"><use href="#logo-badge"/></svg>';
 document.getElementById('copyright').textContent = S.copyright;

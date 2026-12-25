@@ -13,27 +13,27 @@
         "href": "#aanpak"
       },
       {
-        "code": "02",
+        "code": "01.1",
         "label": "Lessons",
         "href": "#werk"
       },
       {
-        "code": "03",
+        "code": "02",
         "label": "Jargon",
         "href": "#mensentaal"
       },
       {
-        "code": "04",
+        "code": "02.1",
         "label": "Assistant",
         "href": "#assistent"
       },
       {
-        "code": "05",
+        "code": "03",
         "label": "Pricing",
         "href": "#tarief"
       },
       {
-        "code": "06",
+        "code": "03.1",
         "label": "Contact",
         "href": "#contact"
       }
@@ -175,12 +175,12 @@
       "trustNote": "Online 1-on-1 via screen sharing · Fixed price agreed upfront · Incl. VAT"
     },
     "werkSection": {
-      "eyebrow": "02 · What you learn",
+      "eyebrow": "01.1 · What you learn",
       "headline": "Six building blocks. In order of pain.",
       "intro": "From domain and DNS to your own VPS, GitHub, Cloudflare, WordPress or headless Astro with Payload CMS. Click any block for a clear explanation."
     },
     "mensentaalSection": {
-      "eyebrow": "03 · Jargon",
+      "eyebrow": "02 · Jargon",
       "headline": "Expensive words. Simple things.",
       "intro": "DIY, DNS, VPS, CMS, CRM and headless explained without jargon. Click any term for the full story."
     },
@@ -190,13 +190,13 @@
       "intro": "We work directly on your own project via screen sharing. You click and choose; I explain where and why."
     },
     "tariefSection": {
-      "eyebrow": "05 · Pricing",
+      "eyebrow": "03 · Pricing",
       "headline": "Clarity first. Then one fixed price.",
       "intro": "Every project starts with a free 20-minute intake.\nAfterwards we agree on one fixed amount upfront — no hourly meter, no automatic renewal.",
       "footnote": "All prices include 21% VAT. Exact amount agreed upfront after the free intake."
     },
     "contactSection": {
-      "eyebrow": "06 · Contact",
+      "eyebrow": "03.1 · Contact",
       "headline": "Tell me in two sentences. Where are you stuck?",
       "intro": "Send a short message or plan a free 20-minute intake. You get a reply within 1 business day.",
       "personalNote": "1-on-1 online coaching by BENjamin Smit (BenBuilds Solutions).",
@@ -221,7 +221,7 @@
       ]
     },
     "assistentSection": {
-      "eyebrow": "04 · Personal assistant",
+      "eyebrow": "02.1 · Personal assistant",
       "headline": "An assistant that never sleeps. You stay in control.",
       "intro": "Automate recurring tasks without giving up control: capture inquiries, follow up on your calendar, prepare admin, or start your day with one summary.",
       "toolsTitle": "Tools we use for this",

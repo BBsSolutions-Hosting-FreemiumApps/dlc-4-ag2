@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 25 december 2026, ronde 67 nummering
+Laatst bijgewerkt: 25 december 2026, ronde 68 menu/loep
 
 ## Actuele stage
 Actuele stage: 4 Audit — Fase 1 audit-fixes (S-01, S-02, S-03, S-05,
@@ -23,7 +23,8 @@ Een nieuwe ronde krijgt eerst hier een regel, dan pas bouwen.
 | Ronde 64 menu-paneel | PR #71 gemerged (main 37ae83b), productie getest | 5 Live | - |
 | Ronde 65 header/menu | PR #72 gemerged (main b1b7746), productie getest | 5 Live | - |
 | Ronde 66 menu/gloed | PR #73 gemerged (main 2f32bd8), productie getest | 5 Live | - |
-| Ronde 67 nummering | branch fix/menu-nummering-logisch, preview controle | 5 Live | Bens merge-go |
+| Ronde 67 nummering | PR #74 gemerged (main 2a1aabe), productie getest | 5 Live | - |
+| Ronde 68 menu/loep | branch fix/loep-boven-subs-ingeklapt, preview controle | 5 Live | Bens merge-go |
 
 Afgerond in stage 5: t/m ronde 62 plus Fase 1, PR #66 en PR #67
 (docs Git-workflow), live

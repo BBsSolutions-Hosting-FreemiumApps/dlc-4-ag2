@@ -13,27 +13,27 @@
         "href": "#aanpak"
       },
       {
-        "code": "02",
+        "code": "01.1",
         "label": "Lektionen",
         "href": "#werk"
       },
       {
-        "code": "03",
+        "code": "02",
         "label": "Jargon",
         "href": "#mensentaal"
       },
       {
-        "code": "04",
+        "code": "02.1",
         "label": "Assistent",
         "href": "#assistent"
       },
       {
-        "code": "05",
+        "code": "03",
         "label": "Preise",
         "href": "#tarief"
       },
       {
-        "code": "06",
+        "code": "03.1",
         "label": "Kontakt",
         "href": "#contact"
       }
@@ -175,12 +175,12 @@
       "trustNote": "Online 1 zu 1 per Bildschirmfreigabe · Festpreis vorher vereinbart · Inkl. MwSt."
     },
     "werkSection": {
-      "eyebrow": "02 · Was du lernst",
+      "eyebrow": "01.1 · Was du lernst",
       "headline": "Sechs Bausteine. In der Reihenfolge, in der es wehtut.",
       "intro": "Von Domain und DNS bis zu deinem eigenen VPS, GitHub, Cloudflare, WordPress oder Headless Astro mit Payload CMS. Klick auf einen Baustein für eine klare Erklärung."
     },
     "mensentaalSection": {
-      "eyebrow": "03 · Jargon",
+      "eyebrow": "02 · Jargon",
       "headline": "Teure Wörter. Einfache Dinge.",
       "intro": "DIY, DNS, VPS, CMS, CRM und Headless, erklärt ohne Fachchinesisch. Klick auf einen Begriff für die ganze Geschichte."
     },
@@ -190,13 +190,13 @@
       "intro": "Wir arbeiten per Bildschirmfreigabe direkt an deinem eigenen Projekt. Du klickst und entscheidest; ich erkläre dir, wo und warum."
     },
     "tariefSection": {
-      "eyebrow": "05 · Preise",
+      "eyebrow": "03 · Preise",
       "headline": "Erst Klarheit. Dann ein Festpreis.",
       "intro": "Jedes Projekt beginnt mit einem kostenlosen 20-minütigen Erstgespräch.\nDanach vereinbaren wir vorher einen festen Betrag — kein Stundenzähler, keine automatische Verlängerung.",
       "footnote": "Alle Preise verstehen sich inklusive 21 % MwSt. Den genauen Betrag vereinbaren wir vorher, nach dem kostenlosen Erstgespräch."
     },
     "contactSection": {
-      "eyebrow": "06 · Kontakt",
+      "eyebrow": "03.1 · Kontakt",
       "headline": "Sag es mir in zwei Sätzen. Wo hängst du fest?",
       "intro": "Schick mir eine kurze Nachricht oder plane ein kostenloses 20-minütiges Erstgespräch. Du bekommst innerhalb von 1 Werktag eine Antwort.",
       "personalNote": "1-zu-1-Online-Coaching von BENjamin Smit van BenBuilds Solutions.",
@@ -221,7 +221,7 @@
       ]
     },
     "assistentSection": {
-      "eyebrow": "04 · Persönlicher Assistent",
+      "eyebrow": "02.1 · Persönlicher Assistent",
       "headline": "Ein Assistent, der nie schläft. Du behältst die Kontrolle.",
       "intro": "Automatisiere wiederkehrende Aufgaben, ohne die Kontrolle abzugeben: Anfragen erfassen, deinen Kalender im Blick behalten, die Verwaltung vorbereiten oder mit einer Zusammenfassung in den Tag starten.",
       "toolsTitle": "Tools, die wir dafür nutzen",

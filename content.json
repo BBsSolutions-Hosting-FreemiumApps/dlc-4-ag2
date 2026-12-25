@@ -13,27 +13,27 @@
         "href": "#aanpak"
       },
       {
-        "code": "02",
+        "code": "01.1",
         "label": "Lessen",
         "href": "#werk"
       },
       {
-        "code": "03",
+        "code": "02",
         "label": "Jargon",
         "href": "#mensentaal"
       },
       {
-        "code": "04",
+        "code": "02.1",
         "label": "Assistent",
         "href": "#assistent"
       },
       {
-        "code": "05",
+        "code": "03",
         "label": "Tarief",
         "href": "#tarief"
       },
       {
-        "code": "06",
+        "code": "03.1",
         "label": "Contact",
         "href": "#contact"
       }
@@ -175,12 +175,12 @@
       "trustNote": "Geen abonnement · online met scherm delen · altijd op jouw eigen project"
     },
     "werkSection": {
-      "eyebrow": "02 — Lessen",
+      "eyebrow": "01.1 — Lessen",
       "headline": "Zes dingen die je leert. In volgorde van pijn.",
       "intro": "Je hoeft ze niet alle zes te doen. We beginnen precies waar jouw project nu stilstaat."
     },
     "mensentaalSection": {
-      "eyebrow": "03 — Jargon",
+      "eyebrow": "02 — Jargon",
       "headline": "Dure woorden, gewone dingen.",
       "intro": "Geen dikke handleiding en geen jargon om indruk te maken. Zo leg ik elke term uit als we beginnen."
     },
@@ -190,13 +190,13 @@
       "intro": "Kort, praktisch en altijd live op jouw eigen project — nooit op een nepsite."
     },
     "tariefSection": {
-      "eyebrow": "05 — Tarief",
+      "eyebrow": "03 — Tarief",
       "headline": "Eerst helderheid, dan één vast bedrag.",
       "intro": "Geen verborgen uren en geen stilzwijgende verlengingen.\nWe kiezen samen de vorm die past — en spreken vooraf precies af wat het kost.",
       "footnote": "Twijfel je? Begin met de gratis intake van twintig minuten. Daarna weet je direct waar je aan toe bent — zonder druk."
     },
     "contactSection": {
-      "eyebrow": "06 — Contact",
+      "eyebrow": "03.1 — Contact",
       "headline": "Vertel in twee zinnen waar je vastloopt.",
       "intro": "Eén bericht is genoeg. Je krijgt antwoord van mij persoonlijk, niet van een chatbot of salespijplijn. Zet er kort in wat je wilt bouwen en wat je nu al hebt.",
       "personalNote": "Je hebt rechtstreeks contact met BENjamin Smit van BenBuilds Solutions, bouwer en coach achter datalabcoach.nl.",
@@ -221,7 +221,7 @@
       ]
     },
     "assistentSection": {
-      "eyebrow": "04 — Persoonlijke assistent",
+      "eyebrow": "02.1 — Persoonlijke assistent",
       "headline": "Een assistent die nooit slaapt. Jij blijft de baas.",
       "intro": "Geen kennis? Dan beginnen we bij één taak die elke week terugkomt en leg ik alles in gewone taal uit. Wel kennis? Dan bouwen we dieper, met koppelingen en controles op maat. In beide gevallen geldt: de assistent zet klaar, jij keurt goed en verstuurt.",
       "toolsTitle": "Vier gereedschappen, één keuze die bij jou past",
