@@ -673,6 +673,21 @@ border-radius:50%;width:30px;height:30px;cursor:pointer;font-size:15px}
 .foot__langs button{background:none;border:1px solid var(--band-line);
 color:inherit;padding:4px 7px;cursor:pointer;font:inherit}
 @media (max-width:768px){.fsize{position:static}}
+/* Ronde 58: mobiel/tablet footer pas onderaan, taal in menu,
+   +/- en kleur links uitklapbaar knipperend. */
+@media (max-width:980px){
+ .foot{display:none;visibility:hidden;opacity:0;max-height:0}
+ body.dlc-bottom .foot{display:block;visibility:visible;opacity:1;max-height:220px}
+ #ddLang{display:none}
+ .top__in{grid-template-columns:auto 1fr auto}
+ .ctrls{order:-1;justify-self:start}
+ .palette{animation:palBlink 1.1s ease-in-out 6}
+ .nav__langs{display:flex;gap:8px;justify-content:center;padding:10px 0}
+ .nav__langs button{background:none;border:1px solid var(--line);
+  color:inherit;padding:6px 10px;cursor:pointer;font:inherit}
+}
+@keyframes palBlink{50%{filter:brightness(1.5)}}
+@media (min-width:981px){.nav__langs{display:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -1725,6 +1740,25 @@ document.addEventListener('click',function(e){
  if(l){var b=document.querySelector('#ddLang [data-lang="'+l.dataset.lang2+'"]');
   if(b)b.click();}
 });
+</script>
+
+<script>
+/* Ronde 58: footer onderaan + taal bovenin menu */
+(function(){
+ var app=document.getElementById('app');
+ function chk(){var rest=app.scrollHeight-app.scrollTop-app.clientHeight;
+  var on=document.body.classList.contains('dlc-bottom');
+  document.body.classList.toggle('dlc-bottom',on?rest<220:rest<60);}
+ app.addEventListener('scroll',chk,{passive:true}); chk();
+ setInterval(chk,600);
+ var nav=document.getElementById('nav');
+ var langs=document.createElement('span'); langs.className='nav__langs';
+ langs.innerHTML=['nl','en','de','fr','es'].map(function(l){
+  return '<button type="button" data-lang2="'+l+'">'+l.toUpperCase()+'</button>';}).join('');
+ function add(){if(!nav.querySelector('.nav__langs')&&nav.children.length)
+  nav.prepend(langs);}
+ new MutationObserver(add).observe(nav,{childList:true}); add();
+})();
 </script>
 </body>
 </html>
