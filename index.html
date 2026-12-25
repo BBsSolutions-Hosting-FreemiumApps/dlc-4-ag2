@@ -1543,6 +1543,18 @@ ev.preventDefault(); dlcToggleNav(dlcBrand); dlcUpdateLogo();
 });
 var dlcScrollTick=false;
 var dlcNavScrollY=null;
+/* Ronde 67-fix: muiswiel/touch met open menu sluit het menu,
+   zodat scrollen altijd werkt (geen scroll-lock). */
+['wheel','touchmove'].forEach(function(ev){
+window.addEventListener(ev,function(){
+ if(document.body.classList.contains('nav-open')){
+  document.body.classList.remove('nav-open'); dlcNavScrollY=null;
+  var bb=document.getElementById('burger');
+  if(bb){ bb.setAttribute('aria-expanded','false');
+   bb.setAttribute('aria-label',(window.dlcUI||{}).menuOpen||'Menu openen'); }
+ }
+},{passive:true});
+});
 dlcApp.addEventListener('scroll',function(){
 /* Ronde 65: uitgeklapt menu verdwijnt zodra je scrolt. */
 if(document.body.classList.contains('nav-open')){
