@@ -1,5 +1,14 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — Docs: S-04 als geaccepteerde uitzondering vastgelegd
+- Bens besluit optie c: repo blijft publiek, GitHub Pages blijft
+  aan en publiceert main inclusief interne docs. Vastgelegd in
+  STATUS.md, AGENTS.md en _config/regels-bbss.md als bekende,
+  geaccepteerde uitzondering op de dist/-regel; Cloudflare
+  dlc-4-ag2-git blijft productie/preview met 404 op interne
+  bestanden. S-04 niet langer open CHECK. Alleen docs, geen
+  code/deploy/domeinen/instellingen gewijzigd. Niet gemerged.
+
 ## 25 dec 2026 — Docs: Cloudflare Pages Git-workflow overal gelijk
 - AGENTS.md, STATUS.md, README.md, CONTEXT.md, _config/regels-bbss.md,
   _config/procedure.md en stages/03+05 gelijktrokken met de nieuwe
