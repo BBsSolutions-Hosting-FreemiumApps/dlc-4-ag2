@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 25 december 2026, Fase 1 audit-fixes
+Laatst bijgewerkt: 25 december 2026, Cloudflare Pages Git-workflow
 
 ## Actuele stage
 Actuele stage: 4 Audit — Fase 1 audit-fixes (S-01, S-02, S-03, S-05,
@@ -13,22 +13,32 @@ Een nieuwe ronde krijgt eerst hier een regel, dan pas bouwen.
 
 | Ronde | Stand | Stage | Wacht op |
 |---|---|---|---|
-| Fase 1 audit-fixes | gemerged (PR #61/#62/#64/#65, main d592482), niet geüpload | 4 Audit | Bens upload-go |
+| Fase 1 audit-fixes | gemerged (PR #61/#62/#64/#65), live via dlc-4-ag2-git | 4 Audit | S-04/S-08 besluit |
 | S-04, S-08 | CHECK | 4 Audit | Bens besluit |
-| 57-62 | gemerged (main 78458fd), niet live | 5 Live | Bens upload-go |
-| Cloudflare Git-deploy dlc-4-ag2-git | PR open, niet gemerged | 5 Live | Bens merge-go |
+| 57-62 | gemerged, live via dlc-4-ag2-git | 5 Live | — |
+| Cloudflare Git-deploy dlc-4-ag2-git | gemerged (PR #66, main d517ce7), productie getest | 5 Live | — |
+| Docs Git-workflow gelijktrekken | branch docs/git-pages-workflow, niet gemerged | 5 Live | Bens merge-go |
 
-Afgerond in stage 5: t/m ronde 56. Ronde 48 (114fe2d, #48) en
-ronde 49-56 (t/m 4a4b990, #55) staan op main en zijn live op
-dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
-4a4b990 (gemeten 25 dec 2026).
+Afgerond in stage 5: t/m ronde 62 plus Fase 1 en PR #66, live
+via het Git-gekoppelde Pages-project `dlc-4-ag2-git`
+(dlc-4-ag2-git.pages.dev, productie-deployment 6c8eba65 op main
+d517ce7, getest 25 dec 2026). Het oude Direct Upload-project
+`dlc-4-ag2` (dlc-4-ag2.bbss.pro) toont nog de stand t/m PR #55
+(4a4b990) en wordt niet meer aangeraakt. Historische vermeldingen
+hieronder als "niet live / wacht op upload-go" slaan op die oude
+Direct Upload-route en zijn achterhaald door de Git-workflow.
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
   (datalabcoach.nl, noindex). Deze repo is de Antigravity-variant
-  met preview op dlc-4-ag2.bbss.pro (Cloudflare Pages Direct
-  Upload, geen GitHub-koppeling, noindex). `dlc2` is een aparte
-  ICM-testworkspace; Bens datalab.bbss.pro blijft ongemoeid.
+  met Git-gekoppeld Cloudflare Pages-project `dlc-4-ag2-git`:
+  branch/PR = automatische preview, merge naar `main` =
+  automatische productie-deploy (dlc-4-ag2-git.pages.dev,
+  noindex). Alleen publieke bestanden in `dist/` via
+  `scripts/build-dist.mjs`; interne bestanden geven 404. Oude
+  Direct Upload-project `dlc-4-ag2` en domeinen niet aanraken.
+  `dlc2` is een aparte ICM-testworkspace; Bens datalab.bbss.pro
+  blijft ongemoeid.
 - Audit 24 dec tegen 004 (main dcf4b2d): content.json en llms.txt
   byte-identiek (6 diensten, 34 termen, 42 tools, 4 tarieven,
   prijzen €27,50 / €135–265 / €19,50 / €250–400 incl. btw).
@@ -37,14 +47,16 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
   EN daarna afmaken. Extra meegenomen op Bens aanwijzing:
   mobiel geen fitView, taal-/themamenu-bug, llms.txt relatief,
   contrast en toetsenbord in de menu's.
-- Stand 25 dec 2026: main op ronde 62 (78458fd). Live op
-  dlc-4-ag2.bbss.pro t/m ronde 56: index.html byte-identiek aan
-  4a4b990; content.json, content.en/de.json en llms.txt gelijk
-  aan main. pagina/ en sitemap.xml (ronde 57) staan nog niet live.
+- Stand 25 dec 2026: main op d517ce7 (PR #66). Live via
+  dlc-4-ag2-git.pages.dev: actuele main inclusief pagina/ en
+  sitemap.xml, getest (home, pagina-routes, EN-switch, 404 op
+  STATUS.md/AGENTS.md/stages//deploy-pages.mjs). Alleen het oude
+  dlc-4-ag2.bbss.pro loopt achter (t/m ronde 56) en blijft zo.
 - Fase 1-audit (24 dec, tegen 114fe2d): rapporten en besluiten in
   `stages/04-audit/2026-12-24-fase1/`; fixes zie Actuele stage.
-- Upload alleen op Bens go, daarna live controleren (desktop,
-  tablet, mobiel, thema's).
+- Nooit direct naar `main`: branch + PR, preview controleren
+  vóór merge, mergen (squash-only) alleen op Bens go, daarna
+  productie controleren (desktop, tablet, mobiel, thema's).
 
 ## Wat ronde 1 doet
 - [x] Docs van dlc2-identiteit naar dlc-4-ag2 herschreven
