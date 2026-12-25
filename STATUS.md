@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 57 switches/menu/paginas
+Laatst bijgewerkt: 24 december 2026, ronde 58 mobiel/tablet
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -550,3 +550,10 @@ Laatst bijgewerkt: 24 december 2026, ronde 57 switches/menu/paginas
 - Header gescrold: alles boven de lijn.
 - 90 echte statische pagina's /pagina/<slug>/ + sitemap.xml.
 - Getest: pass. Niet gemerged/geupload; wacht op akkoord.
+
+## Ronde 58 — mobiel/tablet (25 dec 2026)
+- Footer pas zichtbaar helemaal onderaan (<=980px).
+- Taalswitch bovenin hamburgermenu, niet los in header.
+- +/- helemaal links, kleur knippert en klapt uit.
+- Getest 375/820/1440: pass.
+- Niet gemerged/geupload; wacht op akkoord.

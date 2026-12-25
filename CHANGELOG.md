@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — ronde 58: mobiel/tablet
+- Footer onderaan, taal in menu, switches links.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 25 dec 2026 — ronde 57: switches, menu, pagina's
 - Footer-switches, uitklapbare subs, 90 statische pagina's + sitemap.
 - Niet gemerged, niet geupload naar Cloudflare.
