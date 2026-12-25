@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 61 mobiel header
+Laatst bijgewerkt: 24 december 2026, ronde 62 hero-zin weg
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -570,3 +570,6 @@ Laatst bijgewerkt: 24 december 2026, ronde 61 mobiel header
 ## Ronde 61 — mobiel header (25 dec 2026)
 - Hamburger weer in beeld, alle 5 kleuren boven header.
 - Getest 375px. Niet gemerged/geupload.
+
+## Ronde 62 — hero-zin weg mobiel/tablet (25 dec 2026)
+- Niet gemerged/geupload; wacht op akkoord.
