@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — ronde 57: switches, menu, pagina's
+- Footer-switches, uitklapbare subs, 90 statische pagina's + sitemap.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 25 dec 2026 — ronde 56: logo, vlag, palet
 - Logo groter, ++V++++, vlag groter, palet-submenu's.
 - Niet gemerged, niet geupload naar Cloudflare.

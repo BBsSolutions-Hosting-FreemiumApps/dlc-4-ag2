@@ -9,3 +9,5 @@ Allow: /
 
 User-agent: PerplexityBot
 Allow: /
+
+Sitemap: https://datalabcoach.nl/sitemap.xml
