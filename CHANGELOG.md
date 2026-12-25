@@ -1,5 +1,11 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — Ronde 64: menu als dicht paneel
+- Uitgeklapt hamburgermenu heeft nu een eigen dichte
+  achtergrond met rand en schaduw. Bij scrollen met open
+  menu scheen de pagina door de menuregels heen (screenshot
+  Ben); dat is nu weg. Menu blijft open tijdens scrollen.
+
 ## 25 dec 2026 — Tekstgrootte-label ++V+++
 - Grootste tekstgrootte-stand heet nu ++V+++ (was ++V++++),
   zelfde 140%. Alleen het label verandert.
