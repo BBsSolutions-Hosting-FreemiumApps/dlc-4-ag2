@@ -697,6 +697,20 @@ body.nav-open .top{position:sticky;top:0;z-index:40}
  .palette{order:1}
  .fsize{order:2;transform:scale(.78);transform-origin:left center}
 }
+/* Ronde 61: mobiel kleuren alle 5 boven header, hamburger in beeld. */
+@media (max-width:768px){
+ .top__in{display:grid;grid-template-columns:1fr auto;
+  grid-template-areas:"pal pal" "ctrl brand";row-gap:2px}
+ .ctrls{grid-area:ctrl}
+ .brandwrap{grid-area:brand;justify-self:end}
+ .palette{position:absolute;top:2px;left:50%;transform:translateX(-50%)}
+ .palette__sub{display:inline-flex!important}
+ .palette__group{flex-direction:row}
+ .top{padding-top:34px}
+ .brandwrap .logo1{height:44px;width:100px}
+}
+/* Ronde 62: hero-zin datalabcoach.nl weg op mobiel/tablet. */
+@media (max-width:980px){.hero__kicker{display:none}}
 </style>
 <script type="application/ld+json">
 {

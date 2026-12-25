@@ -1,5 +1,13 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — ronde 62: hero-zin weg
+- Mobiel/tablet geen datalabcoach.nl-zin in hero.
+- Niet gemerged, niet geupload naar Cloudflare.
+
+## 25 dec 2026 — ronde 61: mobiel header
+- Hamburger in beeld, 5 kleuren boven header.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 25 dec 2026 — ronde 60: +/- kleiner
 - Kleur links van +/-, deploy in batches.
 - Niet gemerged, niet geupload naar Cloudflare.
