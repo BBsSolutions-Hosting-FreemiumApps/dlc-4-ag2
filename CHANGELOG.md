@@ -1,5 +1,16 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — Docs: Cloudflare Pages Git-workflow overal gelijk
+- AGENTS.md, STATUS.md, README.md, CONTEXT.md, _config/regels-bbss.md,
+  _config/procedure.md en stages/03+05 gelijktrokken met de nieuwe
+  workflow: branch/PR = automatische preview, merge naar main =
+  automatische productie-deploy van dlc-4-ag2-git, alleen publieke
+  bestanden in dist/ via scripts/build-dist.mjs, interne bestanden
+  geven 404, nooit direct naar main, preview controleren vóór merge.
+- deploy-pages.mjs en het oude Direct Upload-project dlc-4-ag2 als
+  legacy gemarkeerd: niet uitvoeren, niet aanraken. Alleen docs,
+  geen code/deploy/domeinen gewijzigd. Niet gemerged.
+
 ## 25 dec 2026 — Cloudflare Git-deploy voorbereid (dlc-4-ag2-git)
 - scripts/build-dist.mjs bouwt dist/ met alleen publieke bestanden
   (allowlist gelijk aan deploy-pages.mjs): index.html, content*.json,

@@ -7,9 +7,15 @@ Regels, varianten en deploy-afspraken staan alleen in `AGENTS.md`.
 AI-assistent te bouwen en te beheren. Doe het zelf, ik zit ernaast.
 
 ## Rol van deze repo
-`dlc-4-ag2` is de Antigravity-variant van datalabcoach, met preview
-op dlc-4-ag2.bbss.pro. Hoofdbron/live, `dlc2` en de regels: zie
-`AGENTS.md`. Actuele stage en open rondes: zie `STATUS.md`.
+`dlc-4-ag2` is de Antigravity-variant van datalabcoach.
+Cloudflare Pages-project `dlc-4-ag2-git` is Git-gekoppeld aan deze
+repo: branch/PR = automatische preview, merge naar `main` =
+automatische productie-deploy op dlc-4-ag2-git.pages.dev.
+Wijzigingen altijd via branch + PR, nooit direct naar `main`;
+preview controleren vóór merge. Het oude Direct Upload-project
+`dlc-4-ag2` (dlc-4-ag2.bbss.pro) en domeinen niet aanraken.
+Hoofdbron/live, `dlc2` en de regels: zie `AGENTS.md`. Actuele
+stage en open rondes: zie `STATUS.md`.
 
 ## Bestanden
 - `AGENTS.md` / `CONTEXT.md` — ICM laag 0 en routing
@@ -27,5 +33,7 @@ op dlc-4-ag2.bbss.pro. Hoofdbron/live, `dlc2` en de regels: zie
   `robots.txt` erbij
 - `llms.txt` — gegenereerd uit content.json met `generate-llms.py`
 - `stages/` — contract per stap, `STATUS.md` is het overdrachtspunt
-- `deploy-pages.mjs` — alleen na Bens expliciete go:
-  `DEPLOY_GO=ja node deploy-pages.mjs`
+- `scripts/build-dist.mjs` — bouwt `dist/` met alleen publieke
+  bestanden; interne bestanden (STATUS.md, AGENTS.md, stages/,
+  deploy-pages.mjs) blijven erbuiten en geven 404
+- `deploy-pages.mjs` — legacy Direct Upload, niet uitvoeren

@@ -3,8 +3,11 @@
 Eén stage tegelijk. Actuele stage staat bovenaan `STATUS.md`
 (kop "Actuele stage"); daaronder staat elke open ronde met
 zijn stage uit de tabel hieronder.
-Route: statisch op Cloudflare Pages (Direct Upload), content.json
-als enige bron, content.en.json als Engelse variant.
+Route: statisch op Cloudflare Pages via Git-koppeling (project
+`dlc-4-ag2-git`): branch/PR = automatische preview, merge naar
+`main` = automatische productie-deploy, alleen publieke bestanden
+in `dist/` via `scripts/build-dist.mjs`. content.json als enige
+bron, content.en.json als Engelse variant.
 WordPress/Payload zijn hier alleen onderwerp van de coaching,
 niet de bouwroute van deze site.
 
@@ -18,6 +21,9 @@ niet de bouwroute van deze site.
 | 5 Live | `stages/05-live/` | Ben geeft go | live gecontroleerd |
 
 Hoofdbron voor live blijft `datalabcoach` (variant 004).
-dlc-4-ag2 is de Antigravity-variant met eigen preview op
-dlc-4-ag2.bbss.pro. Niet parallel bouwen met de hoofdbron-chat,
-één bouwer tegelijk, uploaden alleen op Bens go.
+dlc-4-ag2 is de Antigravity-variant met Git-gekoppeld
+Pages-project `dlc-4-ag2-git` (productie dlc-4-ag2-git.pages.dev).
+Niet parallel bouwen met de hoofdbron-chat, één bouwer tegelijk.
+Nooit direct naar `main`: branch + PR, preview controleren vóór
+merge, mergen alleen na Bens go. Oude Direct Upload-project
+`dlc-4-ag2` en domeinen niet aanraken.
