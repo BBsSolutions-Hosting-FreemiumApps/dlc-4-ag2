@@ -1,5 +1,14 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — Ronde 68: vergrootglas boven +/-, subs ingeklapt
+- Vergrootglas staat boven de +/- zoals KLEUR boven de
+  bolletjes.
+- Menu: hoofditems 01 Aanpak, 02 Jargon, 03 Tarief met
+  pijl-naar-rechts voor het cijfer; subs 01.1 Lessen,
+  02.1 Assistent, 03.1 Contact niet direct zichtbaar,
+  uitklappen met pijl-naar-onder die de subpagina noemt.
+- Paginalabels volgen dezelfde nummering, alle 5 talen.
+
 ## 25 dec 2026 — Ronde 67: nummering menu en paginalabels logisch
 - Menuvolgorde bepaalt nummering: 01 Aanpak, 02 Lessen,
   03 Jargon, 04 Assistent, 05 Tarief, 06 Contact.

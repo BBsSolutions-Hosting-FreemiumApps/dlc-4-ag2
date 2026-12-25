@@ -13,27 +13,27 @@
         "href": "#aanpak"
       },
       {
-        "code": "02",
+        "code": "01.1",
         "label": "Lecciones",
         "href": "#werk"
       },
       {
-        "code": "03",
+        "code": "02",
         "label": "Jerga",
         "href": "#mensentaal"
       },
       {
-        "code": "04",
+        "code": "02.1",
         "label": "Asistente",
         "href": "#assistent"
       },
       {
-        "code": "05",
+        "code": "03",
         "label": "Precios",
         "href": "#tarief"
       },
       {
-        "code": "06",
+        "code": "03.1",
         "label": "Contacto",
         "href": "#contact"
       }
@@ -175,12 +175,12 @@
       "trustNote": "En línea, 1 a 1, compartiendo pantalla · Precio fijo acordado de antemano · IVA incluido"
     },
     "werkSection": {
-      "eyebrow": "02 · Lo que aprendes",
+      "eyebrow": "01.1 · Lo que aprendes",
       "headline": "Seis bloques. En orden de dolor.",
       "intro": "Del dominio y el DNS a tu propio VPS, GitHub, Cloudflare, WordPress o Astro headless con Payload CMS. Haz clic en cualquier bloque para ver una explicación clara."
     },
     "mensentaalSection": {
-      "eyebrow": "03 · Jerga",
+      "eyebrow": "02 · Jerga",
       "headline": "Palabras caras. Cosas simples.",
       "intro": "DIY, DNS, VPS, CMS, CRM y headless explicados sin jerga. Haz clic en cualquier término para leer la historia completa."
     },
@@ -190,13 +190,13 @@
       "intro": "Trabajamos directamente en tu propio proyecto compartiendo pantalla. Tú haces clic y eliges; yo te explico dónde y por qué."
     },
     "tariefSection": {
-      "eyebrow": "05 · Precios",
+      "eyebrow": "03 · Precios",
       "headline": "Primero claridad. Luego un precio fijo.",
       "intro": "Cada proyecto empieza con una conversación inicial gratuita de 20 minutos.\nDespués acordamos de antemano un importe fijo: sin contador por horas y sin renovación automática.",
       "footnote": "Todos los precios incluyen el 21 % de IVA. El importe exacto se acuerda de antemano, después de la conversación inicial gratuita."
     },
     "contactSection": {
-      "eyebrow": "06 · Contacto",
+      "eyebrow": "03.1 · Contacto",
       "headline": "Cuéntamelo en dos frases. ¿Dónde necesitas ayuda?",
       "intro": "Envíame un mensaje corto o reserva una conversación inicial gratuita de 20 minutos. Recibes respuesta en 1 día laborable.",
       "personalNote": "Coaching en línea 1 a 1 de BENjamin Smit van BenBuilds Solutions.",
@@ -221,7 +221,7 @@
       ]
     },
     "assistentSection": {
-      "eyebrow": "04 · Asistente personal",
+      "eyebrow": "02.1 · Asistente personal",
       "headline": "Un asistente que nunca duerme. Tú mantienes el control.",
       "intro": "Automatiza las tareas que se repiten sin perder el control: recoge solicitudes, sigue tu agenda, prepara la administración o empieza tu día con un solo resumen.",
       "toolsTitle": "Herramientas que usamos para esto",
