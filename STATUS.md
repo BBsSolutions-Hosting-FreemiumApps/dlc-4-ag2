@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 59 menu blijft open
+Laatst bijgewerkt: 24 december 2026, ronde 60 +/- kleiner
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -561,3 +561,8 @@ Laatst bijgewerkt: 24 december 2026, ronde 59 menu blijft open
 ## Ronde 59 — menu blijft open (25 dec 2026)
 - Scrollen sluit menu niet meer; menu scrollbaar in header.
 - Getest mobiel: open na scroll. Niet gemerged/geupload.
+
+## Ronde 60 — +/- kleiner, kleur links (25 dec 2026)
+- Mobiel/tablet +/- 78%, kleurswitch links ervan.
+- Deploy uploadt in batches (minder goedkeuringskaarten).
+- Niet gemerged/geupload; wacht op akkoord.

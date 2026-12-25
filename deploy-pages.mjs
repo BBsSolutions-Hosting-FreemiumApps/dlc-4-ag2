@@ -85,25 +85,37 @@ const prep = run(`async () => {
 }`);
 const jwt = prep.jwt;
 
-// Stap 2: ontbrekende assets één voor één uploaden (voorkomt E2BIG)
+// Stap 2: ontbrekende assets in batches uploaden (minder kaarten)
 let uploaded = 0;
-for (const a of assets) {
-  if (!prep.missing.includes(a.hash)) continue;
+const missingAssets = assets.filter(a => prep.missing.includes(a.hash));
+const batches = [];
+let batch = [], batchSize = 0;
+for (const a of missingAssets) {
+  if (batch.length && batchSize + a.b64.length > 350000) {
+    batches.push(batch); batch = []; batchSize = 0;
+  }
+  batch.push(a); batchSize += a.b64.length;
+}
+if (batch.length) batches.push(batch);
+for (const b of batches) {
   run(`async () => {
     const jwt = ${JSON.stringify(jwt)};
-    const gz = Uint8Array.from(atob(${JSON.stringify(a.b64)}), c => c.charCodeAt(0));
-    const buf = await new Response(new Blob([gz]).stream()
-      .pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
-    let bin = ""; const u8 = new Uint8Array(buf);
-    for (let i = 0; i < u8.length; i += 32768)
-      bin += String.fromCharCode.apply(null, u8.subarray(i, i + 32768));
-    const item = {key: ${JSON.stringify(a.hash)}, value: btoa(bin),
-      metadata: {contentType: ${JSON.stringify(a.contentType)}}, base64: true};
+    const items = [];
+    for (const a of ${JSON.stringify(b.map(a=>({hash:a.hash,contentType:a.contentType,b64:a.b64})))}) {
+      const gz = Uint8Array.from(atob(a.b64), c => c.charCodeAt(0));
+      const buf = await new Response(new Blob([gz]).stream()
+        .pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
+      let bin = ""; const u8 = new Uint8Array(buf);
+      for (let i = 0; i < u8.length; i += 32768)
+        bin += String.fromCharCode.apply(null, u8.subarray(i, i + 32768));
+      items.push({key: a.hash, value: btoa(bin),
+        metadata: {contentType: a.contentType}, base64: true});
+    }
     await cloudflare.request({method: "POST", path: "/pages/assets/upload",
-      headers: {Authorization: "Bearer " + jwt}, body: [item]});
-    return { uploaded: ${JSON.stringify(a.path)} };
+      headers: {Authorization: "Bearer " + jwt}, body: items});
+    return { uploaded: items.length };
   }`);
-  uploaded++;
+  uploaded += b.length;
 }
 
 // Stap 3: deployment + domein + DNS (alleen manifest, klein)
