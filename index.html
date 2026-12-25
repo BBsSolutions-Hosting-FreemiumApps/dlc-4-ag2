@@ -753,6 +753,25 @@ body.nav-open .nav{position:static;grid-column:1/-1;grid-row:2;
   color:var(--muted);margin:0 1px 0 5px}
 }
 @media (max-width:980px){.fsize__icon{display:none}}
+/* Ronde 66: menu Aanpak>Lessen, Jargon>Assistent,
+   Tarief>Contact, subs altijd zichtbaar. Grijs thema:
+   oranje gloedrand op blokken bij hover/klik, overal. */
+body.nav-open .nav__row--sub{display:flex}
+html[data-theme="ereader"] section[data-view="werk"] .werk li:hover,
+html[data-theme="ereader"] section[data-view="werk"] .werk li:focus-within,
+html[data-theme="ereader"] section[data-view="assistent"] a.assist__card:hover,
+html[data-theme="ereader"] section[data-view="assistent"] a.assist__card:focus-visible,
+html[data-theme="ereader"] section[data-view="assistent"] .assist__tools li.tool-card:hover,
+html[data-theme="ereader"] section[data-view="aanpak"] .route__list li:hover,
+html[data-theme="ereader"] section[data-view="aanpak"] .route__list li:focus-within,
+html[data-theme="ereader"] section[data-view="tarief"] a.fare__row:hover,
+html[data-theme="ereader"] section[data-view="tarief"] a.fare__row:focus-visible,
+html[data-theme="ereader"] .gloss__list a.term:hover,
+html[data-theme="ereader"] .gloss__list a.term:focus-visible,
+html[data-theme="ereader"] .btn:hover,
+html[data-theme="ereader"] .btn:active{
+ border-color:#E8622E!important;
+ box-shadow:0 0 0 2px rgba(232,98,46,.55),0 0 22px rgba(232,98,46,.45)!important}
 </style>
 <script type="application/ld+json">
 {
@@ -1093,8 +1112,8 @@ var md = document.querySelector('meta[name="description"]');
 if(md) md.setAttribute('content', S.seo.description);
 document.getElementById('brand').innerHTML = '<svg class="logo1" role="img" aria-label="datalabcoach logo"><use href="#logo-badge"/></svg>';
 document.getElementById('nav').innerHTML = S.navigation.map(function(n){
-var sub=(n.code==='02'||n.code==='05')?' class="nav__sub"':'';
-var tog=(n.code==='01'||n.code==='04')?'<button type="button" class="nav__tog" data-tog="'+n.code+'" aria-expanded="false" aria-label="'+esc((window.dlcUI||{}).subToggle||'Submenu uitklappen')+'">▾</button>':'';
+var sub=(n.href==='#werk'||n.href==='#assistent'||n.href==='#contact')?' class="nav__sub"':'';
+var tog='';
 return '<span class="nav__row'+(sub?' nav__row--sub':'')+'"><a'+sub+' href="'+esc(n.href)+'"><span class="n">'+esc(n.code)+'</span>'+esc(n.label)+'</a>'+tog+'</span>';
 }).join('') + '<a class="nav__home" href="#top">Home</a>';
 document.getElementById('footBrand').innerHTML = '<svg class="logo1" role="img" aria-label="datalabcoach logo"><use href="#logo-badge"/></svg>';
