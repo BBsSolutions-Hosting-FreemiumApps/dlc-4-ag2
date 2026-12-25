@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 24 december 2026, ronde 55 JSON-LD
+Laatst bijgewerkt: 24 december 2026, ronde 56 logo/vlag/palet
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
@@ -533,4 +533,12 @@ Laatst bijgewerkt: 24 december 2026, ronde 55 JSON-LD
 - Schema.org Organization, Person, Service, FAQPage.
 - FAQ uit 6 mensentaal-begrippen, offers met prijzen.
 - Getest: parseert, geen JS-fouten.
+- Niet gemerged of geupload; wacht op akkoord.
+
+## Ronde 56 — logo, vlag, palet (25 dec 2026)
+- Logo header/footer nog 1,5x groter (68/90px).
+- Tekstgrootte 6e stand ++V++++ (140%).
+- Vlag 33% groter, vullend in vierkant.
+- Palet: licht submenu onder grijs, ai onder donker.
+- Getest 4 viewports: pass.
 - Niet gemerged of geupload; wacht op akkoord.
