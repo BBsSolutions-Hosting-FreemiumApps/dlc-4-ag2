@@ -903,9 +903,8 @@ body.nav-open .top{position:sticky;top:0;z-index:40}
 <div class="foot__meta"><span class="foot__brand" id="footBrand"></span><span class="foot__tag" id="footTagline"></span><span id="copyright"></span><a href="#stack">Stack</a><a href="./llms.txt">llms.txt</a><a href="#top">Home ↑</a><span class="foot__ctrls"><span class="fsize fsize--foot" role="group" aria-label="Tekstgrootte"><button type="button" data-fs="-1" aria-label="Tekst kleiner">−</button><span class="fsLabel2" aria-live="polite">+3++</span><button type="button" data-fs="1" aria-label="Tekst groter">+</button></span><span class="foot__langs"><button type="button" data-lang2="nl">NL</button><button type="button" data-lang2="en">EN</button><button type="button" data-lang2="de">DE</button><button type="button" data-lang2="fr">FR</button><button type="button" data-lang2="es">ES</button></span></span></div>
 </div></footer>
 <noscript><p style="padding:24px">Deze pagina heeft JavaScript nodig om de inhoud uit content.json te tonen.</p></noscript>
-<!-- INHOUD: exact de aangeleverde JSON. Dit is de enige bron voor alle teksten hieronder.
-Fase 0 = één bestand, offline te openen. content.json naast dit bestand is dezelfde inhoud,
-klaar om later los te koppelen (statisch of Payload CMS). -->
+<!-- Inhoud komt via fetch in loadLang() uit content.json (NL) of content.<taal>.json;
+index.html bevat geen sectieteksten. -->
 <script>
 "use strict";
 var currentShowView = null;
@@ -1053,7 +1052,7 @@ if(md) md.setAttribute('content', S.seo.description);
 document.getElementById('brand').innerHTML = '<svg class="logo1" role="img" aria-label="datalabcoach logo"><use href="#logo-badge"/></svg>';
 document.getElementById('nav').innerHTML = S.navigation.map(function(n){
 var sub=(n.code==='02'||n.code==='05')?' class="nav__sub"':'';
-var tog=(n.code==='01'||n.code==='04')?'<button type="button" class="nav__tog" data-tog="'+n.code+'" aria-expanded="false" aria-label="Submenu uitklappen">▾</button>':'';
+var tog=(n.code==='01'||n.code==='04')?'<button type="button" class="nav__tog" data-tog="'+n.code+'" aria-expanded="false" aria-label="'+esc((window.dlcUI||{}).subToggle||'Submenu uitklappen')+'">▾</button>':'';
 return '<span class="nav__row'+(sub?' nav__row--sub':'')+'"><a'+sub+' href="'+esc(n.href)+'"><span class="n">'+esc(n.code)+'</span>'+esc(n.label)+'</a>'+tog+'</span>';
 }).join('') + '<a class="nav__home" href="#top">Home</a>';
 document.getElementById('footBrand').innerHTML = '<svg class="logo1" role="img" aria-label="datalabcoach logo"><use href="#logo-badge"/></svg>';
@@ -1452,10 +1451,10 @@ function dlcToggleNav(opener){
 var open=document.body.classList.toggle('nav-open');
 var b=document.getElementById('burger');
 if(b){ b.setAttribute('aria-expanded',open?'true':'false');
-b.setAttribute('aria-label',open?'Menu sluiten':'Menu openen'); }
+b.setAttribute('aria-label',open?((window.dlcUI||{}).menuClose||'Menu sluiten'):((window.dlcUI||{}).menuOpen||'Menu openen')); }
 if(dlcBrand && dlcApp.scrollTop<=24){
 dlcBrand.setAttribute('aria-expanded',open?'true':'false');
-dlcBrand.setAttribute('aria-label',open?'Menu sluiten':'Menu openen'); }
+dlcBrand.setAttribute('aria-label',open?((window.dlcUI||{}).menuClose||'Menu sluiten'):((window.dlcUI||{}).menuOpen||'Menu openen')); }
 window.dlcNavOpener=open?opener:null;
 return open;
 }
@@ -1466,12 +1465,12 @@ var open=document.body.classList.contains('nav-open');
 if(dlcApp.scrollTop>24){
 dlcBrand.dataset.action='contact';
 dlcBrand.setAttribute('href','#contact');
-dlcBrand.setAttribute('aria-label','Naar contact');
+dlcBrand.setAttribute('aria-label',(window.dlcUI||{}).toContact||'Naar contact');
 dlcBrand.removeAttribute('aria-expanded');
 }else{
 dlcBrand.dataset.action='menu';
 dlcBrand.setAttribute('href','#top');
-dlcBrand.setAttribute('aria-label',open?'Menu sluiten':'Menu openen');
+dlcBrand.setAttribute('aria-label',open?((window.dlcUI||{}).menuClose||'Menu sluiten'):((window.dlcUI||{}).menuOpen||'Menu openen'));
 dlcBrand.setAttribute('aria-expanded',open?'true':'false');
 }
 }
@@ -1563,7 +1562,7 @@ var dlcNav=document.getElementById('nav');
 function dlcCloseNav(restoreFocus){
 document.body.classList.remove('nav-open');
 if(dlcBurger){ dlcBurger.setAttribute('aria-expanded','false');
-dlcBurger.setAttribute('aria-label','Menu openen'); }
+dlcBurger.setAttribute('aria-label',(window.dlcUI||{}).menuOpen||'Menu openen'); }
 if(typeof dlcUpdateLogo==='function') dlcUpdateLogo();
 if(restoreFocus && window.dlcNavOpener) window.dlcNavOpener.focus();
 window.dlcNavOpener=null;
@@ -1696,6 +1695,23 @@ document.getElementById('ddTheme').classList.add('blink'); }catch(e){}
 setTheme(document.documentElement.dataset.theme||'light');
 function loadLang(code){
 var file = (code==='nl') ? 'content.json' : 'content.'+code+'.json';
+var UI={
+nl:{
+menuOpen:'Menu openen',menuClose:'Menu sluiten',toContact:'Naar contact',
+brandTop:'datalabcoach, naar boven',mainNav:'Hoofdmenu',fontSize:'Tekstgrootte',
+langList:'Taal',langNote:'Vertaalde versie volgt',paletteLabel:'kleur',
+subToggle:'Submenu uitklappen',themePrefix:'Thema ',
+themes:{ereader:['Grijs','grijs'],light:['Licht','licht'],warm:['Warm','warm'],dark:['Donker','donker'],ai:['AI felgroen','ai']}
+},
+en:{
+menuOpen:'Open menu',menuClose:'Close menu',toContact:'To contact',
+brandTop:'datalabcoach, back to top',mainNav:'Main menu',fontSize:'Text size',
+langList:'Language',langNote:'Translated version coming',paletteLabel:'colour',
+subToggle:'Expand submenu',themePrefix:'Theme ',
+themes:{ereader:['Grey','grey'],light:['Light','light'],warm:['Warm','warm'],dark:['Dark','dark'],ai:['AI bright green','ai']}
+}
+};
+window.dlcUI=Object.assign({},UI.nl,UI[code]||{});
 document.documentElement.lang = code;
 var dl=document.querySelector('#ddLang .dd__btn'), dt=document.getElementById('ddTheme');
 var AR={nl:['Taal kiezen','Thema kiezen','Tekst kleiner','Tekst groter'],
@@ -1705,9 +1721,33 @@ fr:['Choisir la langue','Choisir le thème','Texte plus petit','Texte plus grand
 es:['Elegir idioma','Elegir tema','Texto más pequeño','Texto más grande']}[code]||[];
 if(dl) dl.setAttribute('aria-label', AR[0]);
 if(dt) dt.setAttribute('aria-label', AR[1]);
+var brand=document.getElementById('brand'), burger=document.getElementById('burger');
+var nav=document.getElementById('nav'), langList=document.querySelector('#ddLang [role="listbox"]');
+var langNote=document.getElementById('langNote'), paletteLabel=document.querySelector('.palette__label');
+if(brand) brand.setAttribute('aria-label',window.dlcUI.brandTop);
+if(nav) nav.setAttribute('aria-label',window.dlcUI.mainNav);
+if(langList) langList.setAttribute('aria-label',window.dlcUI.langList);
+if(langNote) langNote.textContent=window.dlcUI.langNote;
+if(paletteLabel) paletteLabel.textContent=window.dlcUI.paletteLabel;
+document.querySelectorAll('.fsize').forEach(function(group){
+group.setAttribute('aria-label',window.dlcUI.fontSize);
+});
+document.querySelectorAll('#ddTheme [data-theme]').forEach(function(b){
+var theme=window.dlcUI.themes[b.dataset.theme];
+if(!theme) return;
+b.setAttribute('title',theme[0]);
+b.setAttribute('aria-label',window.dlcUI.themePrefix+theme[0]);
+var small=b.querySelector('small');
+if(small) small.textContent=theme[1];
+});
 var fm=document.getElementById('fsMinus'), fp=document.getElementById('fsPlus');
 if(fm) fm.setAttribute('aria-label', AR[2]);
 if(fp) fp.setAttribute('aria-label', AR[3]);
+document.querySelectorAll('.fsize [data-fs="-1"]').forEach(function(b){b.setAttribute('aria-label',AR[2]);});
+document.querySelectorAll('.fsize [data-fs="1"]').forEach(function(b){b.setAttribute('aria-label',AR[3]);});
+var menuOpen=document.body.classList.contains('nav-open');
+if(burger) burger.setAttribute('aria-label',menuOpen?(window.dlcUI.menuClose||'Menu sluiten'):(window.dlcUI.menuOpen||'Menu openen'));
+if(typeof dlcUpdateLogo==='function' && typeof dlcApp!=='undefined' && dlcApp) dlcUpdateLogo();
 fetch(file).then(function(r){
 if(!r.ok) throw new Error('HTTP '+r.status);
 return r.json();

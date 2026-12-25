@@ -1,5 +1,12 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — Fase 1 PR 4: EN-restpunten en llms-generator (S-07, S-09)
+- Vier stackTool-namen vertaald; EN-modus heeft Engelse UI-labels,
+  DE/FR/ES UI-labels blijven Nederlands.
+- llms-generator haalt hoofdmenu en submenu-labels uit content.json
+  en neemt detailroutes op; llms.txt opnieuw gegenereerd.
+- Merge- en uploadstand staat in STATUS.md (Open rondes per stage).
+
 ## 25 dec 2026 — Fase 1 PR 3: stage-contracten (S-05, S-06)
 - Elke stages/*/CONTEXT.md noemt wie, output en stop; output/LEESMIJ.md
   wijst naar waar de output echt staat.
