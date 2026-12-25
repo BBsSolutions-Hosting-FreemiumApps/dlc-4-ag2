@@ -13,7 +13,7 @@ Een nieuwe ronde krijgt eerst hier een regel, dan pas bouwen.
 
 | Ronde | Stand | Stage | Wacht op |
 |---|---|---|---|
-| Fase 1 audit-fixes | stacked PR's, niet gemerged | 4 Audit | Bens squash-merge per PR |
+| Fase 1 audit-fixes | gemerged (PR #61/#62/#64/#65, main d592482), niet geüpload | 4 Audit | Bens upload-go |
 | S-04, S-08 | CHECK | 4 Audit | Bens besluit |
 | 57-62 | gemerged (main 78458fd), niet live | 5 Live | Bens upload-go |
 
