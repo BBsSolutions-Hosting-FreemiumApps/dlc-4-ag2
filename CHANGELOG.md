@@ -1,5 +1,11 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — Fase 1 PR 3: stage-contracten (S-05, S-06)
+- Elke stages/*/CONTEXT.md noemt wie, output en stop; output/LEESMIJ.md
+  wijst naar waar de output echt staat.
+- Stage 02: Lumo eruit, bouwer die Ben aanwijst (Muse of Antigravity).
+- Merge- en uploadstand staat in STATUS.md (Open rondes per stage).
+
 ## 25 dec 2026 — Fase 1 PR 2: overdracht (S-03, S-12)
 - STATUS/CHANGELOG: merge- en uploadstand per ronde gelijk aan main
   en live, ronde 44 en 47 gemarkeerd, Stand en open punten bijgewerkt.

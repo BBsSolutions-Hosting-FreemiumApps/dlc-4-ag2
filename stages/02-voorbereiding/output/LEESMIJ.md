@@ -1,3 +1,4 @@
 # Output 02-voorbereiding
 
-Werkbestanden van deze stage.
+Geen losse bestanden. De output staat in de repo-root:
+`content.json`, `content.en/de/fr/es.json`, `llms.txt` en `pagina/`.
