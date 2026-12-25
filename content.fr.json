@@ -8,22 +8,22 @@
     "copyright": "© 2026 datalabcoach.nl",
     "navigation": [
       {
-        "code": "04",
+        "code": "01",
         "label": "Approche",
         "href": "#aanpak"
       },
       {
-        "code": "01",
+        "code": "02",
         "label": "Cours",
         "href": "#werk"
       },
       {
-        "code": "02",
+        "code": "03",
         "label": "Jargon",
         "href": "#mensentaal"
       },
       {
-        "code": "03",
+        "code": "04",
         "label": "Assistant",
         "href": "#assistent"
       },
@@ -175,17 +175,17 @@
       "trustNote": "En ligne, en tête-à-tête, avec partage d'écran · Prix fixe convenu à l'avance · TVA incluse"
     },
     "werkSection": {
-      "eyebrow": "01 · Ce que vous apprenez",
+      "eyebrow": "02 · Ce que vous apprenez",
       "headline": "Six éléments de base. Dans l'ordre des soucis.",
       "intro": "Du domaine et du DNS à votre propre VPS, GitHub, Cloudflare, WordPress ou Astro headless avec Payload CMS. Cliquez sur un élément pour une explication claire."
     },
     "mensentaalSection": {
-      "eyebrow": "02 · Jargon",
+      "eyebrow": "03 · Jargon",
       "headline": "Des mots chers. Des choses simples.",
       "intro": "DIY, DNS, VPS, CMS, CRM et headless, expliqués sans jargon. Cliquez sur un terme pour l'histoire complète."
     },
     "aanpakSection": {
-      "eyebrow": "04 · Approche",
+      "eyebrow": "01 · Approche",
       "headline": "Quatre étapes. Zéro surprise.",
       "intro": "Nous travaillons directement sur votre projet, avec partage d'écran. Vous cliquez et vous choisissez ; je vous explique où et pourquoi."
     },
@@ -221,7 +221,7 @@
       ]
     },
     "assistentSection": {
-      "eyebrow": "03 · Assistant personnel",
+      "eyebrow": "04 · Assistant personnel",
       "headline": "Un assistant qui ne dort jamais. Vous gardez le contrôle.",
       "intro": "Automatisez les tâches qui reviennent sans perdre le contrôle : recevoir les demandes, suivre votre agenda, préparer l'administration, ou commencer la journée avec un seul résumé.",
       "toolsTitle": "Les outils que nous utilisons pour cela",

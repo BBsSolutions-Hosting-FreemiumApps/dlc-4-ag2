@@ -8,22 +8,22 @@
     "copyright": "© 2026 datalabcoach.nl",
     "navigation": [
       {
-        "code": "04",
+        "code": "01",
         "label": "Vorgehensweise",
         "href": "#aanpak"
       },
       {
-        "code": "01",
+        "code": "02",
         "label": "Lektionen",
         "href": "#werk"
       },
       {
-        "code": "02",
+        "code": "03",
         "label": "Jargon",
         "href": "#mensentaal"
       },
       {
-        "code": "03",
+        "code": "04",
         "label": "Assistent",
         "href": "#assistent"
       },
@@ -175,17 +175,17 @@
       "trustNote": "Online 1 zu 1 per Bildschirmfreigabe · Festpreis vorher vereinbart · Inkl. MwSt."
     },
     "werkSection": {
-      "eyebrow": "01 · Was du lernst",
+      "eyebrow": "02 · Was du lernst",
       "headline": "Sechs Bausteine. In der Reihenfolge, in der es wehtut.",
       "intro": "Von Domain und DNS bis zu deinem eigenen VPS, GitHub, Cloudflare, WordPress oder Headless Astro mit Payload CMS. Klick auf einen Baustein für eine klare Erklärung."
     },
     "mensentaalSection": {
-      "eyebrow": "02 · Jargon",
+      "eyebrow": "03 · Jargon",
       "headline": "Teure Wörter. Einfache Dinge.",
       "intro": "DIY, DNS, VPS, CMS, CRM und Headless, erklärt ohne Fachchinesisch. Klick auf einen Begriff für die ganze Geschichte."
     },
     "aanpakSection": {
-      "eyebrow": "04 · Vorgehensweise",
+      "eyebrow": "01 · Vorgehensweise",
       "headline": "Vier Schritte. Null Überraschungen.",
       "intro": "Wir arbeiten per Bildschirmfreigabe direkt an deinem eigenen Projekt. Du klickst und entscheidest; ich erkläre dir, wo und warum."
     },
@@ -221,7 +221,7 @@
       ]
     },
     "assistentSection": {
-      "eyebrow": "03 · Persönlicher Assistent",
+      "eyebrow": "04 · Persönlicher Assistent",
       "headline": "Ein Assistent, der nie schläft. Du behältst die Kontrolle.",
       "intro": "Automatisiere wiederkehrende Aufgaben, ohne die Kontrolle abzugeben: Anfragen erfassen, deinen Kalender im Blick behalten, die Verwaltung vorbereiten oder mit einer Zusammenfassung in den Tag starten.",
       "toolsTitle": "Tools, die wir dafür nutzen",

@@ -8,22 +8,22 @@
     "copyright": "© 2026 datalabcoach.nl",
     "navigation": [
       {
-        "code": "04",
+        "code": "01",
         "label": "Método",
         "href": "#aanpak"
       },
       {
-        "code": "01",
+        "code": "02",
         "label": "Lecciones",
         "href": "#werk"
       },
       {
-        "code": "02",
+        "code": "03",
         "label": "Jerga",
         "href": "#mensentaal"
       },
       {
-        "code": "03",
+        "code": "04",
         "label": "Asistente",
         "href": "#assistent"
       },
@@ -175,17 +175,17 @@
       "trustNote": "En línea, 1 a 1, compartiendo pantalla · Precio fijo acordado de antemano · IVA incluido"
     },
     "werkSection": {
-      "eyebrow": "01 · Lo que aprendes",
+      "eyebrow": "02 · Lo que aprendes",
       "headline": "Seis bloques. En orden de dolor.",
       "intro": "Del dominio y el DNS a tu propio VPS, GitHub, Cloudflare, WordPress o Astro headless con Payload CMS. Haz clic en cualquier bloque para ver una explicación clara."
     },
     "mensentaalSection": {
-      "eyebrow": "02 · Jerga",
+      "eyebrow": "03 · Jerga",
       "headline": "Palabras caras. Cosas simples.",
       "intro": "DIY, DNS, VPS, CMS, CRM y headless explicados sin jerga. Haz clic en cualquier término para leer la historia completa."
     },
     "aanpakSection": {
-      "eyebrow": "04 · Método",
+      "eyebrow": "01 · Método",
       "headline": "Cuatro pasos. Cero sorpresas.",
       "intro": "Trabajamos directamente en tu propio proyecto compartiendo pantalla. Tú haces clic y eliges; yo te explico dónde y por qué."
     },
@@ -221,7 +221,7 @@
       ]
     },
     "assistentSection": {
-      "eyebrow": "03 · Asistente personal",
+      "eyebrow": "04 · Asistente personal",
       "headline": "Un asistente que nunca duerme. Tú mantienes el control.",
       "intro": "Automatiza las tareas que se repiten sin perder el control: recoge solicitudes, sigue tu agenda, prepara la administración o empieza tu día con un solo resumen.",
       "toolsTitle": "Herramientas que usamos para esto",
