@@ -792,6 +792,11 @@ body.nav-open .nav__row--sub.show{display:flex}
 body.nav-open .nav__row{flex-wrap:wrap}
 .nav__tog-label{white-space:normal;text-align:center}
 body.nav-open .nav a.nav__sub{white-space:normal;text-align:center}
+/* Ronde 70: mobiel lange subteksten over twee regels. */
+@media (max-width:720px){
+ body.nav-open .nav a.nav__sub{max-width:24ch;line-height:1.35}
+ .nav__tog-label{max-width:18ch}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -1134,7 +1139,7 @@ document.getElementById('brand').innerHTML = '<svg class="logo1" role="img" aria
 document.getElementById('nav').innerHTML = S.navigation.map(function(n,i){
 var sub=(n.href==='#werk'||n.href==='#assistent'||n.href==='#contact');
 var next=S.navigation[i+1];
-var tog=(!sub&&next)?'<button type="button" class="nav__tog" aria-expanded="false" aria-label="'+esc(next.label)+' tonen"><span class="nav__tog-label">'+esc(next.label)+'</span><span aria-hidden="true">▾</span></button>':'';
+var tog=(!sub&&next)?'<button type="button" class="nav__tog" aria-expanded="false" aria-label="'+esc(next.label)+' tonen"><span class="nav__tog-label">'+esc(next.shortLabel||next.label)+'</span><span aria-hidden="true">▾</span></button>':'';
 var arrow=sub?'':'<span class="nav__arrow" aria-hidden="true">▸</span>';
 return '<span class="nav__row'+(sub?' nav__row--sub':'')+'">'+arrow+'<a'+(sub?' class="nav__sub"':'')+' href="'+esc(n.href)+'"><span class="n">'+esc(n.code)+'</span>'+esc(n.label)+'</a>'+tog+'</span>';
 }).join('') + '<a class="nav__home" href="#top">Home</a>';

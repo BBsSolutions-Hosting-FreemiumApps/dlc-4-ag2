@@ -14,8 +14,9 @@
       },
       {
         "code": "01.1",
-        "label": "Lektionen",
-        "href": "#werk"
+        "label": "Sieh dir an, was du lernst",
+        "href": "#werk",
+        "shortLabel": "Lektionen"
       },
       {
         "code": "02",
@@ -24,8 +25,9 @@
       },
       {
         "code": "02.1",
-        "label": "Assistent",
-        "href": "#assistent"
+        "label": "KI (Concierge-Mitarbeiter) Assistent / Chatbot",
+        "href": "#assistent",
+        "shortLabel": "KI / Chatbot"
       },
       {
         "code": "03",
@@ -34,8 +36,9 @@
       },
       {
         "code": "03.1",
-        "label": "Kontakt",
-        "href": "#contact"
+        "label": "Kostenloses Erstgespräch planen (20 Minuten)",
+        "href": "#contact",
+        "shortLabel": "Kostenloses Erstgespräch"
       }
     ],
     "marquee": [

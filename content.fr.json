@@ -14,8 +14,9 @@
       },
       {
         "code": "01.1",
-        "label": "Cours",
-        "href": "#werk"
+        "label": "Découvre ce que tu apprends",
+        "href": "#werk",
+        "shortLabel": "Cours"
       },
       {
         "code": "02",
@@ -24,8 +25,9 @@
       },
       {
         "code": "02.1",
-        "label": "Assistant",
-        "href": "#assistent"
+        "label": "Assistant IA (employé concierge) / Chatbot",
+        "href": "#assistent",
+        "shortLabel": "IA / chatbot"
       },
       {
         "code": "03",
@@ -34,8 +36,9 @@
       },
       {
         "code": "03.1",
-        "label": "Contact",
-        "href": "#contact"
+        "label": "Planifier un rendez-vous gratuit (20 minutes)",
+        "href": "#contact",
+        "shortLabel": "Rendez-vous gratuit"
       }
     ],
     "marquee": [

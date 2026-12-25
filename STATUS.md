@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 25 december 2026, ronde 69 sublabels
+Laatst bijgewerkt: 25 december 2026, ronde 70 korte knoppen
 
 ## Actuele stage
 Actuele stage: 4 Audit — Fase 1 audit-fixes (S-01, S-02, S-03, S-05,
@@ -25,7 +25,8 @@ Een nieuwe ronde krijgt eerst hier een regel, dan pas bouwen.
 | Ronde 66 menu/gloed | PR #73 gemerged (main 2f32bd8), productie getest | 5 Live | - |
 | Ronde 67 nummering | PR #74 gemerged (main 2a1aabe), productie getest | 5 Live | - |
 | Ronde 68 menu/loep | PR #75 gemerged (main 21d9dbe), productie getest | 5 Live | - |
-| Ronde 69 sublabels | branch fix/sublabels-hero-teksten, preview controle | 5 Live | Bens merge-go |
+| Ronde 69 sublabels | PR #76 gemerged (main 27e5698), productie getest | 5 Live | - |
+| Ronde 70 korte knoppen | branch fix/korte-knoptekst-lange-sub, preview controle | 5 Live | Bens merge-go |
 
 Afgerond in stage 5: t/m ronde 62 plus Fase 1, PR #66 en PR #67
 (docs Git-workflow), live

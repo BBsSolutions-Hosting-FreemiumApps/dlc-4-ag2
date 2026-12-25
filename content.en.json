@@ -14,8 +14,9 @@
       },
       {
         "code": "01.1",
-        "label": "Lessons",
-        "href": "#werk"
+        "label": "See what you learn",
+        "href": "#werk",
+        "shortLabel": "Lessons"
       },
       {
         "code": "02",
@@ -24,8 +25,9 @@
       },
       {
         "code": "02.1",
-        "label": "Assistant",
-        "href": "#assistent"
+        "label": "AI (concierge employee) assistant / Chatbot",
+        "href": "#assistent",
+        "shortLabel": "AI / chatbot"
       },
       {
         "code": "03",
@@ -34,8 +36,9 @@
       },
       {
         "code": "03.1",
-        "label": "Contact",
-        "href": "#contact"
+        "label": "Book a free intake (20 minutes)",
+        "href": "#contact",
+        "shortLabel": "Free intake"
       }
     ],
     "marquee": [

@@ -1,5 +1,11 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — Ronde 70: korte knoptekst, lange subtekst
+- Uitklapknoppen kort: Lessen, AI / chatbot, Gratis intake.
+  Aanklikken klapt de lange subtekst uit zoals ronde 69.
+- Alle 5 talen vertaald. Mobiel wrappen lange subteksten
+  netjes over twee regels.
+
 ## 25 dec 2026 — Ronde 69: sublabels gelijk aan hero-knoppen
 - 01.1 Bekijk wat je leert, 02.1 AI (concierge werknemer)
   assistent / Chatbot, 03.1 Plan gratis intake (20 minuten).
