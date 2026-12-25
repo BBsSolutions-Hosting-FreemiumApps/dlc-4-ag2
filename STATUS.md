@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 25 december 2026, ronde 63 desktop header
+Laatst bijgewerkt: 25 december 2026, ronde 63 + label ++V+++
 
 ## Actuele stage
 Actuele stage: 4 Audit — Fase 1 audit-fixes (S-01, S-02, S-03, S-05,
@@ -597,7 +597,7 @@ Direct Upload-route en zijn achterhaald door de Git-workflow.
 
 ## Ronde 56 — logo, vlag, palet (25 dec 2026)
 - Logo header/footer nog 1,5x groter (68/90px).
-- Tekstgrootte 6e stand ++V++++ (140%).
+- Tekstgrootte 6e stand ++V+++ (140%).
 - Vlag 33% groter, vullend in vierkant.
 - Palet: licht submenu onder grijs, ai onder donker.
 - Getest 4 viewports: pass.

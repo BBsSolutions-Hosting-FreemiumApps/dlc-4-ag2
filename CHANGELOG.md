@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — Tekstgrootte-label ++V+++
+- Grootste tekstgrootte-stand heet nu ++V+++ (was ++V++++),
+  zelfde 140%. Alleen het label verandert.
+
 ## 25 dec 2026 — Ronde 63: desktop header vlag links, kleur rechts
 - Desktop (>980px): vlag/taalswitch links, kleurpalet en
   tekstgrootte (- ++IV++ +) rechts als één nette groep, geen
