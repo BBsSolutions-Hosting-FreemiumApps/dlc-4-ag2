@@ -1,5 +1,15 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — Ronde 65: KLEUR boven bolletjes, loep bij tekstgrootte, menu sluit bij scroll
+- Desktop: woord KLEUR staat boven de kleurbolletjes, het
+  palet staat meer naar links met meer lucht tot de
+  tekstgrootte.
+- Tekstgrootte helemaal rechts met loep-met-A-icoon ervoor:
+  tekst vergroten/verkleinen, geen zoekicoon (zoeken/chatbot
+  komt later apart).
+- Uitgeklapt menu verdwijnt zodra je scrolt, zoals eerder
+  afgesproken (vervangt ronde 59).
+
 ## 25 dec 2026 — Ronde 64: menu als dicht paneel
 - Uitgeklapt hamburgermenu heeft nu een eigen dichte
   achtergrond met rand en schaduw. Bij scrollen met open
