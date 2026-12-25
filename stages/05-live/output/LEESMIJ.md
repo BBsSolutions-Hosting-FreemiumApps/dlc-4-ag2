@@ -1,3 +1,3 @@
 # Output 05-live
 
-Werkbestanden van deze stage.
+Geen losse bestanden. De livecontrole staat in `STATUS.md`.
