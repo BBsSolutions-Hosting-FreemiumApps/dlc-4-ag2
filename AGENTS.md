@@ -48,6 +48,13 @@ naar `main` = automatische productie-deploy. Nooit direct naar
 - Het oude Direct Upload-project `dlc-4-ag2`
   (dlc-4-ag2.bbss.pro) en alle domeinen niet aanraken.
   `deploy-pages.mjs` is legacy: niet uitvoeren.
+- Uitzondering S-04 (Bens besluit 25 dec 2026): de repo blijft
+  publiek en GitHub Pages blijft aan en publiceert `main`
+  inclusief interne docs zoals `STATUS.md`, `AGENTS.md` en
+  `stages/`. Dat is een bekende, geaccepteerde uitzondering op
+  de dist/-regel; op Cloudflare `dlc-4-ag2-git` blijft de
+  404-regel voor interne bestanden gelden. Geen secrets of
+  persoonlijke verhaal-inhoud in de repo; dat blijft verboden.
 
 ## Regels
 - Eerst audit/rapport, fix pas na Bens expliciete ja.

@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 25 december 2026, Cloudflare Pages Git-workflow
+Laatst bijgewerkt: 25 december 2026, S-04 uitzondering + docs PR #67 verwerkt
 
 ## Actuele stage
 Actuele stage: 4 Audit — Fase 1 audit-fixes (S-01, S-02, S-03, S-05,
@@ -13,13 +13,15 @@ Een nieuwe ronde krijgt eerst hier een regel, dan pas bouwen.
 
 | Ronde | Stand | Stage | Wacht op |
 |---|---|---|---|
-| Fase 1 audit-fixes | gemerged (PR #61/#62/#64/#65), live via dlc-4-ag2-git | 4 Audit | S-04/S-08 besluit |
-| S-04, S-08 | CHECK | 4 Audit | Bens besluit |
+| Fase 1 audit-fixes | gemerged (PR #61/#62/#64/#65), live via dlc-4-ag2-git | 4 Audit | S-08 besluit |
+| S-04 GitHub Pages | geaccepteerde uitzondering (Bens besluit 25 dec 2026) | 4 Audit | — |
+| S-08 llms.txt-domein | CHECK | 4 Audit | Bens besluit |
 | 57-62 | gemerged, live via dlc-4-ag2-git | 5 Live | — |
 | Cloudflare Git-deploy dlc-4-ag2-git | gemerged (PR #66, main d517ce7), productie getest | 5 Live | — |
-| Docs Git-workflow gelijktrekken | branch docs/git-pages-workflow, niet gemerged | 5 Live | Bens merge-go |
+| Docs Git-workflow gelijktrekken | PR #67 gemerged (squash, main 001cab5), productie-deploy 511a1431 success, productie getest | 5 Live | — |
 
-Afgerond in stage 5: t/m ronde 62 plus Fase 1 en PR #66, live
+Afgerond in stage 5: t/m ronde 62 plus Fase 1, PR #66 en PR #67
+(docs Git-workflow), live
 via het Git-gekoppelde Pages-project `dlc-4-ag2-git`
 (dlc-4-ag2-git.pages.dev, productie-deployment 6c8eba65 op main
 d517ce7, getest 25 dec 2026). Het oude Direct Upload-project
@@ -39,6 +41,12 @@ Direct Upload-route en zijn achterhaald door de Git-workflow.
   Direct Upload-project `dlc-4-ag2` en domeinen niet aanraken.
   `dlc2` is een aparte ICM-testworkspace; Bens datalab.bbss.pro
   blijft ongemoeid.
+- S-04 (25 dec 2026): repo publiek + GitHub Pages aan is een
+  bewuste keuze van Ben. GitHub Pages publiceert main inclusief
+  interne docs; dat is een geaccepteerde uitzondering. Productie
+  en preview blijven Cloudflare dlc-4-ag2-git via dist/, waar
+  interne bestanden 404 geven. Geen secrets of persoonlijk
+  verhaal in de repo.
 - Audit 24 dec tegen 004 (main dcf4b2d): content.json en llms.txt
   byte-identiek (6 diensten, 34 termen, 42 tools, 4 tarieven,
   prijzen €27,50 / €135–265 / €19,50 / €250–400 incl. btw).
@@ -145,9 +153,13 @@ Direct Upload-route en zijn achterhaald door de Git-workflow.
 - [x] EN afgemaakt in ronde 43 (main 6d0000f)
 - [x] EN-restpunten (S-07): gefixt in Fase 1 PR 4
       (4 toolnamen + UI-labels EN; DE/FR/ES UI-labels blijven NL zoals nu).
-- [ ] Repo is publiek en GitHub Pages beweegt mee met main;
-      privé maken / Pages uitzetten is Bens instellingskeuze
-      (S-04, CHECK voor Ben)
+- [x] S-04 geaccepteerde uitzondering (Bens besluit 25 dec
+      2026, optie c): repo blijft publiek en GitHub Pages blijft
+      aan en publiceert main inclusief interne docs (STATUS.md,
+      AGENTS.md, stages/). Bekende, geaccepteerde uitzondering op
+      de dist/-regel; op Cloudflare dlc-4-ag2-git blijft de
+      404-regel voor interne bestanden gelden. Geen secrets of
+      persoonlijke verhaal-inhoud in de repo.
 - [ ] llms.txt wijst naar datalabcoach.nl; domein is Bens besluit
       (S-08, CHECK voor Ben)
 - [x] Werk-contrast in Grijs gemeten (3,88:1) en in ronde 3

@@ -17,6 +17,12 @@
   AGENTS.md, stages/ en deploy-pages.mjs geven 404.
 - Oude Direct Upload-project `dlc-4-ag2` en domeinen niet
   aanraken; `deploy-pages.mjs` is legacy, niet uitvoeren.
+- Uitzondering S-04 (Bens besluit 25 dec 2026): repo blijft
+  publiek, GitHub Pages blijft aan en publiceert main inclusief
+  interne docs (STATUS.md, AGENTS.md, stages/). Geaccepteerde
+  uitzondering op de dist/-regel; op Cloudflare dlc-4-ag2-git
+  blijven interne bestanden 404 geven. Geen secrets of
+  persoonlijk verhaal in de repo.
 - Geen secrets in chat, repo of screenshots. .gitignore bewaakt dit.
 - content.json enige bron; content.en.json Engelse variant;
   llms.txt alleen genereren.
