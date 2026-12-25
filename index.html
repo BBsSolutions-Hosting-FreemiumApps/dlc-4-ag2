@@ -654,6 +654,25 @@ justify-content:center;overflow:hidden}
 #langFlag svg{width:36px;height:24px;display:block}
 @media (max-width:768px){.fsize{margin-left:0}.brandwrap .logo1{height:54px;width:122px}
 .palette__sub i{width:13px;height:13px}}
+/* Ronde 57: fsize links van vlag, footer-switches, palet-sub
+   uitklapbaar, menu-sub verborgen, header boven de lijn. */
+.ctrls{justify-self:end}
+.fsize{position:static;margin:0}
+.palette__sub{display:none!important}
+.palette__group.open .palette__sub{display:inline-flex!important}
+.top__in{height:auto;min-height:78px;padding-top:6px;padding-bottom:6px}
+body.dlc-scrolled .top__in{min-height:74px}
+.nav__row{display:flex;align-items:center;justify-content:center;gap:8px}
+.nav__row--sub{display:none;margin-left:38%;justify-content:flex-start}
+body.nav-open .nav__row--sub.show{display:flex}
+.nav__row--sub a{font-size:.82em;opacity:.85;padding:4px 0}
+.nav__tog{background:none;border:1px solid var(--line);color:inherit;
+border-radius:50%;width:30px;height:30px;cursor:pointer;font-size:15px}
+.foot__ctrls{display:inline-flex;gap:14px;align-items:center}
+.fsize--foot{position:static}
+.foot__langs button{background:none;border:1px solid var(--band-line);
+color:inherit;padding:4px 7px;cursor:pointer;font:inherit}
+@media (max-width:768px){.fsize{position:static}}
 </style>
 <script type="application/ld+json">
 {
@@ -839,24 +858,11 @@ justify-content:center;overflow:hidden}
 <button type="button" class="palette__sub" data-theme="ai" aria-selected="false" title="AI felgroen" aria-label="Thema AI felgroen"><i style="background:#00FFD0"></i><small>ai</small></button>
 </span>
 </div>
-<nav class="nav" id="nav" aria-label="Hoofdmenu"></nav>
-<div class="ctrls">
-<div class="fsize" role="group" aria-label="Tekstgrootte"><button type="button" id="fsMinus" aria-label="Tekst kleiner">−</button><span id="fsLabel" aria-live="polite">+2+</span><button type="button" id="fsPlus" aria-label="Tekst groter">+</button></div>
-<div class="dd" id="ddLang">
-<button class="dd__btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Taal kiezen"><span id="langFlag" aria-hidden="true"></span></button>
-<ul class="dd__menu dd__menu--lang" role="listbox" aria-label="Taal">
-<li><button type="button" role="option" data-lang="nl" aria-selected="true">NL</button></li>
-<li><button type="button" role="option" data-lang="en" aria-selected="false">EN</button></li>
-<li><button type="button" role="option" data-lang="de" aria-selected="false">DE</button></li>
-<li><button type="button" role="option" data-lang="fr" aria-selected="false">FR</button></li>
-<li><button type="button" role="option" data-lang="es" aria-selected="false">ES</button></li>
-<li class="dd__note" id="langNote">Vertaalde versie volgt</li>
-</ul></div>
 </div></div></header>
 <main id="app"></main>
 <div class="strip" id="strip"></div>
 <footer class="foot"><div class="foot__in">
-<div class="foot__meta"><span class="foot__brand" id="footBrand"></span><span class="foot__tag" id="footTagline"></span><span id="copyright"></span><a href="#stack">Stack</a><a href="./llms.txt">llms.txt</a><a href="#top">Home ↑</a></div>
+<div class="foot__meta"><span class="foot__brand" id="footBrand"></span><span class="foot__tag" id="footTagline"></span><span id="copyright"></span><a href="#stack">Stack</a><a href="./llms.txt">llms.txt</a><a href="#top">Home ↑</a><span class="foot__ctrls"><span class="fsize fsize--foot" role="group" aria-label="Tekstgrootte"><button type="button" data-fs="-1" aria-label="Tekst kleiner">−</button><span class="fsLabel2" aria-live="polite">+3++</span><button type="button" data-fs="1" aria-label="Tekst groter">+</button></span><span class="foot__langs"><button type="button" data-lang2="nl">NL</button><button type="button" data-lang2="en">EN</button><button type="button" data-lang2="de">DE</button><button type="button" data-lang2="fr">FR</button><button type="button" data-lang2="es">ES</button></span></span></div>
 </div></footer>
 <noscript><p style="padding:24px">Deze pagina heeft JavaScript nodig om de inhoud uit content.json te tonen.</p></noscript>
 <!-- INHOUD: exact de aangeleverde JSON. Dit is de enige bron voor alle teksten hieronder.
@@ -1009,7 +1015,8 @@ if(md) md.setAttribute('content', S.seo.description);
 document.getElementById('brand').innerHTML = '<svg class="logo1" role="img" aria-label="datalabcoach logo"><use href="#logo-badge"/></svg>';
 document.getElementById('nav').innerHTML = S.navigation.map(function(n){
 var sub=(n.code==='02'||n.code==='05')?' class="nav__sub"':'';
-return '<a'+sub+' href="'+esc(n.href)+'"><span class="n">'+esc(n.code)+'</span>'+esc(n.label)+'</a>';
+var tog=(n.code==='01'||n.code==='04')?'<button type="button" class="nav__tog" data-tog="'+n.code+'" aria-expanded="false" aria-label="Submenu uitklappen">▾</button>':'';
+return '<span class="nav__row'+(sub?' nav__row--sub':'')+'"><a'+sub+' href="'+esc(n.href)+'"><span class="n">'+esc(n.code)+'</span>'+esc(n.label)+'</a>'+tog+'</span>';
 }).join('') + '<a class="nav__home" href="#top">Home</a>';
 document.getElementById('footBrand').innerHTML = '<svg class="logo1" role="img" aria-label="datalabcoach logo"><use href="#logo-badge"/></svg>';
 document.getElementById('copyright').textContent = S.copyright;
@@ -1698,6 +1705,26 @@ if(minus) minus.addEventListener('click',function(){ if(idx>0){idx--;apply();} }
 if(plus) plus.addEventListener('click',function(){ if(idx<standen.length-1){idx++;apply();} });
 apply();
 })();
+</script>
+
+<script>
+/* Ronde 57 interacties */
+document.querySelectorAll('.palette__group > button:first-child').forEach(function(b){
+ b.addEventListener('click',function(){b.parentElement.classList.toggle('open');});});
+document.addEventListener('click',function(e){
+ var t=e.target.closest('.nav__tog');
+ if(t){var row=t.closest('.nav__row').nextElementSibling;
+  if(row){row.classList.toggle('show');
+   t.setAttribute('aria-expanded',row.classList.contains('show'));}}
+ var f=e.target.closest('[data-fs]');
+ if(f){var id=f.dataset.fs==='1'?'fsPlus':'fsMinus';
+  document.getElementById(id).click();
+  setTimeout(function(){document.querySelector('.fsLabel2').textContent=
+   document.getElementById('fsLabel').textContent;},50);}
+ var l=e.target.closest('[data-lang2]');
+ if(l){var b=document.querySelector('#ddLang [data-lang="'+l.dataset.lang2+'"]');
+  if(b)b.click();}
+});
 </script>
 </body>
 </html>

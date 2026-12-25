@@ -4,7 +4,7 @@
 // Mee: index.html + content.json + content.en.json + llms.txt.
 // Alleen draaien na Bens expliciete go, met DEPLOY_GO=ja in de omgeving:
 //   DEPLOY_GO=ja node deploy-pages.mjs
-import { readFileSync, writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { gzipSync } from "node:zlib";
 import { execFileSync } from "node:child_process";
@@ -31,6 +31,13 @@ const files = [
   { rel: "llms.txt", contentType: "text/plain; charset=utf-8" },
   { rel: "robots.txt", contentType: "text/plain; charset=utf-8" },
 ];
+files.push({ rel: "sitemap.xml", contentType: "text/xml; charset=utf-8" });
+if (existsSync(join(here, "pagina"))) {
+  for (const d of readdirSync(join(here, "pagina"))) {
+    files.push({ rel: "pagina/" + d + "/index.html",
+      contentType: "text/html; charset=utf-8" });
+  }
+}
 for (const f of files) {
   const bytes = readFileSync(join(here, f.rel));
   f.hash = createHash("sha256").update(bytes).digest("hex").slice(0, 32);
