@@ -14,7 +14,7 @@
       },
       {
         "code": "01.1",
-        "label": "Lessen",
+        "label": "Bekijk wat je leert",
         "href": "#werk"
       },
       {
@@ -24,7 +24,7 @@
       },
       {
         "code": "02.1",
-        "label": "Assistent",
+        "label": "AI (concierge werknemer) assistent / Chatbot",
         "href": "#assistent"
       },
       {
@@ -34,7 +34,7 @@
       },
       {
         "code": "03.1",
-        "label": "Contact",
+        "label": "Plan gratis intake (20 minuten)",
         "href": "#contact"
       }
     ],

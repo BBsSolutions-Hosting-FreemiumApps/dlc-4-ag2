@@ -1,5 +1,11 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — Ronde 69: sublabels gelijk aan hero-knoppen
+- 01.1 Bekijk wat je leert, 02.1 AI (concierge werknemer)
+  assistent / Chatbot, 03.1 Plan gratis intake (20 minuten).
+- Uitklapknoppen tonen dezelfde tekst. Alleen NL aangepast;
+  andere talen houden hun vertaling.
+
 ## 25 dec 2026 — Ronde 68: vergrootglas boven +/-, subs ingeklapt
 - Vergrootglas staat boven de +/- zoals KLEUR boven de
   bolletjes.
