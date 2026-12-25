@@ -1495,7 +1495,7 @@
     {
       "order": 14,
       "slug": "netcup-vps",
-      "name": "Eigen VPS (Netcup)",
+      "name": "Own VPS (Netcup)",
       "group": "Hosting & servers",
       "plainName": "your own piece of server",
       "what": "Your own virtual server where I run websites, automation and tools. I manage five of them, each with its own job.",
@@ -1858,7 +1858,7 @@
     {
       "order": 30,
       "slug": "muse",
-      "name": "Muse assistent",
+      "name": "Muse assistant",
       "group": "AI team",
       "plainName": "the personal assistant",
       "what": "My assistant for calendar, email, admin, reminders and checking results.",
@@ -1899,7 +1899,7 @@
     {
       "order": 32,
       "slug": "vibe",
-      "name": "Vibe van Mistral",
+      "name": "Vibe by Mistral",
       "group": "AI team",
       "plainName": "the French AI, free version",
       "what": "Vibe is Mistral's AI assistant from France, formerly Le Chat. I use the free version; I deliberately stopped my paid subscription because free turned out to be enough for my use.",
@@ -2133,7 +2133,7 @@
     {
       "order": 42,
       "slug": "gestopt",
-      "name": "Bewust gestopt of gratis",
+      "name": "Deliberately stopped or free",
       "group": "Office & files",
       "plainName": "choose with costs in mind",
       "what": "Tools I used and deliberately stopped, phased out or brought back to free: Vibe by Mistral now runs for free, Devin is stopping, and Cline has become part of Replit.",

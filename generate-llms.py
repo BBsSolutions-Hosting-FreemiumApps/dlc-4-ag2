@@ -4,6 +4,20 @@ import json, pathlib
 base = pathlib.Path(__file__).parent
 c = json.loads((base / "content.json").read_text(encoding="utf-8"))
 site = "https://datalabcoach.nl"
+navigation = c["siteSettings"]["navigation"]
+nav_labels = {item["href"]: item["label"] for item in navigation}
+pricing = ", ".join(
+    f"{tier['name']} {tier['priceLabel'].replace(' incl. btw', '')}"
+    for tier in sorted(c["pricingTiers"], key=lambda x: x["order"])
+)
+page_descriptions = {
+    "#werk": "Zes dingen die je leert, in volgorde van pijn: domein en DNS, eigen VPS, GitHub en Cloudflare, WordPress en Crocoblock, Divi en Astra, headless Astro en Payload CMS.",
+    "#assistent": "Een persoonlijke assistent die nooit slaapt, jij blijft de baas. Voorbeelden: aanvragen opvangen, agenda en opvolging, administratie klaarzetten, dagstart in één bericht. Tools: n8n, Composio, Make.com, Zapier.",
+    "#mensentaal": "Dure woorden, gewone dingen. DIY, DNS, VPS, CMS, CRM en headless uitgelegd zonder jargon.",
+    "#aanpak": "Gratis intake (20 min), samen doen met scherm delen, checklist, zelf verder.",
+    "#tarief": "Eerst helderheid, dan één vast bedrag. Kickstart-sessie, Boost-traject, begeleiding op afstand en CMS/CRM-uitbreiding. Prijzen incl. btw: " + pricing + ". Het exacte bedrag wordt vooraf afgesproken na de gratis intake.",
+    "#contact": "Vertel in twee zinnen waar je vastloopt. E-mail: info@datalabcoach.nl. Reactie binnen 1 werkdag, online 1-op-1.",
+}
 
 lines = [
 "# datalabcoach.nl",
@@ -15,22 +29,37 @@ lines = [
 "## Pagina's",
 "",
 f"- [Home]({site}/#top): Je kunt het zelf. Ik zorg dat het live komt.",
-f"- [Werk]({site}/#werk): Zes dingen die je leert, in volgorde van pijn: domein en DNS, eigen VPS, GitHub en Cloudflare, WordPress en Crocoblock, Divi en Astra, headless Astro en Payload CMS.",
-f"- [Assistent]({site}/#assistent): Een persoonlijke assistent die nooit slaapt, jij blijft de baas. Voorbeelden: aanvragen opvangen, agenda en opvolging, administratie klaarzetten, dagstart in één bericht. Tools: n8n, Composio, Make.com, Zapier.",
-f"- [Mensentaal]({site}/#mensentaal): Dure woorden, gewone dingen. DIY, DNS, VPS, CMS, CRM en headless uitgelegd zonder jargon.",
-f"- [Aanpak]({site}/#aanpak): Gratis intake (20 min), samen doen met scherm delen, checklist, zelf verder.",
-f"- [Tarief]({site}/#tarief): Eerst helderheid, dan één vast bedrag. Kickstart-sessie, Boost-traject, begeleiding op afstand en CMS/CRM-uitbreiding. Prijzen incl. btw: Kickstart € 27,50, Boost-traject € 135–265, Op afstand € 19,50, CMS · CRM € 250–400. Het exacte bedrag wordt vooraf afgesproken na de gratis intake.",
-f"- [Contact]({site}/#contact): Vertel in twee zinnen waar je vastloopt. E-mail: info@datalabcoach.nl. Reactie binnen 1 werkdag, online 1-op-1.",
-f"- [Stack]({site}/#stack): De hele stack, wat gratis is, waar de kosten zitten en hoe het wordt aangeleerd. Alleen via de footer en de klikbare tekstband, niet in het hoofdmenu.",
-"",
-"## Dienstpagina's (submenu onder Werk)",
-"",
-"Elk van de zes Werk-onderdelen heeft een eigen pagina met superduidelijke uitleg: wat het is, wat we samen doen, de technische termen in gewone taal, wat de klant eraan heeft en wat gratis of betaald is. Technische woorden linken op de site naar de toolpagina's hieronder.",
 "",
 ]
+for item in navigation:
+    lines.append(f"- [{item['label']}]({site}/{item['href']}): {page_descriptions[item['href']]}")
+lines += [
+f"- [Stack]({site}/#stack): De hele stack, wat gratis is, waar de kosten zitten en hoe het wordt aangeleerd. Alleen via de footer en de klikbare tekstband, niet in het hoofdmenu.",
+"",
+f"## Dienstpagina's (submenu onder {nav_labels['#werk']})",
+"",
+f"Elk van de zes {nav_labels['#werk']}-onderdelen heeft een eigen pagina met superduidelijke uitleg: wat het is, wat we samen doen, de technische termen in gewone taal, wat de klant eraan heeft en wat gratis of betaald is. Technische woorden linken op de site naar de toolpagina's hieronder.",
+"",
+]
+
+def detail_text(item):
+    blocks = " ".join(f"{b['title']}: {b['text']}" for b in item["detailBlocks"])
+    return f"{item['detailIntro']} {blocks}"
+
 for sv in sorted(c["services"], key=lambda x: x["order"]):
-    blocks = " ".join(f"{b['title']}: {b['text']}" for b in sv["detailBlocks"])
-    lines.append(f"- [{sv['code']} {sv['title']}]({site}/#dienst-{sv['slug']}): {sv['detailIntro']} {blocks}")
+    lines.append(f"- [{sv['code']} {sv['title']}]({site}/#dienst-{sv['slug']}): {detail_text(sv)}")
+
+lines += ["", f"## Voorbeeldpagina's (submenu onder {nav_labels['#assistent']})", ""]
+for example in sorted(c["assistantExamples"], key=lambda x: x["order"]):
+    lines.append(f"- [{example['title']}]({site}/#voorbeeld-{example['slug']}): {detail_text(example)}")
+
+lines += ["", f"## Stappagina's (submenu onder {nav_labels['#aanpak']})", ""]
+for step in sorted(c["processSteps"], key=lambda x: x["order"]):
+    lines.append(f"- [0{step['stepNumber']} {step['title']}]({site}/#stap-{step['slug']}): {detail_text(step)}")
+
+lines += ["", f"## Tariefpagina's (submenu onder {nav_labels['#tarief']})", ""]
+for tier in sorted(c["pricingTiers"], key=lambda x: x["order"]):
+    lines.append(f"- [{tier['name']}, {tier['priceLabel']}]({site}/#tarief-{tier['slug']}): {detail_text(tier)}")
 lines += [
 "",
 "## Stack-pagina's (submenu onder Stack)",
@@ -46,7 +75,7 @@ for t in sorted(c["stackTools"], key=lambda x: x["order"]):
         lines += [f"### {group}", ""]
     official = "; ".join(f"[{l['label']}]({l['url']})" for l in t.get("officialLinks", [])) or "eigen bouw, geen officiële website"
     lines.append(f"- [{t['name']}]({site}/#tool-{t['slug']}): {t['plainName']}. {t['what']} Voor de klant: {t['benefit']} Kosten: {t['cost']} Samen leren: {t['learn']} Officiële website: {official}.")
-lines += ["", "## Termen in mensentaal (submenu onder Mensentaal)", ""]
+lines += ["", f"## Termen in mensentaal (submenu onder {nav_labels['#mensentaal']})", ""]
 for g in sorted(c["glossary"], key=lambda x: x["order"]):
     lines.append(f"- [{g['term']}]({site}/#term-{g['slug']}): {g['plainName']}. {g['summary']} {g['practicalNote']}")
 lines += [

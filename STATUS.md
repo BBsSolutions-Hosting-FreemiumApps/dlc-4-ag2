@@ -130,10 +130,8 @@ dlc-4-ag2.bbss.pro; live index.html is byte-identiek aan
 - [ ] Ronde 57-62 squash-gemerged (t/m main 78458fd), niet live;
       wacht op Bens upload-go (stage 5)
 - [x] EN afgemaakt in ronde 43 (main 6d0000f)
-- [ ] EN-restpunten (S-07): 4 stackTools-namen in content.en.json
-      en Nederlandse UI-teksten in EN-modus van index.html
-      (aria-labels, thema's, formulier, "Persoonlijke assistent");
-      fix volgt in Fase 1 PR 4
+- [x] EN-restpunten (S-07): gefixt in Fase 1 PR 4
+      (4 toolnamen + UI-labels EN; DE/FR/ES UI-labels blijven NL zoals nu).
 - [ ] Repo is publiek en GitHub Pages beweegt mee met main;
       privé maken / Pages uitzetten is Bens instellingskeuze
       (S-04, CHECK voor Ben)
