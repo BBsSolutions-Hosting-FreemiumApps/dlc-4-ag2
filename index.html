@@ -742,6 +742,17 @@ body.nav-open .nav{position:static;grid-column:1/-1;grid-row:2;
  padding:14px 28px 20px;margin-top:2px;
  max-height:calc(100dvh - 110px);overflow-y:auto;
  overscroll-behavior:contain}
+/* Ronde 65: KLEUR boven de bolletjes, palet meer naar links,
+   loep-met-A bij tekstgrootte helemaal rechts (geen zoekicoon;
+   zoeken/chatbot komt later apart). */
+@media (min-width:981px){
+ #ddTheme{flex-wrap:wrap;justify-content:center;row-gap:1px;
+  margin-right:178px}
+ .palette__label{flex-basis:100%;text-align:center;margin:0}
+ .fsize__icon{display:inline-flex;align-items:center;
+  color:var(--muted);margin:0 1px 0 5px}
+}
+@media (max-width:980px){.fsize__icon{display:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -904,7 +915,7 @@ body.nav-open .nav{position:static;grid-column:1/-1;grid-row:2;
 <div class="brandwrap"><a class="mark" href="#top" id="brand" aria-label="datalabcoach, naar boven"></a><button class="burger" id="burger" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="nav" aria-label="Menu openen"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button></div>
 <nav class="nav" id="nav" aria-label="Hoofdmenu"></nav>
 <div class="ctrls">
-<div class="fsize" role="group" aria-label="Tekstgrootte"><button type="button" id="fsMinus" aria-label="Tekst kleiner">−</button><span id="fsLabel" aria-live="polite">+2+</span><button type="button" id="fsPlus" aria-label="Tekst groter">+</button></div>
+<div class="fsize" role="group" aria-label="Tekstgrootte" title="Tekst groter of kleiner (geen zoeken)"><span class="fsize__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="6.5"/><line x1="15" y1="15" x2="20.5" y2="20.5"/><text x="10" y="13.6" text-anchor="middle" font-size="8.5" font-weight="700" fill="currentColor" stroke="none" font-family="inherit">A</text></svg></span><button type="button" id="fsMinus" aria-label="Tekst kleiner">−</button><span id="fsLabel" aria-live="polite">+2+</span><button type="button" id="fsPlus" aria-label="Tekst groter">+</button></div>
 <div class="dd" id="ddLang">
 <button class="dd__btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Taal kiezen"><span id="langFlag" aria-hidden="true"></span></button>
 <ul class="dd__menu dd__menu--lang" role="listbox" aria-label="Taal">
@@ -1512,7 +1523,18 @@ ev.preventDefault(); dlcToggleNav(dlcBrand); dlcUpdateLogo();
 }
 });
 var dlcScrollTick=false;
+var dlcNavScrollY=null;
 dlcApp.addEventListener('scroll',function(){
+/* Ronde 65: uitgeklapt menu verdwijnt zodra je scrolt. */
+if(document.body.classList.contains('nav-open')){
+ if(dlcNavScrollY===null) dlcNavScrollY=dlcApp.scrollTop;
+ else if(Math.abs(dlcApp.scrollTop-dlcNavScrollY)>12){
+  document.body.classList.remove('nav-open'); dlcNavScrollY=null;
+  var bb=document.getElementById('burger');
+  if(bb){ bb.setAttribute('aria-expanded','false');
+   bb.setAttribute('aria-label',(window.dlcUI||{}).menuOpen||'Menu openen'); }
+ }
+}else dlcNavScrollY=null;
 if(dlcScrollTick) return; dlcScrollTick=true;
 requestAnimationFrame(function(){ dlcScrollTick=false; dlcUpdateLogo(); });
 },{passive:true});
