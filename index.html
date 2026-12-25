@@ -711,6 +711,23 @@ body.nav-open .top{position:sticky;top:0;z-index:40}
 }
 /* Ronde 62: hero-zin datalabcoach.nl weg op mobiel/tablet. */
 @media (max-width:980px){.hero__kicker{display:none}}
+/* Ronde 63: desktop header omgedraaid en netjes.
+   Vlag links, kleur + tekstgrootte rechts als één rustige groep. */
+@media (min-width:981px){
+ #ddLang{grid-column:1;grid-row:1;justify-self:start}
+ #ddLang .dd__menu{left:0;right:auto}
+ #ddTheme{grid-column:3;grid-row:1;justify-self:end;
+  align-items:center;gap:10px;margin-right:132px}
+ .palette__label{margin-right:4px}
+ .palette button{gap:3px;padding:3px 2px}
+ .palette button i{width:22px;height:22px}
+ .fsize{grid-column:3;grid-row:1;justify-self:end;
+  height:38px;border-radius:999px;padding:0 4px}
+ .fsize button{width:30px;font-size:1.05rem}
+ .fsize span{min-width:54px}
+ .palette__group{flex-direction:row;align-items:center;gap:10px}
+ .palette__sub{margin-left:0}
+}
 </style>
 <script type="application/ld+json">
 {

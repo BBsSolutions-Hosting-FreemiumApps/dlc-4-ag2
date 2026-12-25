@@ -1,5 +1,10 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — Ronde 63: desktop header vlag links, kleur rechts
+- Desktop (>980px): vlag/taalswitch links, kleurpalet en
+  tekstgrootte (- ++IV++ +) rechts als één nette groep, geen
+  overlap meer linksboven. Tablet/mobiel ongewijzigd.
+
 ## 25 dec 2026 — Docs: S-04 als geaccepteerde uitzondering vastgelegd
 - Bens besluit optie c: repo blijft publiek, GitHub Pages blijft
   aan en publiceert main inclusief interne docs. Vastgelegd in
