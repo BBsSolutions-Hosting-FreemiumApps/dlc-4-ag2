@@ -1,5 +1,13 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — Cloudflare Git-deploy voorbereid (dlc-4-ag2-git)
+- scripts/build-dist.mjs bouwt dist/ met alleen publieke bestanden
+  (allowlist gelijk aan deploy-pages.mjs): index.html, content*.json,
+  llms.txt, robots.txt, sitemap.xml, pagina/*/index.html en eventuele
+  assets/_headers/_redirects. Interne docs en stages/ blijven buiten dist/.
+- dist/ in .gitignore. Nieuw Pages-project dlc-4-ag2-git via Git-koppeling;
+  geen custom domains verhuisd, datalabcoach.nl ongemoeid.
+
 ## 25 dec 2026 — Fase 1 PR 4: EN-restpunten en llms-generator (S-07, S-09)
 - Vier stackTool-namen vertaald; EN-modus heeft Engelse UI-labels,
   DE/FR/ES UI-labels blijven Nederlands.

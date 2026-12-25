@@ -16,6 +16,7 @@ Een nieuwe ronde krijgt eerst hier een regel, dan pas bouwen.
 | Fase 1 audit-fixes | gemerged (PR #61/#62/#64/#65, main d592482), niet geüpload | 4 Audit | Bens upload-go |
 | S-04, S-08 | CHECK | 4 Audit | Bens besluit |
 | 57-62 | gemerged (main 78458fd), niet live | 5 Live | Bens upload-go |
+| Cloudflare Git-deploy dlc-4-ag2-git | PR open, niet gemerged | 5 Live | Bens merge-go |
 
 Afgerond in stage 5: t/m ronde 56. Ronde 48 (114fe2d, #48) en
 ronde 49-56 (t/m 4a4b990, #55) staan op main en zijn live op
