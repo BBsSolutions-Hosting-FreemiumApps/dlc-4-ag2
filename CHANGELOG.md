@@ -1,5 +1,12 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — Ronde 66: menu-herindeling + oranje gloed in grijs thema
+- Menu: Aanpak met Lessen eronder, Jargon met Assistent
+  eronder, Tarief met Contact eronder; subs altijd zichtbaar.
+  Hero-CTA's gaan al direct naar Lessen/Assistent/Contact.
+- Grijs thema: oranje gloedrand om blokken bij hover/klik,
+  overal op de site op dezelfde manier.
+
 ## 25 dec 2026 — Ronde 65: KLEUR boven bolletjes, loep bij tekstgrootte, menu sluit bij scroll
 - Desktop: woord KLEUR staat boven de kleurbolletjes, het
   palet staat meer naar links met meer lucht tot de

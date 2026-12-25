@@ -8,6 +8,11 @@
     "copyright": "© 2026 datalabcoach.nl",
     "navigation": [
       {
+        "code": "04",
+        "label": "Approach",
+        "href": "#aanpak"
+      },
+      {
         "code": "01",
         "label": "Lessons",
         "href": "#werk"
@@ -21,11 +26,6 @@
         "code": "03",
         "label": "Assistant",
         "href": "#assistent"
-      },
-      {
-        "code": "04",
-        "label": "Approach",
-        "href": "#aanpak"
       },
       {
         "code": "05",
