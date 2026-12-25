@@ -632,13 +632,28 @@ box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
 @keyframes palettePulse{0%,100%{box-shadow:0 0 0 0 transparent}
 50%{box-shadow:0 0 0 5px var(--accent)}}
 .palette.blink button i{animation:palettePulse 1.6s ease-in-out 6}
-.fsize{margin-left:210px}
+.fsize{margin-left:190px}
 html[data-theme="ereader"]{--line:rgba(16,15,14,.55);
 --band-line:rgba(16,15,14,.5)}
-@media (max-width:980px){.fsize{margin-left:0}
+@media (max-width:980px){.fsize{margin-left:125px}
 .palette__label,.palette button small{display:none}
 .palette button i{width:17px;height:17px}}
 @media (max-width:768px){.brandwrap .logo1{height:36px;width:81px}}
+/* Ronde 56: logo nog 1,5x groter, vlag vullend groter,
+   palet met submenu licht onder grijs, ai onder donker. */
+.brandwrap .logo1{height:68px;width:153px}
+body.dlc-scrolled .brandwrap .logo1{height:54px;width:122px}
+.foot__brand .logo1{height:90px;width:205px}
+.palette{align-items:flex-start}
+.palette__group{display:inline-flex;flex-direction:column;gap:2px}
+.palette__sub{margin-left:10px}
+.palette__sub i{width:15px;height:15px}
+#ddLang .dd__btn{width:44px;height:36px;padding:0;
+justify-content:center;overflow:hidden}
+#langFlag{display:block;line-height:0}
+#langFlag svg{width:36px;height:24px;display:block}
+@media (max-width:768px){.fsize{margin-left:0}.brandwrap .logo1{height:54px;width:122px}
+.palette__sub i{width:13px;height:13px}}
 </style>
 <script type="application/ld+json">
 {
@@ -814,12 +829,29 @@ html[data-theme="ereader"]{--line:rgba(16,15,14,.55);
 </ul></div>
 <div class="palette" id="ddTheme" role="group" aria-label="Kleur kiezen, 5 keuzes">
 <span class="palette__label">kleur</span>
-<button type="button" data-theme="light" aria-selected="true" title="Licht" aria-label="Thema Licht"><i style="background:#ECE8E0"></i><small>licht</small></button>
+<span class="palette__group">
 <button type="button" data-theme="ereader" aria-selected="false" title="Grijs" aria-label="Thema Grijs"><i style="background:#98968E"></i><small>grijs</small></button>
+<button type="button" class="palette__sub" data-theme="light" aria-selected="true" title="Licht" aria-label="Thema Licht"><i style="background:#ECE8E0"></i><small>licht</small></button>
+</span>
 <button type="button" data-theme="warm" aria-selected="false" title="Warm" aria-label="Thema Warm"><i style="background:#E2774D"></i><small>warm</small></button>
-<button type="button" data-theme="dark" aria-selected="false" title="Omgekeerd" aria-label="Thema Omgekeerd"><i style="background:#121212"></i><small>donker</small></button>
-<button type="button" data-theme="ai" aria-selected="false" title="AI" aria-label="Thema AI"><i style="background:#00FFD0"></i><small>ai</small></button>
+<span class="palette__group">
+<button type="button" data-theme="dark" aria-selected="false" title="Donker" aria-label="Thema Donker"><i style="background:#121212"></i><small>donker</small></button>
+<button type="button" class="palette__sub" data-theme="ai" aria-selected="false" title="AI felgroen" aria-label="Thema AI felgroen"><i style="background:#00FFD0"></i><small>ai</small></button>
+</span>
 </div>
+<nav class="nav" id="nav" aria-label="Hoofdmenu"></nav>
+<div class="ctrls">
+<div class="fsize" role="group" aria-label="Tekstgrootte"><button type="button" id="fsMinus" aria-label="Tekst kleiner">−</button><span id="fsLabel" aria-live="polite">+2+</span><button type="button" id="fsPlus" aria-label="Tekst groter">+</button></div>
+<div class="dd" id="ddLang">
+<button class="dd__btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Taal kiezen"><span id="langFlag" aria-hidden="true"></span></button>
+<ul class="dd__menu dd__menu--lang" role="listbox" aria-label="Taal">
+<li><button type="button" role="option" data-lang="nl" aria-selected="true">NL</button></li>
+<li><button type="button" role="option" data-lang="en" aria-selected="false">EN</button></li>
+<li><button type="button" role="option" data-lang="de" aria-selected="false">DE</button></li>
+<li><button type="button" role="option" data-lang="fr" aria-selected="false">FR</button></li>
+<li><button type="button" role="option" data-lang="es" aria-selected="false">ES</button></li>
+<li class="dd__note" id="langNote">Vertaalde versie volgt</li>
+</ul></div>
 </div></div></header>
 <main id="app"></main>
 <div class="strip" id="strip"></div>
@@ -1648,7 +1680,7 @@ loadLang(['en','de','fr','es'].indexOf(startLang)>=0?startLang:'nl');
 (function(){
 var standen=[
 {label:'0',pct:88},{label:'+1',pct:94},{label:'+2+',pct:100},
-{label:'+3++',pct:112},{label:'++IV++',pct:125}];
+{label:'+3++',pct:112},{label:'++IV++',pct:125},{label:'++V++++',pct:140}];
 var idx=(window.innerWidth>768)?3:2;
 try{ var saved=parseInt(localStorage.getItem('dlc-fontsize'),10);
 if(saved>=0&&saved<standen.length) idx=saved; }catch(e){}
