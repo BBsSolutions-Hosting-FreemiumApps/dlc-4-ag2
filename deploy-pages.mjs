@@ -91,7 +91,7 @@ const missingAssets = assets.filter(a => prep.missing.includes(a.hash));
 const batches = [];
 let batch = [], batchSize = 0;
 for (const a of missingAssets) {
-  if (batch.length && batchSize + a.b64.length > 350000) {
+  if (batch.length && batchSize + a.b64.length > 60000) {
     batches.push(batch); batch = []; batchSize = 0;
   }
   batch.push(a); batchSize += a.b64.length;
