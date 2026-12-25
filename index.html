@@ -688,6 +688,9 @@ color:inherit;padding:4px 7px;cursor:pointer;font:inherit}
 }
 @keyframes palBlink{50%{filter:brightness(1.5)}}
 @media (min-width:981px){.nav__langs{display:none}}
+/* Ronde 59: menu blijft open tijdens scrollen. */
+body.nav-open .nav{max-height:calc(100dvh - 90px);overflow-y:auto}
+body.nav-open .top{position:sticky;top:0;z-index:40}
 </style>
 <script type="application/ld+json">
 {
@@ -1551,7 +1554,10 @@ dlcToggleNav(dlcBurger); dlcUpdateLogo();
 if(dlcNav) dlcNav.addEventListener('click',function(ev){
 if(ev.target.closest('a')) dlcCloseNav();
 });
+var dlcDownY=null;
+document.addEventListener('pointerdown',function(ev){dlcDownY=ev.clientY;});
 document.addEventListener('click',function(ev){
+if(dlcDownY!==null && Math.abs(ev.clientY-dlcDownY)>8) return;
 if(document.body.classList.contains('nav-open') &&
 !ev.target.closest('#nav') && !ev.target.closest('#burger') && !ev.target.closest('#brand')) dlcCloseNav();
 });
