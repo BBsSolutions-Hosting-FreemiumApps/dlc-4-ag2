@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 25 dec 2026 — ronde 60: +/- kleiner
+- Kleur links van +/-, deploy in batches.
+- Niet gemerged, niet geupload naar Cloudflare.
+
 ## 25 dec 2026 — ronde 59: menu blijft open
 - Scroll-aanraking sluit menu niet.
 - Niet gemerged, niet geupload naar Cloudflare.
