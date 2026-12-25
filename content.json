@@ -15,7 +15,8 @@
       {
         "code": "01.1",
         "label": "Bekijk wat je leert",
-        "href": "#werk"
+        "href": "#werk",
+        "shortLabel": "Lessen"
       },
       {
         "code": "02",
@@ -25,7 +26,8 @@
       {
         "code": "02.1",
         "label": "AI (concierge werknemer) assistent / Chatbot",
-        "href": "#assistent"
+        "href": "#assistent",
+        "shortLabel": "AI / chatbot"
       },
       {
         "code": "03",
@@ -35,7 +37,8 @@
       {
         "code": "03.1",
         "label": "Plan gratis intake (20 minuten)",
-        "href": "#contact"
+        "href": "#contact",
+        "shortLabel": "Gratis intake"
       }
     ],
     "marquee": [

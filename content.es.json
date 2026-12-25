@@ -14,8 +14,9 @@
       },
       {
         "code": "01.1",
-        "label": "Lecciones",
-        "href": "#werk"
+        "label": "Mira lo que aprendes",
+        "href": "#werk",
+        "shortLabel": "Lecciones"
       },
       {
         "code": "02",
@@ -24,8 +25,9 @@
       },
       {
         "code": "02.1",
-        "label": "Asistente",
-        "href": "#assistent"
+        "label": "Asistente IA (empleado conserje) / Chatbot",
+        "href": "#assistent",
+        "shortLabel": "IA / chatbot"
       },
       {
         "code": "03",
@@ -34,8 +36,9 @@
       },
       {
         "code": "03.1",
-        "label": "Contacto",
-        "href": "#contact"
+        "label": "Reserva una consulta gratuita (20 minutos)",
+        "href": "#contact",
+        "shortLabel": "Consulta gratuita"
       }
     ],
     "marquee": [
