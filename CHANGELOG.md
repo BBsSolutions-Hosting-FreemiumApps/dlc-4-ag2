@@ -1,5 +1,9 @@
 # CHANGELOG — datalabcoach.nl
 
+## 26 dec 2026 — Ronde 71: +/- niet door menu heen
+- Tekstgrootte-knoppen verbergen zodra het menu open staat,
+  op alle formaten. Menu sluiten brengt ze terug.
+
 ## 25 dec 2026 — Ronde 70: korte knoptekst, lange subtekst
 - Uitklapknoppen kort: Lessen, AI / chatbot, Gratis intake.
   Aanklikken klapt de lange subtekst uit zoals ronde 69.
