@@ -1,5 +1,15 @@
 # CHANGELOG — datalabcoach.nl
 
+## 27 dec 2026 — Ronde 72: interactieve voorkant (stap 1)
+- Vier nieuwe schermen: keuzehulp, stack-kiezer, AI-demo en
+  voortgang, in `assets/funnel.js` en `assets/funnel.css`.
+- Teksten in content.json en de vier vertalingen, sleutel `funnel`.
+  `stackTools` heeft nu per tool `costType` en `goals`.
+- Knoppen ernaartoe op Home, Tarief, Stack, Assistent en Aanpak.
+- Geen horizontale overflow meer op smalle schermen bij de
+  grootste tekststand (header en kostenlijst op Stack).
+- Nieuw: `scripts/check-funnel.mjs` controleert talen en advies.
+
 ## 26 dec 2026 — Ronde 71: +/- niet door menu heen
 - Tekstgrootte-knoppen verbergen zodra het menu open staat,
   op alle formaten. Menu sluiten brengt ze terug.

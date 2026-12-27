@@ -799,7 +799,17 @@ body.nav-open .nav a.nav__sub{white-space:normal;text-align:center}
 }
 /* Ronde 71: +/- nooit door het open menu heen. */
 body.nav-open .fsize{display:none!important}
+/* Ronde 72: geen horizontale overflow op smalle schermen met
+   de grootste tekststand (kop en kostenlijst op Stack). */
+@media (max-width:767px){
+ #stack .facts li{display:block}
+ #stack .facts li span{display:block;margin-top:4px;text-align:left;
+  overflow-wrap:anywhere}
+}
+@media (max-width:359px){
+ .brandwrap .logo1,body.dlc-scrolled .brandwrap .logo1{height:36px;width:82px}}
 </style>
+<link rel="stylesheet" href="./assets/funnel.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -993,6 +1003,7 @@ body.nav-open .fsize{display:none!important}
 <noscript><p style="padding:24px">Deze pagina heeft JavaScript nodig om de inhoud uit content.json te tonen.</p></noscript>
 <!-- Inhoud komt via fetch in loadLang() uit content.json (NL) of content.<taal>.json;
 index.html bevat geen sectieteksten. -->
+<script src="./assets/funnel.js"></script>
 <script>
 "use strict";
 var currentShowView = null;
@@ -1186,6 +1197,9 @@ var href = part.slug === 'llms' ? './llms.txt' : (part.slug.indexOf('term-')===0
 return '<a href="' + href + '">' + part.text + '</a>';
 }).join('');
 }
+/* Interactieve voorkant (assets/funnel.js), teksten uit C.funnel. */
+var FN = C.funnel && window.dlcFunnel;
+function funnelEntry(place, href){ return FN ? FN.entry(C, place, href, esc) : ''; }
 var hero =
 '<div class="view view--home" data-view="top"><section class="hero" id="top">'
 + '<div class="hero__kicker rise"><div class="kicker__stack">'
@@ -1197,7 +1211,8 @@ var hero =
 + '<p>'+linkify(H.hero.body)+'</p>'
 + '<div class="hero__cta"><a class="btn btn--solid" href="'+esc(H.hero.primaryCtaHref)+'">'+esc(H.hero.primaryCtaLabel)+' <span aria-hidden="true">→</span></a>'
 + '<a class="btn" href="'+esc(H.hero.secondaryCtaHref)+'">'+esc(H.hero.secondaryCtaLabel)+'</a>'
-+ '<a class="btn" href="#assistent">'+T.assistantBtn+'</a></div></div>'
++ '<a class="btn" href="#assistent">'+T.assistantBtn+'</a>'
++ (FN ? '<a class="btn" href="#keuzehulp">'+esc(C.funnel.links.home)+'</a>' : '')+'</div></div>'
 + '<p class="hero__trust rise">'+linkify(H.hero.trustNote)+'</p></section></div>';
 function tickerGroup(hidden){
 return '<div class="strip__group"'+(hidden?' aria-hidden="true"':'')+'>'
@@ -1220,7 +1235,7 @@ return '<li class="rise" data-slug="'+esc(s.slug)+'"><a href="#dienst-'+esc(s.sl
 var assistent = '<section class="sec view" id="assistent" data-view="assistent" hidden>'
 + '<div class="sec__head"><span class="label">'+esc(H.assistentSection.eyebrow)+'</span>'
 + '<h2>'+headline(H.assistentSection.headline)+'</h2>'
-+ '<p class="sec__intro rise">'+linkify(H.assistentSection.intro)+'</p></div>'
++ '<p class="sec__intro rise">'+linkify(H.assistentSection.intro)+'</p>'+funnelEntry('assistent','ai-demo')+'</div>'
 + '<div class="assist__grid">' + C.assistantExamples.slice().sort(byOrder).map(function(e){
 return '<a class="assist__card rise" href="#voorbeeld-'+esc(e.slug)+'"><h3>'+esc(e.title)+'</h3><p>'+esc(e.description)+'</p><span class="go">'+T.more+' <i aria-hidden="true">→</i></span></a>';
 }).join('') + '</div>'
@@ -1253,7 +1268,7 @@ return '<li><a href="#term-'+esc(g.slug)+'"><h3>'+esc(g.term)+'</h3>'
 var aanpak = '<section class="sec view" id="aanpak" data-view="aanpak" hidden><div class="route__grid">'
 + '<div class="route__head"><span class="label">'+esc(H.aanpakSection.eyebrow)+'</span>'
 + '<h2>'+headline(H.aanpakSection.headline)+'</h2>'
-+ '<p>'+linkify(H.aanpakSection.intro)+'</p></div>'
++ '<p>'+linkify(H.aanpakSection.intro)+'</p>'+funnelEntry('aanpak','voortgang')+'</div>'
 + '<ol class="route__list">' + C.processSteps.slice().sort(byOrder).map(function(p){
 return '<li class="rise"><a href="#stap-'+esc(p.slug)+'"><span class="stepnum">0'+esc(p.stepNumber)+'</span>'
 + '<span class="badge">'+esc(p.badge)+'</span>'
@@ -1263,7 +1278,7 @@ return '<li class="rise"><a href="#stap-'+esc(p.slug)+'"><span class="stepnum">0
 var tarief = '<section class="sec view" id="tarief" data-view="tarief" hidden><div class="sec__head">'
 + '<span class="label">'+esc(H.tariefSection.eyebrow)+'</span>'
 + '<h2>'+headline(H.tariefSection.headline)+'</h2>'
-+ '<p class="sec__intro rise">'+linkify(H.tariefSection.intro)+'</p></div>'
++ '<p class="sec__intro rise">'+linkify(H.tariefSection.intro)+'</p>'+funnelEntry('tarief','keuzehulp')+'</div>'
 + '<div class="fare">' + C.pricingTiers.slice().sort(byOrder).map(function(t){
 var hl = (t.highlights||[]).map(function(x){return esc(x.text);}).join(' · ');
 return '<a class="fare__row rise'+(t.isFeatured?' is-featured':'')+'" data-slug="'+esc(t.slug)+'" href="#tarief-'+esc(t.slug)+'">'
@@ -1276,7 +1291,7 @@ return '<a class="fare__row rise'+(t.isFeatured?' is-featured':'')+'" data-slug=
 var stack = '<section class="sec view" id="stack" data-view="stack" hidden>'
 + '<div class="sec__head"><span class="label">'+esc(H.stackSection.eyebrow)+'</span>'
 + '<h2>'+headline(H.stackSection.headline)+'</h2>'
-+ '<p class="sec__intro rise">'+linkify(H.stackSection.intro)+'</p></div>'
++ '<p class="sec__intro rise">'+linkify(H.stackSection.intro)+'</p>'+funnelEntry('stack','stack-kiezer')+'</div>'
 + '<div class="assist__grid">' + C.stackGroups.slice().sort(byOrder).map(function(g){
 return '<div class="assist__card rise"><h3>'+esc(g.title)+'</h3>'
 + '<p><b>'+linkify(g.tools)+'</b></p><p>'+linkify(g.description)+'</p>'
@@ -1432,7 +1447,9 @@ return '<li>'+esc(f.label)+' <span>'+esc(f.value)+'</span></li>';}).join('')
 + '<a class="btn" href="'+esc(S.mailtoHref)+'">'+esc(H.contactSection.ctaLabel)
 + ' <span aria-hidden="true">→</span></a></div>'
 + '</div></section>';
-document.getElementById('app').innerHTML = hero + werk + assistent + gloss + aanpak + tarief + contact + stack + toolViews + dienstViews + termViews + voorbeeldViews + stapViews + tariefViews;
+document.getElementById('app').innerHTML = hero + werk + assistent + gloss + aanpak + tarief + contact + stack + toolViews + dienstViews + termViews + voorbeeldViews + stapViews + tariefViews
++ (FN ? FN.views(C, {esc:esc, linkify:linkify, headline:headline}) : '');
+if(FN) FN.mount();
 var cf = document.getElementById('contactForm');
 if(cf) cf.addEventListener('submit', function(ev){
 ev.preventDefault();
@@ -1450,7 +1467,8 @@ var VIEWS = ['top','werk','assistent','mensentaal','aanpak','tarief','contact','
 .concat((C.glossary||[]).map(function(g){ return 'term-'+g.slug; }))
 .concat(C.assistantExamples.map(function(e){ return 'voorbeeld-'+e.slug; }))
 .concat(C.processSteps.map(function(p){ return 'stap-'+p.slug; }))
-.concat(C.pricingTiers.map(function(t){ return 'tarief-'+t.slug; }));
+.concat(C.pricingTiers.map(function(t){ return 'tarief-'+t.slug; }))
+.concat(FN ? FN.viewIds(C) : []);
 function showView(){
 var name = (location.hash||'').replace('#','') || 'top';
 if(VIEWS.indexOf(name)<0) name = 'top';

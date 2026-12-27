@@ -1237,6 +1237,11 @@
           "label": "GitHub",
           "url": "https://github.com"
         }
+      ],
+      "costType": "freemium",
+      "goals": [
+        "website",
+        "online"
       ]
     },
     {
@@ -1257,6 +1262,10 @@
           "label": "VS Code",
           "url": "https://code.visualstudio.com"
         }
+      ],
+      "costType": "free",
+      "goals": [
+        "website"
       ]
     },
     {
@@ -1279,6 +1288,10 @@
           "label": "MDN Web Docs",
           "url": "https://developer.mozilla.org"
         }
+      ],
+      "costType": "free",
+      "goals": [
+        "website"
       ]
     },
     {
@@ -1299,6 +1312,10 @@
           "label": "Astro",
           "url": "https://astro.build"
         }
+      ],
+      "costType": "free",
+      "goals": [
+        "website"
       ]
     },
     {
@@ -1319,6 +1336,10 @@
           "label": "Next.js",
           "url": "https://nextjs.org"
         }
+      ],
+      "costType": "free",
+      "goals": [
+        "website"
       ]
     },
     {
@@ -1339,6 +1360,11 @@
           "label": "WordPress",
           "url": "https://wordpress.org"
         }
+      ],
+      "costType": "free",
+      "goals": [
+        "website",
+        "inhoud"
       ]
     },
     {
@@ -1360,6 +1386,11 @@
           "label": "Crocoblock",
           "url": "https://crocoblock.com"
         }
+      ],
+      "costType": "paid",
+      "goals": [
+        "website",
+        "inhoud"
       ]
     },
     {
@@ -1380,6 +1411,10 @@
           "label": "Divi",
           "url": "https://www.elegantthemes.com/gallery/divi/"
         }
+      ],
+      "costType": "paid",
+      "goals": [
+        "website"
       ]
     },
     {
@@ -1405,6 +1440,10 @@
           "label": "Spectra",
           "url": "https://wpspectra.com"
         }
+      ],
+      "costType": "freemium",
+      "goals": [
+        "website"
       ]
     },
     {
@@ -1425,6 +1464,11 @@
           "label": "Elementor",
           "url": "https://elementor.com"
         }
+      ],
+      "costType": "freemium",
+      "goals": [
+        "website",
+        "inhoud"
       ]
     },
     {
@@ -1445,6 +1489,10 @@
           "label": "Payload CMS",
           "url": "https://payloadcms.com"
         }
+      ],
+      "costType": "free",
+      "goals": [
+        "inhoud"
       ]
     },
     {
@@ -1470,6 +1518,10 @@
           "label": "Sveltia CMS",
           "url": "https://github.com/sveltia/sveltia-cms"
         }
+      ],
+      "costType": "free",
+      "goals": [
+        "inhoud"
       ]
     },
     {
@@ -1493,6 +1545,10 @@
           "label": "Cloudflare",
           "url": "https://www.cloudflare.com"
         }
+      ],
+      "costType": "freemium",
+      "goals": [
+        "online"
       ]
     },
     {
@@ -1515,6 +1571,10 @@
           "label": "Netcup",
           "url": "https://www.netcup.com"
         }
+      ],
+      "costType": "paid",
+      "goals": [
+        "online"
       ]
     },
     {
@@ -1535,6 +1595,10 @@
           "label": "Coolify",
           "url": "https://coolify.io"
         }
+      ],
+      "costType": "free",
+      "goals": [
+        "online"
       ]
     },
     {
@@ -1555,6 +1619,10 @@
           "label": "CloudPanel",
           "url": "https://www.cloudpanel.io"
         }
+      ],
+      "costType": "free",
+      "goals": [
+        "online"
       ]
     },
     {
@@ -1575,6 +1643,10 @@
           "label": "Enhance",
           "url": "https://enhance.com"
         }
+      ],
+      "costType": "paid",
+      "goals": [
+        "online"
       ]
     },
     {
@@ -1595,6 +1667,10 @@
           "label": "n8n",
           "url": "https://n8n.io"
         }
+      ],
+      "costType": "freemium",
+      "goals": [
+        "automatiseren"
       ]
     },
     {
@@ -1615,6 +1691,10 @@
           "label": "Make.com",
           "url": "https://www.make.com"
         }
+      ],
+      "costType": "freemium",
+      "goals": [
+        "automatiseren"
       ]
     },
     {
@@ -1635,6 +1715,10 @@
           "label": "Composio",
           "url": "https://composio.dev"
         }
+      ],
+      "costType": "freemium",
+      "goals": [
+        "automatiseren"
       ]
     },
     {
@@ -1655,6 +1739,10 @@
           "label": "Zapier",
           "url": "https://zapier.com"
         }
+      ],
+      "costType": "freemium",
+      "goals": [
+        "automatiseren"
       ]
     },
     {
@@ -1672,7 +1760,12 @@
         "NOD bot",
         "Nod"
       ],
-      "officialLinks": []
+      "officialLinks": [],
+      "costType": "varies",
+      "goals": [
+        "automatiseren",
+        "ai"
+      ]
     },
     {
       "order": 23,
@@ -1693,6 +1786,11 @@
           "label": "Hermes Agent",
           "url": "https://hermes-agent.nousresearch.com"
         }
+      ],
+      "costType": "varies",
+      "goals": [
+        "automatiseren",
+        "ai"
       ]
     },
     {
@@ -1714,6 +1812,10 @@
           "label": "Lumo AI",
           "url": "https://lumo.proton.me"
         }
+      ],
+      "costType": "paid",
+      "goals": [
+        "ai"
       ]
     },
     {
@@ -1746,6 +1848,10 @@
           "label": "OpenAI Codex",
           "url": "https://openai.com/codex/"
         }
+      ],
+      "costType": "freemium",
+      "goals": [
+        "ai"
       ]
     },
     {
@@ -1772,6 +1878,10 @@
           "label": "Google Antigravity",
           "url": "https://antigravity.google/"
         }
+      ],
+      "costType": "freemium",
+      "goals": [
+        "ai"
       ]
     },
     {
@@ -1804,6 +1914,10 @@
           "label": "Claude Code",
           "url": "https://claude.com/product/claude-code"
         }
+      ],
+      "costType": "freemium",
+      "goals": [
+        "ai"
       ]
     },
     {
@@ -1830,6 +1944,10 @@
           "label": "GitHub Codespaces",
           "url": "https://github.com/features/codespaces"
         }
+      ],
+      "costType": "freemium",
+      "goals": [
+        "ai"
       ]
     },
     {
@@ -1856,6 +1974,10 @@
           "label": "Grok Bot",
           "url": "https://x.ai/bot"
         }
+      ],
+      "costType": "freemium",
+      "goals": [
+        "ai"
       ]
     },
     {
@@ -1877,6 +1999,10 @@
           "label": "Muse",
           "url": "https://muse.ai"
         }
+      ],
+      "costType": "paid",
+      "goals": [
+        "ai"
       ]
     },
     {
@@ -1897,6 +2023,11 @@
           "label": "Muse Code",
           "url": "https://dev.meta.ai/products/muse-code"
         }
+      ],
+      "costType": "paid",
+      "goals": [
+        "website",
+        "ai"
       ]
     },
     {
@@ -1924,6 +2055,10 @@
           "label": "Mistral AI",
           "url": "https://mistral.ai"
         }
+      ],
+      "costType": "freemium",
+      "goals": [
+        "ai"
       ]
     },
     {
@@ -1945,6 +2080,10 @@
           "label": "Devin",
           "url": "https://devin.ai"
         }
+      ],
+      "costType": "paid",
+      "goals": [
+        "ai"
       ]
     },
     {
@@ -1967,6 +2106,11 @@
           "label": "Replit",
           "url": "https://replit.com"
         }
+      ],
+      "costType": "freemium",
+      "goals": [
+        "website",
+        "ai"
       ]
     },
     {
@@ -1987,6 +2131,10 @@
           "label": "Perplexity",
           "url": "https://www.perplexity.ai"
         }
+      ],
+      "costType": "freemium",
+      "goals": [
+        "ai"
       ]
     },
     {
@@ -2018,6 +2166,11 @@
           "label": "Google Stitch",
           "url": "https://stitch.withgoogle.com"
         }
+      ],
+      "costType": "freemium",
+      "goals": [
+        "website",
+        "ai"
       ]
     },
     {
@@ -2041,6 +2194,10 @@
           "label": "Google Workspace",
           "url": "https://workspace.google.com"
         }
+      ],
+      "costType": "paid",
+      "goals": [
+        "kantoor"
       ]
     },
     {
@@ -2061,6 +2218,10 @@
           "label": "Proton Drive",
           "url": "https://proton.me/drive"
         }
+      ],
+      "costType": "freemium",
+      "goals": [
+        "kantoor"
       ]
     },
     {
@@ -2081,6 +2242,10 @@
           "label": "Dropbox",
           "url": "https://www.dropbox.com"
         }
+      ],
+      "costType": "freemium",
+      "goals": [
+        "kantoor"
       ]
     },
     {
@@ -2101,6 +2266,10 @@
           "label": "Obsidian",
           "url": "https://obsidian.md"
         }
+      ],
+      "costType": "free",
+      "goals": [
+        "kantoor"
       ]
     },
     {
@@ -2131,6 +2300,11 @@
           "label": "Beeper",
           "url": "https://www.beeper.com"
         }
+      ],
+      "costType": "freemium",
+      "goals": [
+        "automatiseren",
+        "kantoor"
       ]
     },
     {
@@ -2146,7 +2320,319 @@
       "aliases": [
         "deliberately stopped"
       ],
-      "officialLinks": []
+      "officialLinks": [],
+      "costType": "varies",
+      "goals": [
+        "kantoor"
+      ]
     }
-  ]
+  ],
+  "funnel": {
+    "navLabel": "Interactive tools",
+    "views": [
+      {
+        "id": "keuzehulp",
+        "tab": "Find your fit",
+        "headline": "Five questions. One approach that fits.",
+        "intro": "Pick the answer closest to your situation each time. You get one of the four fixed prices as advice."
+      },
+      {
+        "id": "stack-kiezer",
+        "tab": "Stack finder",
+        "headline": "Choose your goal. See what fits.",
+        "intro": "Filter all my tools by cost and by what you want to achieve. Click through for an explanation in plain language."
+      },
+      {
+        "id": "ai-demo",
+        "tab": "AI demo",
+        "headline": "The assistant prepares. You decide.",
+        "intro": "Pick a task, let the assistant prepare a proposal, and decide what happens to it."
+      },
+      {
+        "id": "voortgang",
+        "tab": "Progress",
+        "headline": "Four steps. Tick off what is done.",
+        "intro": "See where you are and what comes next."
+      }
+    ],
+    "links": {
+      "home": "Which approach fits you?",
+      "tarief": "Help me choose",
+      "stack": "Open the stack finder",
+      "assistent": "Try the demo",
+      "aanpak": "Track your progress"
+    },
+    "quiz": {
+      "progress": "Question {n} of {total}",
+      "back": "Previous question",
+      "restart": "Start again",
+      "resultLabel": "This fits you",
+      "whyLabel": "Your answers that point here",
+      "note": "This is a first direction. In the free intake we check whether it is right and agree the price up front.",
+      "tierCta": "View this price",
+      "contactCta": "Book a free intake",
+      "tiebreakQuestion": "doel",
+      "questions": [
+        {
+          "id": "situatie",
+          "question": "Where are you now?",
+          "options": [
+            {
+              "id": "start",
+              "label": "I only have an idea or a domain",
+              "tier": "boost-traject",
+              "points": 2
+            },
+            {
+              "id": "vast",
+              "label": "Something is there, but I am stuck on one thing",
+              "tier": "kickstart",
+              "points": 2
+            },
+            {
+              "id": "bezig",
+              "label": "I am already building well on my own",
+              "tier": "op-afstand",
+              "points": 2
+            },
+            {
+              "id": "live",
+              "label": "My site is live",
+              "tier": "cms-crm",
+              "points": 2
+            }
+          ]
+        },
+        {
+          "id": "doel",
+          "question": "What do you want to achieve first?",
+          "options": [
+            {
+              "id": "oplossen",
+              "label": "Solve one blockage",
+              "tier": "kickstart",
+              "points": 3
+            },
+            {
+              "id": "livegang",
+              "label": "Get my whole site live",
+              "tier": "boost-traject",
+              "points": 3
+            },
+            {
+              "id": "doorbouwen",
+              "label": "Keep building and ask questions along the way",
+              "tier": "op-afstand",
+              "points": 3
+            },
+            {
+              "id": "beheren",
+              "label": "Manage clients and content myself",
+              "tier": "cms-crm",
+              "points": 3
+            }
+          ]
+        },
+        {
+          "id": "omvang",
+          "question": "How much work is left?",
+          "options": [
+            {
+              "id": "klein",
+              "label": "One clear job",
+              "tier": "kickstart",
+              "points": 2
+            },
+            {
+              "id": "groot",
+              "label": "Almost everything, from domain to going live",
+              "tier": "boost-traject",
+              "points": 2
+            },
+            {
+              "id": "stukjes",
+              "label": "Small pieces I do myself",
+              "tier": "op-afstand",
+              "points": 2
+            },
+            {
+              "id": "systeem",
+              "label": "A CMS or CRM needs to be added",
+              "tier": "cms-crm",
+              "points": 2
+            }
+          ]
+        },
+        {
+          "id": "hulp",
+          "question": "What kind of help suits you?",
+          "options": [
+            {
+              "id": "sessie",
+              "label": "One session together on screen",
+              "tier": "kickstart",
+              "points": 2
+            },
+            {
+              "id": "traject",
+              "label": "Several sessions together, step by step",
+              "tier": "boost-traject",
+              "points": 2
+            },
+            {
+              "id": "chat",
+              "label": "Asking questions by email or chat",
+              "tier": "op-afstand",
+              "points": 2
+            },
+            {
+              "id": "overdracht",
+              "label": "Setting it up together, then a short handover",
+              "tier": "cms-crm",
+              "points": 2
+            }
+          ]
+        },
+        {
+          "id": "tevreden",
+          "question": "When will you be happy?",
+          "options": [
+            {
+              "id": "opgelost",
+              "label": "When the problem is gone and I understand why",
+              "tier": "kickstart",
+              "points": 1
+            },
+            {
+              "id": "online",
+              "label": "When my site is really online",
+              "tier": "boost-traject",
+              "points": 1
+            },
+            {
+              "id": "ritme",
+              "label": "When I keep building at my own pace",
+              "tier": "op-afstand",
+              "points": 1
+            },
+            {
+              "id": "overzicht",
+              "label": "When I can manage everything in one place",
+              "tier": "cms-crm",
+              "points": 1
+            }
+          ]
+        }
+      ]
+    },
+    "stack": {
+      "costLabel": "Cost",
+      "goalLabel": "Goal",
+      "all": "All",
+      "count": "{n} of {total} tools",
+      "empty": "Nothing found with these filters.",
+      "reset": "Clear filters",
+      "costs": [
+        {
+          "id": "free",
+          "label": "Free"
+        },
+        {
+          "id": "freemium",
+          "label": "Free basics, more is paid"
+        },
+        {
+          "id": "paid",
+          "label": "Paid"
+        },
+        {
+          "id": "varies",
+          "label": "Depends on use"
+        }
+      ],
+      "goals": [
+        {
+          "id": "website",
+          "label": "Build a website"
+        },
+        {
+          "id": "inhoud",
+          "label": "Manage content"
+        },
+        {
+          "id": "online",
+          "label": "Go online"
+        },
+        {
+          "id": "automatiseren",
+          "label": "Automate work"
+        },
+        {
+          "id": "ai",
+          "label": "Help from AI"
+        },
+        {
+          "id": "kantoor",
+          "label": "Office and files"
+        }
+      ]
+    },
+    "demo": {
+      "chooseLabel": "Choose a task",
+      "notice": "Simulated example with made-up details. No real AI is running and nothing is sent.",
+      "incomingTitle": "This comes in",
+      "run": "Let the assistant prepare",
+      "draftTitle": "The assistant prepares this",
+      "decideTitle": "What do you do with it?",
+      "approve": "Approve",
+      "edit": "Edit",
+      "reject": "Do not use",
+      "saveEdit": "Approve my edit",
+      "again": "Try again",
+      "editLabel": "Edit the proposal",
+      "more": "More about this example",
+      "contactCta": "Discuss your assistant",
+      "outcomes": {
+        "approved": "Approved. Only now would the assistant continue. Nothing happens in this demo.",
+        "edited": "Edited and approved. Your version counts, not the assistant's. Nothing happens in this demo.",
+        "rejected": "Not used. The proposal is dropped and nothing goes out."
+      },
+      "scenarios": [
+        {
+          "slug": "aanvragen-opvangen",
+          "incoming": "Hi, I am Sanne and I run a flower shop. My website is half finished. Can you help me get it online?",
+          "draft": "Summary: Sanne wants to get her half-finished website online.\nStill missing: domain name and hosting.\n\nHi Sanne, thanks for your email. Do you already have a domain name and hosting? Then I can see what the first step is."
+        },
+        {
+          "slug": "agenda-en-opvolging",
+          "incoming": "Quote for Mark, sent five days ago. No reply yet. Tuesday at 10:00 is free in the calendar.",
+          "draft": "Hi Mark, have you had a chance to look at my quote? I have time on Tuesday at 10:00 to go through your questions. Does that work?"
+        },
+        {
+          "slug": "administratie-klaarzetten",
+          "incoming": "Email from Noor with a new address and an invoice attached.",
+          "draft": "Ready to record:\n1. Noor's new address in the CRM.\n2. Invoice in the Invoices folder.\n\nCheck first: the invoice date is missing."
+        },
+        {
+          "slug": "dagstart-in-een-bericht",
+          "incoming": "Twelve new emails, two appointments and one quote without a reply.",
+          "draft": "Good morning. This matters today:\n1. Sanne is waiting for a reply.\n2. Appointments at 10:00 and 14:00.\n3. The quote for Mark is still open."
+        }
+      ]
+    },
+    "progress": {
+      "count": "{n} of {total} steps done",
+      "step": "Step {n}",
+      "markDone": "This step is done",
+      "undo": "Not done after all",
+      "current": "Up now",
+      "done": "Done",
+      "todo": "Still to do",
+      "more": "More about this step",
+      "allDone": "All steps are done. You can now continue on your own.",
+      "reset": "Clear progress",
+      "storageNote": "Your progress is only kept in this browser.",
+      "contactCta": "Book a free intake"
+    }
+  }
 }

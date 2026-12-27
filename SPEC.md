@@ -8,6 +8,11 @@
   `content.es.json` hebben dezelfde sleutels en aantallen en zijn
   de vertaalde varianten. EN is vertaald in ronde 43, DE/FR/ES in
   ronde 52. Bekende EN-restpunten staan in STATUS.md (S-07).
+- `funnel` bevat alle teksten van de interactieve voorkant
+  (`assets/funnel.js`): keuzehulp, stack-kiezer, AI-demo, voortgang.
+  Ids, punten, `costType` en `goals` zijn in alle talen gelijk;
+  controleer met `node scripts/check-funnel.mjs`. Prijzen staan
+  alleen in `pricingTiers`.
 - `index.html` rendert alles uit de gekozen content (fetch), geen
   copy hardcoded in secties. UI-teksten (formulier, knoppen,
   aria-labels) staan per taal in index.html; bekende Nederlandse
