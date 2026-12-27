@@ -2679,11 +2679,11 @@
     }
   },
   "privacy": {
-    "version": "2026-12-27",
+    "version": "2026-12-28",
     "label": "Privacy",
     "headline": "Privacy. Wat er met je gegevens gebeurt.",
     "intro": "Je leest hier welke gegevens het formulier opslaat, waarom, hoe lang en wat je rechten zijn.",
-    "updated": "Bijgewerkt op 27 december 2026",
+    "updated": "Bijgewerkt op 28 december 2026",
     "back": "Naar het formulier",
     "sections": [
       {
@@ -2692,7 +2692,7 @@
       },
       {
         "title": "Wat we opslaan",
-        "text": "Je naam, e-mailadres, gekozen start, de twee tekstvelden, je taal, het tijdstip en je toestemming. Heb je de keuzehulp of stack-kiezer gebruikt, dan ook je antwoorden, het advies en je filters. Boven de verzendknop zie je wat er extra meegaat. Vul geen wachtwoorden of andere gevoelige gegevens in."
+        "text": "Je naam, e-mailadres, gekozen start, de twee tekstvelden, je taal, het tijdstip en je toestemming. Heb je de keuzehulp of stack-kiezer gebruikt, dan ook je antwoorden, het advies en je filters. Boven de verzendknop zie je wat er extra meegaat. Vul geen wachtwoorden of andere gevoelige gegevens in. Na je aanvraag kunnen we een status en korte notities over ons contact toevoegen."
       },
       {
         "title": "Waarom we dat mogen",
@@ -2719,5 +2719,76 @@
         "text": "Je mag je gegevens inzien, laten verbeteren, laten wissen, beperken of meenemen. Je kunt je toestemming altijd intrekken. Mail daarvoor naar info@datalabcoach.nl. Kom je er met ons niet uit, dan kun je een klacht indienen bij de Autoriteit Persoonsgegevens."
       }
     ]
+  },
+  "crm": {
+    "title": "Mini-CRM",
+    "intro": "Alle aanvragen van het contactformulier, met status en notities.",
+    "loading": "Laden.",
+    "loadError": "De inhoud kon niet laden. Ververs de pagina.",
+    "retry": "Probeer opnieuw",
+    "language": "Taal",
+    "loginTitle": "Inloggen",
+    "loginIntro": "Alleen voor de beheerder.",
+    "password": "Wachtwoord",
+    "loginButton": "Log in",
+    "busy": "Even geduld.",
+    "logout": "Log uit",
+    "listTitle": "Leads",
+    "search": "Zoeken",
+    "searchPh": "Naam, e-mail of bericht",
+    "filter": "Status",
+    "all": "Alle",
+    "shown": "{n} leads getoond",
+    "empty": "Geen leads gevonden.",
+    "more": "Toon meer",
+    "retention": "Klanten blijven bewaard. Andere leads worden na 365 dagen gewist, met hun notities.",
+    "open": "Openen",
+    "close": "Sluiten",
+    "noteCount": "Notities: {n}",
+    "statusLabel": "Status",
+    "received": "Binnengekomen",
+    "email": "E-mailadres",
+    "chosen": "Gekozen",
+    "advised": "Advies keuzehulp",
+    "build": "Wil bouwen",
+    "stuck": "Loopt vast op",
+    "quiz": "Antwoorden keuzehulp",
+    "stack": "Stackkeuze",
+    "leadLanguage": "Taal van de bezoeker",
+    "notes": "Notities",
+    "notesEmpty": "Nog geen notities.",
+    "noteLabel": "Nieuwe notitie",
+    "noteSave": "Notitie opslaan",
+    "statusSaved": "Status opgeslagen.",
+    "noteSaved": "Notitie opgeslagen.",
+    "statuses": [
+      {
+        "id": "nieuw",
+        "label": "Nieuw"
+      },
+      {
+        "id": "gesproken",
+        "label": "Gesproken"
+      },
+      {
+        "id": "offerte",
+        "label": "Offerte"
+      },
+      {
+        "id": "klant",
+        "label": "Klant"
+      }
+    ],
+    "errors": {
+      "password": "Dit wachtwoord klopt niet.",
+      "rate": "Te veel pogingen. Probeer het over een uur opnieuw.",
+      "unavailable": "Het CRM is nog niet ingesteld of niet bereikbaar.",
+      "expired": "Je sessie is verlopen. Log opnieuw in.",
+      "list": "De leads konden niet laden.",
+      "status": "De status is niet opgeslagen. Probeer het opnieuw.",
+      "note": "De notitie is niet opgeslagen. Je tekst staat er nog.",
+      "noteEmpty": "Schrijf eerst een notitie.",
+      "server": "Er ging iets mis. Probeer het opnieuw."
+    }
   }
 }

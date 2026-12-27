@@ -56,18 +56,54 @@ zelf is altijd toegestaan.
 
 ## Leads bekijken en bijwerken
 
-Er gaat **geen melding** uit bij een nieuwe lead. Kijk dus elke werkdag,
-in het dashboard (D1 > `dlc-leads` > Console) of zo:
+Er gaat **geen melding** uit bij een nieuwe lead. Kijk dus elke werkdag
+in het mini-CRM op `/crm/`. Het kan ook in het dashboard (D1 >
+`dlc-leads` > Console) of zo:
 
 ```
 npx wrangler d1 execute dlc-leads --remote -c leads/wrangler.toml --command "SELECT created_at, name, email, chosen_tier, advised_tier, build FROM leads WHERE status = 'nieuw' ORDER BY created_at"
 ```
 
-Zet `status` daarna op bijvoorbeeld `contact`, `klant` of `afgesloten`.
+Statussen: `nieuw`, `gesproken`, `offerte` en `klant`.
+
+## Mini-CRM instellen
+
+Zonder deze stappen blijft het CRM dicht (503 of een foutmelding). Het
+formulier op de site blijft gewoon werken.
+
+1. Voer de nieuwe migratie uit op beide databases.
+
+   ```
+   npx wrangler d1 migrations apply dlc-leads-preview --remote -c leads/wrangler.toml
+   npx wrangler d1 migrations apply dlc-leads --remote -c leads/wrangler.toml
+   ```
+
+2. Maak voor preview en productie elk een eigen wachtwoord. Draai dit
+   zelf, twee keer, en bewaar de wachtwoorden in je wachtwoordkluis.
+   Zet ze nooit in chat of in de repo.
+
+   ```
+   node scripts/crm-wachtwoord.mjs
+   ```
+
+3. Zet alleen de hash als secret. Wrangler vraagt de waarde.
+
+   ```
+   npx wrangler pages secret put CRM_PASSWORD_HASH --project-name dlc-4-ag2-git --env preview
+   npx wrangler pages secret put CRM_PASSWORD_HASH --project-name dlc-4-ag2-git
+   ```
+
+4. Start de deploy opnieuw en log in op `/crm/`.
+
+Wachtwoord kwijt of gelekt? Herhaal stap 2 tot en met 4. Alle open
+sessies stoppen dan meteen. Na 10 mislukte pogingen is inloggen vanaf dat
+IP-adres tot het volgende hele uur geblokkeerd.
 
 ## AVG
 
-- Bewaartermijn: 365 dagen, behalve bij status `klant`. Oude leads
+- Bewaartermijn: 365 dagen, behalve bij status `klant`. Notities gaan
+  mee met de lead. Haal je `klant` weg bij een lead die ouder is dan
+  365 dagen, dan wordt die bij de volgende aanvraag gewist. Oude leads
   worden gewist zodra er een nieuwe aanvraag binnenkomt. Voer bij weinig
   aanvragen elke maand dit uit:
 
@@ -76,7 +112,8 @@ Zet `status` daarna op bijvoorbeeld `contact`, `klant` of `afgesloten`.
   ```
 
 - Verzoek om inzage of verwijdering: zoek op e-mailadres en gebruik
-  `SELECT` of `DELETE FROM leads WHERE email = '...'`. D1 kan een
+  `SELECT` of `DELETE FROM leads WHERE email = '...'`. Geef bij inzage
+  ook de notities uit het mini-CRM. D1 kan een
   verwijderde rij nog tijdelijk in herstelpunten (Time Travel) bewaren.
 - Wijzigt de privacytekst? Pas dan ook `privacy.version` aan in alle
   vijf contentbestanden. Bij elke lead staat welke versie gold.
@@ -94,6 +131,7 @@ Turnstile de volgende stap.
 
 ```
 node scripts/check-leads.mjs
+node scripts/check-crm.mjs
 node scripts/build-dist.mjs
 npx wrangler d1 migrations apply dlc-leads --local -c leads/wrangler.example.toml --persist-to .wrangler/state
 npx wrangler pages dev dist --d1 LEADS_DB=VUL-IN-PRODUCTIE-ID --binding LEAD_HASH_SALT=alleen-lokaal --persist-to .wrangler/state

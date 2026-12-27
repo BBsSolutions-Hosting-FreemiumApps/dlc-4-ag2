@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 28 december 2026, ronde 74 restpunten
+Laatst bijgewerkt: 28 december 2026, ronde 75 mini-CRM
 
 ## Actuele stage
 Actuele stage: 4 Audit — Fase 1 audit-fixes (S-01, S-02, S-03, S-05,
@@ -29,8 +29,9 @@ Een nieuwe ronde krijgt eerst hier een regel, dan pas bouwen.
 | Ronde 70 korte knoppen | PR #77 gemerged (main 1f2125f), productie getest | 5 Live | - |
 | Ronde 71 menu-overlay | PR #78 gemerged (main 0039a76) | 5 Live | - |
 | Ronde 72 interactieve voorkant (stap 1) | PR #79 gemerged (main c53bd25), productie-deploy geslaagd | 5 Live | - |
-| Ronde 73 leadopslag (stap 2) | gebouwd en lokaal getest, PR #80 open naar main, main bijgewerkt in de branch | 3 Fase 0 | Cloudflare-instellingen en Bens merge-go |
-| Ronde 74 restpunten (noindex, llms.txt, mailadres) | gebouwd en lokaal getest, extra commit in PR #80 | 3 Fase 0 | gaat mee met PR #80 |
+| Ronde 73 leadopslag (stap 2) | PR #80 gemerged (main 5c56572), productie-deploy geslaagd | 5 Live | testaanvraag op productie |
+| Ronde 74 restpunten (noindex, llms.txt, mailadres) | gemerged met PR #80 (main 5c56572) | 5 Live | - |
+| Ronde 75 mini-CRM (stap 3) | gebouwd en lokaal getest, PR open vanaf feat/mini-crm | 3 Fase 0 | Cloudflare-instellingen, privacytekst en Bens merge-go |
 
 Afgerond in stage 5: t/m ronde 62 plus Fase 1, PR #66 en PR #67
 (docs Git-workflow), live
@@ -67,7 +68,8 @@ geen console-fouten, geen overflow, laagste contrast van de nieuwe
 onderdelen 4,57:1.
 
 ## Stap 2 — Leadopslag (ronde 73, 27 dec 2026)
-Status: gebouwd en lokaal getest, PR #80 open naar main, niet gemerged.
+Status: gemerged (PR #80, main 5c56572). Database-binding en secret
+zijn op preview en productie ingesteld: het formulier geeft geen 503.
 - [x] Formulier stuurt naar `POST /api/leads` (Pages Function
       `functions/api/leads.js`), opslag in Cloudflare D1.
 - [x] Afgeronde keuzehulp en gekozen stackfilters gaan mee; de
@@ -78,11 +80,9 @@ Status: gebouwd en lokaal getest, PR #80 open naar main, niet gemerged.
       knop om te mailen.
 - [x] Prijzen gelijk aan main in alle 5 talen, noindex op de
       hoofdpagina aan, geen secrets in de wijzigingen.
-- [ ] Ben, vóór de merge: D1-databases, binding `LEADS_DB` en secret
-      `LEAD_HASH_SALT` instellen voor preview en productie, zie
-      `leads/README.md`. Tot dan geeft het formulier 503 met mailknop.
-- [ ] Daarna: testaanvraag op de Cloudflare-preview. Dit is nog niet
-      getest; alle tests hieronder zijn lokaal.
+- [x] D1-binding `LEADS_DB` en secret `LEAD_HASH_SALT` zijn ingesteld.
+- [ ] Ben: testaanvraag versturen op productie. Of de tabellen daar
+      bestaan is niet gecontroleerd; de tests hieronder zijn lokaal.
 - [ ] Ben: privacytekst inhoudelijk goedkeuren en DE/FR/ES laten
       nalezen door een moedertaalspreker.
 - [ ] Ben: er gaat geen melding uit bij een nieuwe lead. Besluit of
@@ -101,9 +101,34 @@ Controle 27 dec 2026:
   van scherm, breedte, taal en tekstgrootte). Laagste gemeten contrast
   4,57:1 in 5 thema's. Geen onverwachte console-fouten.
 
-## Ronde 74 — Restpunten (27 dec 2026)
-Status: gebouwd en lokaal getest op feat/leadopslag (PR #80), niet
+## Stap 3 — Mini-CRM (ronde 75, 28 dec 2026)
+Status: gebouwd en lokaal getest op feat/mini-crm, PR open, niet
 gemerged.
+- [x] Beheerscherm op `/crm/`, zonder link vanaf de publieke site en
+      altijd noindex. Het scherm zelf bevat geen gegevens.
+- [x] `functions/api/crm/[[path]].js`: alles dicht zonder geldige
+      sessie (401) of zonder volledige instellingen (503).
+- [x] Inloggen met één willekeurig wachtwoord. Alleen de hash staat als
+      secret `CRM_PASSWORD_HASH` in Cloudflare. Sessie van 8 uur in een
+      HttpOnly-cookie, 10 inlogpogingen per uur per IP.
+- [x] Leadlijst met zoeken, filteren, status (nieuw, gesproken,
+      offerte, klant) en notities per lead.
+- [x] Migratie `leads/migrations/0002_crm.sql`: notities en sessies.
+      Notities worden samen met de lead gewist.
+- [x] Teksten in 5 talen, sleutel `crm` in content*.json.
+- [ ] Ben, vóór de merge: migratie 0002 draaien en
+      `CRM_PASSWORD_HASH` zetten voor preview en productie, zie
+      `leads/README.md`. Daarna inloggen op de preview testen.
+- [ ] Ben: privacytekst goedkeuren. "Wat we opslaan" noemt nu ook
+      status en korte notities, in 5 talen (versie 2026-12-28).
+- [ ] Ben: DE/FR/ES laten nalezen door een moedertaalspreker.
+Controle 28 dec 2026, lokaal: `node scripts/check-crm.mjs`, de
+Function in `wrangler pages dev` met lokale D1, en Chrome op 320 t/m
+1440px in 5 talen en 5 thema's: geen overflow en geen onverwachte
+console-fouten. Laagste gemeten contrast 5,01:1.
+
+## Ronde 74 — Restpunten (27 dec 2026)
+Status: gemerged met PR #80 (main 5c56572).
 - [x] Noindex op de hoofdpagina en alle 90 pagina's, met één
       schakelaar: `siteSettings.noindex` in content.json.
 - [x] Sitemap is leeg en robots.txt verwijst er niet naar zolang de

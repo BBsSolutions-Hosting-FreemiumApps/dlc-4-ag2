@@ -2678,11 +2678,11 @@
     }
   },
   "privacy": {
-    "version": "2026-12-27",
+    "version": "2026-12-28",
     "label": "Confidentialité",
     "headline": "Confidentialité. Ce que deviennent tes données.",
     "intro": "Tu lis ici quelles données le formulaire enregistre, pourquoi, combien de temps et quels sont tes droits.",
-    "updated": "Mis à jour le 27 décembre 2026",
+    "updated": "Mis à jour le 28 décembre 2026",
     "back": "Vers le formulaire",
     "sections": [
       {
@@ -2691,7 +2691,7 @@
       },
       {
         "title": "Ce que nous enregistrons",
-        "text": "Ton nom, ton adresse e-mail, le départ choisi, les deux champs de texte, ta langue, la date et l'heure, et ton accord. Si tu as utilisé l'aide au choix ou le choix de la stack, aussi tes réponses, le conseil et tes filtres. Au-dessus du bouton d'envoi, tu vois ce qui est ajouté. N'indique pas de mots de passe ni d'autres données sensibles."
+        "text": "Ton nom, ton adresse e-mail, le départ choisi, les deux champs de texte, ta langue, la date et l'heure, et ton accord. Si tu as utilisé l'aide au choix ou le choix de la stack, aussi tes réponses, le conseil et tes filtres. Au-dessus du bouton d'envoi, tu vois ce qui est ajouté. N'indique pas de mots de passe ni d'autres données sensibles. Après ta demande, nous pouvons ajouter un statut et de courtes notes sur nos échanges."
       },
       {
         "title": "Pourquoi nous pouvons le faire",
@@ -2718,5 +2718,76 @@
         "text": "Tu peux consulter, corriger, effacer, limiter ou récupérer tes données. Tu peux retirer ton accord à tout moment. Écris pour cela à info@datalabcoach.nl. Si nous ne trouvons pas de solution, tu peux déposer une plainte auprès de l'autorité néerlandaise, l'Autoriteit Persoonsgegevens, ou de l'autorité de ton pays."
       }
     ]
+  },
+  "crm": {
+    "title": "Mini-CRM",
+    "intro": "Toutes les demandes du formulaire de contact, avec statut et notes.",
+    "loading": "Chargement.",
+    "loadError": "Le contenu n'a pas pu être chargé. Actualise la page.",
+    "retry": "Réessayer",
+    "language": "Langue",
+    "loginTitle": "Connexion",
+    "loginIntro": "Réservé à l'administrateur.",
+    "password": "Mot de passe",
+    "loginButton": "Se connecter",
+    "busy": "Un instant.",
+    "logout": "Se déconnecter",
+    "listTitle": "Leads",
+    "search": "Rechercher",
+    "searchPh": "Nom, e-mail ou message",
+    "filter": "Statut",
+    "all": "Tous",
+    "shown": "{n} leads affichés",
+    "empty": "Aucun lead trouvé.",
+    "more": "Afficher plus",
+    "retention": "Les clients sont conservés. Les autres leads sont effacés après 365 jours, avec leurs notes.",
+    "open": "Ouvrir",
+    "close": "Fermer",
+    "noteCount": "Notes : {n}",
+    "statusLabel": "Statut",
+    "received": "Reçu",
+    "email": "Adresse e-mail",
+    "chosen": "Choix",
+    "advised": "Conseil de l'aide au choix",
+    "build": "Veut construire",
+    "stuck": "Bloqué sur",
+    "quiz": "Réponses à l'aide au choix",
+    "stack": "Choix de la stack",
+    "leadLanguage": "Langue du visiteur",
+    "notes": "Notes",
+    "notesEmpty": "Pas encore de notes.",
+    "noteLabel": "Nouvelle note",
+    "noteSave": "Enregistrer la note",
+    "statusSaved": "Statut enregistré.",
+    "noteSaved": "Note enregistrée.",
+    "statuses": [
+      {
+        "id": "nieuw",
+        "label": "Nouveau"
+      },
+      {
+        "id": "gesproken",
+        "label": "Contacté"
+      },
+      {
+        "id": "offerte",
+        "label": "Devis"
+      },
+      {
+        "id": "klant",
+        "label": "Client"
+      }
+    ],
+    "errors": {
+      "password": "Ce mot de passe n'est pas correct.",
+      "rate": "Trop de tentatives. Réessaie dans une heure.",
+      "unavailable": "Le CRM n'est pas encore configuré ou n'est pas joignable.",
+      "expired": "Ta session a expiré. Connecte-toi à nouveau.",
+      "list": "Les leads n'ont pas pu être chargés.",
+      "status": "Le statut n'a pas été enregistré. Réessaie.",
+      "note": "La note n'a pas été enregistrée. Ton texte est toujours là.",
+      "noteEmpty": "Écris d'abord une note.",
+      "server": "Une erreur s'est produite. Réessaie."
+    }
   }
 }

@@ -41,7 +41,8 @@ naar `main` = automatische productie-deploy. Nooit direct naar
   dlc-4-ag2-git.pages.dev. Controleer productie na de merge.
 - Alleen publieke bestanden komen in `dist/`, via
   `scripts/build-dist.mjs` (allowlist: index.html, content*.json,
-  llms.txt, robots.txt, sitemap.xml, pagina/*/index.html,
+  llms.txt, robots.txt, sitemap.xml, crm/index.html,
+  pagina/*/index.html,
   eventuele assets/_headers/_redirects, gegenereerde 404.html).
   Interne bestanden zoals `STATUS.md`, `AGENTS.md`, `stages/` en
   `deploy-pages.mjs` staan niet in `dist/` en moeten 404 geven.

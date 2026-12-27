@@ -2678,11 +2678,11 @@
     }
   },
   "privacy": {
-    "version": "2026-12-27",
+    "version": "2026-12-28",
     "label": "Privacy",
     "headline": "Privacy. What happens to your details.",
     "intro": "Here you can read which details the form stores, why, for how long, and what your rights are.",
-    "updated": "Updated on 27 December 2026",
+    "updated": "Updated on 28 December 2026",
     "back": "To the form",
     "sections": [
       {
@@ -2691,7 +2691,7 @@
       },
       {
         "title": "What we store",
-        "text": "Your name, email address, chosen start, the two text fields, your language, the time and your consent. If you used the approach quiz or stack finder, we also store your answers, the advice and your filters. Above the send button you can see what is added. Do not enter passwords or other sensitive details."
+        "text": "Your name, email address, chosen start, the two text fields, your language, the time and your consent. If you used the approach quiz or stack finder, we also store your answers, the advice and your filters. Above the send button you can see what is added. Do not enter passwords or other sensitive details. After your request we may add a status and short notes about our contact."
       },
       {
         "title": "Why we may do this",
@@ -2718,5 +2718,76 @@
         "text": "You may view, correct, delete, restrict or take your details with you. You can withdraw your consent at any time. Email info@datalabcoach.nl to do so. If we cannot resolve it together, you can complain to the Dutch data protection authority, the Autoriteit Persoonsgegevens, or to the authority in your own country."
       }
     ]
+  },
+  "crm": {
+    "title": "Mini CRM",
+    "intro": "All requests from the contact form, with status and notes.",
+    "loading": "Loading.",
+    "loadError": "The content could not load. Refresh the page.",
+    "retry": "Try again",
+    "language": "Language",
+    "loginTitle": "Log in",
+    "loginIntro": "For the administrator only.",
+    "password": "Password",
+    "loginButton": "Log in",
+    "busy": "One moment.",
+    "logout": "Log out",
+    "listTitle": "Leads",
+    "search": "Search",
+    "searchPh": "Name, email or message",
+    "filter": "Status",
+    "all": "All",
+    "shown": "{n} leads shown",
+    "empty": "No leads found.",
+    "more": "Show more",
+    "retention": "Clients are kept. Other leads are deleted after 365 days, along with their notes.",
+    "open": "Open",
+    "close": "Close",
+    "noteCount": "Notes: {n}",
+    "statusLabel": "Status",
+    "received": "Received",
+    "email": "Email address",
+    "chosen": "Chosen",
+    "advised": "Quiz advice",
+    "build": "Wants to build",
+    "stuck": "Stuck on",
+    "quiz": "Quiz answers",
+    "stack": "Stack choice",
+    "leadLanguage": "Visitor's language",
+    "notes": "Notes",
+    "notesEmpty": "No notes yet.",
+    "noteLabel": "New note",
+    "noteSave": "Save note",
+    "statusSaved": "Status saved.",
+    "noteSaved": "Note saved.",
+    "statuses": [
+      {
+        "id": "nieuw",
+        "label": "New"
+      },
+      {
+        "id": "gesproken",
+        "label": "Contacted"
+      },
+      {
+        "id": "offerte",
+        "label": "Quote"
+      },
+      {
+        "id": "klant",
+        "label": "Client"
+      }
+    ],
+    "errors": {
+      "password": "This password is not correct.",
+      "rate": "Too many attempts. Try again in an hour.",
+      "unavailable": "The CRM is not set up yet or cannot be reached.",
+      "expired": "Your session has expired. Log in again.",
+      "list": "The leads could not load.",
+      "status": "The status was not saved. Try again.",
+      "note": "The note was not saved. Your text is still there.",
+      "noteEmpty": "Write a note first.",
+      "server": "Something went wrong. Try again."
+    }
   }
 }

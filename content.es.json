@@ -2678,11 +2678,11 @@
     }
   },
   "privacy": {
-    "version": "2026-12-27",
+    "version": "2026-12-28",
     "label": "Privacidad",
     "headline": "Privacidad. Qué pasa con tus datos.",
     "intro": "Aquí lees qué datos guarda el formulario, por qué, durante cuánto tiempo y cuáles son tus derechos.",
-    "updated": "Actualizado el 27 de diciembre de 2026",
+    "updated": "Actualizado el 28 de diciembre de 2026",
     "back": "Ir al formulario",
     "sections": [
       {
@@ -2691,7 +2691,7 @@
       },
       {
         "title": "Qué guardamos",
-        "text": "Tu nombre, correo, inicio elegido, los dos campos de texto, tu idioma, la fecha y hora, y tu consentimiento. Si has usado la guía de elección o el selector de stack, también tus respuestas, el consejo y tus filtros. Encima del botón de envío ves qué se añade. No escribas contraseñas ni otros datos sensibles."
+        "text": "Tu nombre, correo, inicio elegido, los dos campos de texto, tu idioma, la fecha y hora, y tu consentimiento. Si has usado la guía de elección o el selector de stack, también tus respuestas, el consejo y tus filtros. Encima del botón de envío ves qué se añade. No escribas contraseñas ni otros datos sensibles. Después de tu solicitud podemos añadir un estado y notas breves sobre nuestro contacto."
       },
       {
         "title": "Por qué podemos hacerlo",
@@ -2718,5 +2718,76 @@
         "text": "Puedes consultar, corregir, borrar, limitar o llevarte tus datos. Puedes retirar tu consentimiento en cualquier momento. Para ello, escribe a info@datalabcoach.nl. Si no lo resolvemos juntos, puedes reclamar ante la autoridad neerlandesa, la Autoriteit Persoonsgegevens, o ante la autoridad de tu país."
       }
     ]
+  },
+  "crm": {
+    "title": "Mini CRM",
+    "intro": "Todas las solicitudes del formulario de contacto, con estado y notas.",
+    "loading": "Cargando.",
+    "loadError": "No se pudo cargar el contenido. Actualiza la página.",
+    "retry": "Intentar de nuevo",
+    "language": "Idioma",
+    "loginTitle": "Iniciar sesión",
+    "loginIntro": "Solo para el administrador.",
+    "password": "Contraseña",
+    "loginButton": "Entrar",
+    "busy": "Un momento.",
+    "logout": "Cerrar sesión",
+    "listTitle": "Leads",
+    "search": "Buscar",
+    "searchPh": "Nombre, correo o mensaje",
+    "filter": "Estado",
+    "all": "Todos",
+    "shown": "{n} leads mostrados",
+    "empty": "No se han encontrado leads.",
+    "more": "Mostrar más",
+    "retention": "Los clientes se conservan. Los demás leads se borran a los 365 días, junto con sus notas.",
+    "open": "Abrir",
+    "close": "Cerrar",
+    "noteCount": "Notas: {n}",
+    "statusLabel": "Estado",
+    "received": "Recibido",
+    "email": "Correo electrónico",
+    "chosen": "Elegido",
+    "advised": "Consejo de la guía",
+    "build": "Quiere construir",
+    "stuck": "Atascado en",
+    "quiz": "Respuestas de la guía",
+    "stack": "Selección de stack",
+    "leadLanguage": "Idioma del visitante",
+    "notes": "Notas",
+    "notesEmpty": "Aún no hay notas.",
+    "noteLabel": "Nueva nota",
+    "noteSave": "Guardar nota",
+    "statusSaved": "Estado guardado.",
+    "noteSaved": "Nota guardada.",
+    "statuses": [
+      {
+        "id": "nieuw",
+        "label": "Nuevo"
+      },
+      {
+        "id": "gesproken",
+        "label": "Contactado"
+      },
+      {
+        "id": "offerte",
+        "label": "Presupuesto"
+      },
+      {
+        "id": "klant",
+        "label": "Cliente"
+      }
+    ],
+    "errors": {
+      "password": "Esta contraseña no es correcta.",
+      "rate": "Demasiados intentos. Vuelve a intentarlo en una hora.",
+      "unavailable": "El CRM aún no está configurado o no está disponible.",
+      "expired": "Tu sesión ha caducado. Inicia sesión de nuevo.",
+      "list": "No se pudieron cargar los leads.",
+      "status": "No se guardó el estado. Inténtalo de nuevo.",
+      "note": "No se guardó la nota. Tu texto sigue ahí.",
+      "noteEmpty": "Escribe primero una nota.",
+      "server": "Algo salió mal. Inténtalo de nuevo."
+    }
   }
 }

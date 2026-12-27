@@ -1,5 +1,14 @@
 # CHANGELOG — datalabcoach.nl
 
+## 28 dec 2026 — Ronde 75: mini-CRM (stap 3)
+- Beveiligd beheerscherm op `/crm/` met leadlijst, zoeken, filter,
+  status en notities. API in `functions/api/crm/[[path]].js`.
+- Migratie `0002_crm.sql`, secret `CRM_PASSWORD_HASH` en
+  `scripts/crm-wachtwoord.mjs` om het wachtwoord te maken.
+- `_headers` met strikte beveiligingsheaders voor `/crm/`.
+- Privacytekst noemt status en notities (versie 2026-12-28).
+- Controle: `scripts/check-crm.mjs`.
+
 ## 27 dec 2026 — Ronde 74: restpunten
 - Hele site noindex via `siteSettings.noindex` in content.json.
   Sitemap leeg en geen verwijzing in robots.txt tot de opening.

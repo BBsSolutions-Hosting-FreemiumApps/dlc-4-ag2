@@ -2678,11 +2678,11 @@
     }
   },
   "privacy": {
-    "version": "2026-12-27",
+    "version": "2026-12-28",
     "label": "Datenschutz",
     "headline": "Datenschutz. Was mit deinen Daten passiert.",
     "intro": "Hier liest du, welche Daten das Formular speichert, warum, wie lange und welche Rechte du hast.",
-    "updated": "Aktualisiert am 27. Dezember 2026",
+    "updated": "Aktualisiert am 28. Dezember 2026",
     "back": "Zum Formular",
     "sections": [
       {
@@ -2691,7 +2691,7 @@
       },
       {
         "title": "Was wir speichern",
-        "text": "Deinen Namen, deine E-Mail-Adresse, den gewählten Start, die zwei Textfelder, deine Sprache, den Zeitpunkt und deine Einwilligung. Hast du die Wahlhilfe oder den Stack-Finder benutzt, dann auch deine Antworten, die Empfehlung und deine Filter. Über dem Sendeknopf siehst du, was zusätzlich mitgeht. Gib keine Passwörter oder andere sensible Daten ein."
+        "text": "Deinen Namen, deine E-Mail-Adresse, den gewählten Start, die zwei Textfelder, deine Sprache, den Zeitpunkt und deine Einwilligung. Hast du die Wahlhilfe oder den Stack-Finder benutzt, dann auch deine Antworten, die Empfehlung und deine Filter. Über dem Sendeknopf siehst du, was zusätzlich mitgeht. Gib keine Passwörter oder andere sensible Daten ein. Nach deiner Anfrage können wir einen Status und kurze Notizen zu unserem Kontakt hinzufügen."
       },
       {
         "title": "Warum wir das dürfen",
@@ -2718,5 +2718,76 @@
         "text": "Du darfst deine Daten einsehen, berichtigen, löschen, einschränken oder mitnehmen. Du kannst deine Einwilligung jederzeit widerrufen. Schreib dafür an info@datalabcoach.nl. Finden wir keine Lösung, kannst du dich bei der niederländischen Aufsichtsbehörde Autoriteit Persoonsgegevens oder bei der Behörde in deinem Land beschweren."
       }
     ]
+  },
+  "crm": {
+    "title": "Mini-CRM",
+    "intro": "Alle Anfragen aus dem Kontaktformular, mit Status und Notizen.",
+    "loading": "Wird geladen.",
+    "loadError": "Der Inhalt konnte nicht geladen werden. Lade die Seite neu.",
+    "retry": "Erneut versuchen",
+    "language": "Sprache",
+    "loginTitle": "Anmelden",
+    "loginIntro": "Nur für den Administrator.",
+    "password": "Passwort",
+    "loginButton": "Anmelden",
+    "busy": "Einen Moment.",
+    "logout": "Abmelden",
+    "listTitle": "Leads",
+    "search": "Suchen",
+    "searchPh": "Name, E-Mail oder Nachricht",
+    "filter": "Status",
+    "all": "Alle",
+    "shown": "{n} Leads angezeigt",
+    "empty": "Keine Leads gefunden.",
+    "more": "Mehr anzeigen",
+    "retention": "Kunden bleiben gespeichert. Andere Leads werden nach 365 Tagen gelöscht, samt ihren Notizen.",
+    "open": "Öffnen",
+    "close": "Schließen",
+    "noteCount": "Notizen: {n}",
+    "statusLabel": "Status",
+    "received": "Eingegangen",
+    "email": "E-Mail-Adresse",
+    "chosen": "Gewählt",
+    "advised": "Empfehlung der Wahlhilfe",
+    "build": "Möchte bauen",
+    "stuck": "Hängt fest bei",
+    "quiz": "Antworten der Wahlhilfe",
+    "stack": "Stack-Auswahl",
+    "leadLanguage": "Sprache des Besuchers",
+    "notes": "Notizen",
+    "notesEmpty": "Noch keine Notizen.",
+    "noteLabel": "Neue Notiz",
+    "noteSave": "Notiz speichern",
+    "statusSaved": "Status gespeichert.",
+    "noteSaved": "Notiz gespeichert.",
+    "statuses": [
+      {
+        "id": "nieuw",
+        "label": "Neu"
+      },
+      {
+        "id": "gesproken",
+        "label": "Gesprochen"
+      },
+      {
+        "id": "offerte",
+        "label": "Angebot"
+      },
+      {
+        "id": "klant",
+        "label": "Kunde"
+      }
+    ],
+    "errors": {
+      "password": "Dieses Passwort stimmt nicht.",
+      "rate": "Zu viele Versuche. Versuche es in einer Stunde erneut.",
+      "unavailable": "Das CRM ist noch nicht eingerichtet oder nicht erreichbar.",
+      "expired": "Deine Sitzung ist abgelaufen. Melde dich erneut an.",
+      "list": "Die Leads konnten nicht geladen werden.",
+      "status": "Der Status wurde nicht gespeichert. Versuche es erneut.",
+      "note": "Die Notiz wurde nicht gespeichert. Dein Text ist noch da.",
+      "noteEmpty": "Schreibe zuerst eine Notiz.",
+      "server": "Etwas ist schiefgelaufen. Versuche es erneut."
+    }
   }
 }
