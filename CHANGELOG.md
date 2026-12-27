@@ -1,5 +1,13 @@
 # CHANGELOG — datalabcoach.nl
 
+## 27 dec 2026 — Ronde 74: restpunten
+- Hele site noindex via `siteSettings.noindex` in content.json.
+  Sitemap leeg en geen verwijzing in robots.txt tot de opening.
+- llms.txt opnieuw gemaakt met de korte menunamen.
+- Mailadres op Contact breekt niet meer af bij de grootste tekst.
+- `generate-pages.py` werkt nu ook op Windows (UTF-8) en maakt ook
+  robots.txt en de robots-regel in index.html.
+
 ## 27 dec 2026 — Ronde 73: leadopslag (stap 2)
 - Contactformulier slaat aanvragen op via `functions/api/leads.js`
   in Cloudflare D1, met keuzehulp en stackkeuze erbij. Mailen blijft

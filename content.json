@@ -2,6 +2,7 @@
   "siteSettings": {
     "brandName": "datalab*coach",
     "domain": "datalabcoach.nl",
+    "noindex": true,
     "email": "info@datalabcoach.nl",
     "mailtoHref": "mailto:info@datalabcoach.nl?subject=Gratis%20intake%20datalabcoach&body=Hoi%2C%0A%0AWat%20ik%20wil%20bouwen%3A%20%0AWaar%20ik%20nu%20vastloop%3A%20",
     "footerTagline": "Jouw digitale werkplaats — zelf bouwen, met rugdekking.",

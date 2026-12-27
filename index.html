@@ -808,6 +808,14 @@ body.nav-open .fsize{display:none!important}
 }
 @media (max-width:359px){
  .brandwrap .logo1,body.dlc-scrolled .brandwrap .logo1{height:36px;width:82px}}
+/* Ronde 74: mailadres op Contact blijft op één regel en krimpt alleen
+   als de kolom te smal is voor de gekozen tekststand. */
+@supports (font-size:1cqi){
+ .contact__left{container-type:inline-size}
+ .contact .mailto{font-size:min(clamp(1.35rem,3.6vw,3rem),7.8cqi);white-space:nowrap;word-break:normal}
+ @media (min-width:981px){
+  .contact .mailto{font-size:min(clamp(1.2rem,2.2vw,2rem),7.8cqi)}}
+}
 </style>
 <link rel="stylesheet" href="./assets/funnel.css">
 <link rel="stylesheet" href="./assets/leads.css">

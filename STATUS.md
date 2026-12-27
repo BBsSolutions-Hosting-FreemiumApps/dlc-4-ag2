@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 27 december 2026, ronde 73 leadopslag
+Laatst bijgewerkt: 27 december 2026, ronde 74 restpunten
 
 ## Actuele stage
 Actuele stage: 4 Audit — Fase 1 audit-fixes (S-01, S-02, S-03, S-05,
@@ -30,6 +30,7 @@ Een nieuwe ronde krijgt eerst hier een regel, dan pas bouwen.
 | Ronde 71 menu-overlay | PR #78 gemerged (main 0039a76) | 5 Live | - |
 | Ronde 72 interactieve voorkant (stap 1) | PR #79 open, preview-deploy geslaagd, niet gemerged | 3 Fase 0 | Bens beoordeling van de preview en merge-go |
 | Ronde 73 leadopslag (stap 2) | gebouwd en lokaal getest, PR open vanaf feat/leadopslag, gestapeld op PR #79 | 3 Fase 0 | eerst merge PR #79, dan Cloudflare-instellingen en Bens merge-go |
+| Ronde 74 restpunten (noindex, llms.txt, mailadres) | gebouwd en lokaal getest, extra commit in PR #80 | 3 Fase 0 | gaat mee met PR #80 |
 
 Afgerond in stage 5: t/m ronde 62 plus Fase 1, PR #66 en PR #67
 (docs Git-workflow), live
@@ -59,8 +60,7 @@ Status: gebouwd, PR #79 open, Cloudflare-preview geslaagd, niet gemerged.
 - [ ] Ben: DE/FR/ES-teksten laten nalezen door een moedertaalspreker.
 - [ ] Ben: wel of niet in het hoofdmenu. Nu te vinden via knoppen op
       Home, Tarief, Stack, Assistent en Aanpak.
-- [ ] CHECK: `pagina/*/index.html` heeft geen noindex-meta en robots.txt
-      staat alles toe. Dit bestond al en is in deze ronde niet gewijzigd.
+- [x] `pagina/*/index.html` heeft noindex sinds ronde 74.
 Controle: `node scripts/check-funnel.mjs` (alle 1024 combinaties per
 taal) en Chrome-test op dist/: 5 talen, 5 thema's, 320 t/m 1920px,
 geen console-fouten, geen overflow, laagste contrast van de nieuwe
@@ -88,10 +88,7 @@ op PR #79; die gaat eerst.
       nalezen door een moedertaalspreker.
 - [ ] Ben: er gaat geen melding uit bij een nieuwe lead. Besluit of
       dagelijks kijken genoeg is.
-- [ ] CHECK: `llms.txt` loopt achter op content.json (menunamen).
-      Bestond al, niet gewijzigd in deze ronde.
-- [ ] CHECK: op 320px met de grootste tekst breekt "info" in het
-      mailadres op Contact af. Bestond al, geen overflow.
+- [x] `llms.txt` en het mailadres op 320px: opgelost in ronde 74.
 Controle 27 dec 2026:
 - `node scripts/check-leads.mjs` en `check-funnel.mjs`: geslaagd.
 - `wrangler pages dev` met lokale D1 en de echte migratie: opslag,
@@ -104,6 +101,36 @@ Controle 27 dec 2026:
   de opgeslagen rij. Geen overflow op 320 t/m 767px (480 combinaties
   van scherm, breedte, taal en tekstgrootte). Laagste gemeten contrast
   4,57:1 in 5 thema's. Geen onverwachte console-fouten.
+
+## Ronde 74 — Restpunten (27 dec 2026)
+Status: gebouwd en lokaal getest op feat/leadopslag (PR #80), niet
+gemerged.
+- [x] Noindex op de hoofdpagina en alle 90 pagina's, met één
+      schakelaar: `siteSettings.noindex` in content.json.
+- [x] Sitemap is leeg en robots.txt verwijst er niet naar zolang de
+      site dicht is. Crawlers blijven toegelaten, anders kunnen ze de
+      noindex niet lezen.
+- [x] llms.txt gebruikt de korte menunamen (`shortLabel`) en is
+      opnieuw gemaakt. Hij was sinds de menurondes niet meer
+      gegenereerd, en de generator kende `shortLabel` niet.
+- [x] Mailadres op Contact blijft op één regel bij elke tekststand.
+- [x] `generate-pages.py` leest en schrijft nu vast UTF-8; op Windows
+      liep hij daar op vast.
+Controle: generatoren tweemaal (geen verschil), check-funnel,
+check-leads, build-dist, en Chrome op dist/ in 5 talen en 5 thema's,
+320 t/m 1920px.
+
+### Terugdraaien bij de opening (alleen na Bens "openbaar")
+1. Zet in content.json `siteSettings.noindex` op `false`.
+2. Draai `python generate-pages.py` en `python generate-llms.py`.
+3. Controleer: index.html en de 90 pagina's op `index,follow`, 91
+   adressen in sitemap.xml, een Sitemap-regel in robots.txt en geen
+   "nog noindex" meer in llms.txt.
+4. Commit via branch en PR; merge na Bens go.
+Let op: canonical, sitemap en llms.txt wijzen naar datalabcoach.nl.
+Neem eerst het domeinbesluit (S-08). De opening is in een losse kopie
+geoefend: de sitemap en robots.txt zijn dan gelijk aan die van vóór
+deze ronde.
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004
