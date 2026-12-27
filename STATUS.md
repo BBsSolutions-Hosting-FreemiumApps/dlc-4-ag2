@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 26 december 2026, ronde 71 menu-overlay
+Laatst bijgewerkt: 27 december 2026, ronde 72 interactieve voorkant
 
 ## Actuele stage
 Actuele stage: 4 Audit — Fase 1 audit-fixes (S-01, S-02, S-03, S-05,
@@ -27,7 +27,8 @@ Een nieuwe ronde krijgt eerst hier een regel, dan pas bouwen.
 | Ronde 68 menu/loep | PR #75 gemerged (main 21d9dbe), productie getest | 5 Live | - |
 | Ronde 69 sublabels | PR #76 gemerged (main 27e5698), productie getest | 5 Live | - |
 | Ronde 70 korte knoppen | PR #77 gemerged (main 1f2125f), productie getest | 5 Live | - |
-| Ronde 71 menu-overlay | branch fix/plusmin-niet-door-menu, preview controle | 5 Live | Bens merge-go |
+| Ronde 71 menu-overlay | PR #78 gemerged (main 0039a76) | 5 Live | - |
+| Ronde 72 interactieve voorkant (stap 1) | gebouwd en lokaal getest, branch feat/interactieve-voorkant | 3 Fase 0 | Bens beoordeling van de preview en merge-go |
 
 Afgerond in stage 5: t/m ronde 62 plus Fase 1, PR #66 en PR #67
 (docs Git-workflow), live
@@ -38,6 +39,31 @@ d517ce7, getest 25 dec 2026). Het oude Direct Upload-project
 (4a4b990) en wordt niet meer aangeraakt. Historische vermeldingen
 hieronder als "niet live / wacht op upload-go" slaan op die oude
 Direct Upload-route en zijn achterhaald door de Git-workflow.
+
+## Stap 1 — Interactieve voorkant (ronde 72, 27 dec 2026)
+Status: gebouwd, PR open, niet gemerged.
+- [x] `#keuzehulp`: 5 vragen, advies is altijd één van de 4 tarieven.
+      Prijs, naam en uitleg komen uit `pricingTiers`.
+- [x] `#stack-kiezer`: alle 42 `stackTools`, filters op kosten en doel.
+- [x] `#ai-demo`: de 4 `assistantExamples`, nagebootst met verzonnen
+      gegevens. Er draait geen echte AI en er gaat niets weg.
+- [x] `#voortgang`: de 4 `processSteps` afvinken, stand blijft alleen
+      in de eigen browser (localStorage `dlc-route`).
+- [x] Alle nieuwe teksten in content.json en de EN/DE/FR/ES-varianten.
+- [x] Overflow hersteld die al op main stond: header op 320px en
+      kostenlijst op Stack, bij de grootste tekststand.
+- [ ] Ben: indeling `costType` en `goals` per tool nakijken. Die is
+      afgeleid uit de bestaande kostentekst en groep. Nod-bot, Hermes en
+      "Bewust gestopt" staan op "Hangt van de inzet af".
+- [ ] Ben: DE/FR/ES-teksten laten nalezen door een moedertaalspreker.
+- [ ] Ben: wel of niet in het hoofdmenu. Nu te vinden via knoppen op
+      Home, Tarief, Stack, Assistent en Aanpak.
+- [ ] CHECK: `pagina/*/index.html` heeft geen noindex-meta en robots.txt
+      staat alles toe. Dit bestond al en is in deze ronde niet gewijzigd.
+Controle: `node scripts/check-funnel.mjs` (alle 1024 combinaties per
+taal) en Chrome-test op dist/: 5 talen, 5 thema's, 320 t/m 1920px,
+geen console-fouten, geen overflow, laagste contrast van de nieuwe
+onderdelen 4,57:1.
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004

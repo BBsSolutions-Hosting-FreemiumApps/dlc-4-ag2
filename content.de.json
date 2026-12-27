@@ -1237,7 +1237,12 @@
       "order": 1,
       "plainName": "der Tresor für deinen Code",
       "slug": "github",
-      "what": "Hier lebt der Code deiner Website oder deines Tools, in einem eigenen Ordner, einem Repo, mit seiner ganzen Geschichte."
+      "what": "Hier lebt der Code deiner Website oder deines Tools, in einem eigenen Ordner, einem Repo, mit seiner ganzen Geschichte.",
+      "costType": "freemium",
+      "goals": [
+        "website",
+        "online"
+      ]
     },
     {
       "aliases": [
@@ -1257,7 +1262,11 @@
       "order": 2,
       "plainName": "die Werkbank",
       "slug": "vs-code",
-      "what": "Der Editor, in dem Code geschrieben und geändert wird. Bei mir läuft er auch im Browser auf meinem Server."
+      "what": "Der Editor, in dem Code geschrieben und geändert wird. Bei mir läuft er auch im Browser auf meinem Server.",
+      "costType": "free",
+      "goals": [
+        "website"
+      ]
     },
     {
       "aliases": [
@@ -1279,7 +1288,11 @@
       "order": 3,
       "plainName": "die Ziegel und die Farbe",
       "slug": "html-css",
-      "what": "HTML ist Inhalt und Aufbau einer Seite, CSS entscheidet, wie sie aussieht. Für viele Websites ist das schon alles, was du brauchst."
+      "what": "HTML ist Inhalt und Aufbau einer Seite, CSS entscheidet, wie sie aussieht. Für viele Websites ist das schon alles, was du brauchst.",
+      "costType": "free",
+      "goals": [
+        "website"
+      ]
     },
     {
       "aliases": [
@@ -1299,7 +1312,11 @@
       "order": 4,
       "plainName": "schnell und leicht bauen",
       "slug": "astro",
-      "what": "Ein Baukasten, der deine Inhalte in fertige, sehr schnelle Seiten verwandelt."
+      "what": "Ein Baukasten, der deine Inhalte in fertige, sehr schnelle Seiten verwandelt.",
+      "costType": "free",
+      "goals": [
+        "website"
+      ]
     },
     {
       "aliases": [
@@ -1319,7 +1336,11 @@
       "order": 5,
       "plainName": "für echte Web-Apps",
       "slug": "nextjs",
-      "what": "Ein Framework für Websites, die mehr können müssen: einloggen, buchen, bezahlen, Dashboards."
+      "what": "Ein Framework für Websites, die mehr können müssen: einloggen, buchen, bezahlen, Dashboards.",
+      "costType": "free",
+      "goals": [
+        "website"
+      ]
     },
     {
       "aliases": [
@@ -1339,7 +1360,12 @@
       "order": 6,
       "plainName": "pflege deine Website selbst",
       "slug": "wordpress",
-      "what": "Das bekannteste System, um Seiten, Texte und Fotos selbst zu verwalten, ohne Code."
+      "what": "Das bekannteste System, um Seiten, Texte und Fotos selbst zu verwalten, ohne Code.",
+      "costType": "free",
+      "goals": [
+        "website",
+        "inhoud"
+      ]
     },
     {
       "aliases": [
@@ -1360,7 +1386,12 @@
       "order": 7,
       "plainName": "Blöcke mit Superkräften",
       "slug": "crocoblock",
-      "what": "Ein Satz Erweiterungen, mit dem WordPress mehr kann: Formulare, Filter, Buchungen, Mitgliederseiten und eigene Inhaltstypen."
+      "what": "Ein Satz Erweiterungen, mit dem WordPress mehr kann: Formulare, Filter, Buchungen, Mitgliederseiten und eigene Inhaltstypen.",
+      "costType": "paid",
+      "goals": [
+        "website",
+        "inhoud"
+      ]
     },
     {
       "aliases": [
@@ -1380,7 +1411,11 @@
       "order": 8,
       "plainName": "ziehen und ablegen",
       "slug": "divi",
-      "what": "Ein visueller Baukasten, mit dem du Seiten durch Ziehen von Blöcken baust, ohne Code."
+      "what": "Ein visueller Baukasten, mit dem du Seiten durch Ziehen von Blöcken baust, ohne Code.",
+      "costType": "paid",
+      "goals": [
+        "website"
+      ]
     },
     {
       "aliases": [
@@ -1405,7 +1440,11 @@
       "order": 9,
       "plainName": "ein leichtes, schnelles Theme",
       "slug": "astra",
-      "what": "Astra ist ein leichtes WordPress-Theme, Spectra ergänzt den Standard-Editor um zusätzliche Blöcke."
+      "what": "Astra ist ein leichtes WordPress-Theme, Spectra ergänzt den Standard-Editor um zusätzliche Blöcke.",
+      "costType": "freemium",
+      "goals": [
+        "website"
+      ]
     },
     {
       "aliases": [
@@ -1425,7 +1464,12 @@
       "order": 10,
       "plainName": "der bekannte Seitenbaukasten",
       "slug": "elementor",
-      "what": "Ein weit verbreiteter visueller Baukasten für WordPress-Seiten."
+      "what": "Ein weit verbreiteter visueller Baukasten für WordPress-Seiten.",
+      "costType": "freemium",
+      "goals": [
+        "website",
+        "inhoud"
+      ]
     },
     {
       "aliases": [
@@ -1445,7 +1489,11 @@
       "order": 11,
       "plainName": "Inhalt getrennt von der Form",
       "slug": "payload-cms",
-      "what": "Ein modernes CMS, bei dem deine Inhalte getrennt von deiner Website stehen, die diese Inhalte sehr schnell zeigt. Das nennt man headless."
+      "what": "Ein modernes CMS, bei dem deine Inhalte getrennt von deiner Website stehen, die diese Inhalte sehr schnell zeigt. Das nennt man headless.",
+      "costType": "free",
+      "goals": [
+        "inhoud"
+      ]
     },
     {
       "aliases": [
@@ -1470,7 +1518,11 @@
       "order": 12,
       "plainName": "einfache Verwaltung ohne WordPress",
       "slug": "pages-cms",
-      "what": "Kleine Verwaltungsoberflächen, in denen du den Text einer schnellen statischen Website bearbeitest, während alles sauber in GitHub bleibt."
+      "what": "Kleine Verwaltungsoberflächen, in denen du den Text einer schnellen statischen Website bearbeitest, während alles sauber in GitHub bleibt.",
+      "costType": "free",
+      "goals": [
+        "inhoud"
+      ]
     },
     {
       "aliases": [
@@ -1493,7 +1545,11 @@
       "order": 13,
       "plainName": "die Haustür deiner Website",
       "slug": "cloudflare",
-      "what": "Kümmert sich um deine Domain-Verweise (DNS), Sicherheit, Tempo und bringt schnelle Websites über Pages und Workers online."
+      "what": "Kümmert sich um deine Domain-Verweise (DNS), Sicherheit, Tempo und bringt schnelle Websites über Pages und Workers online.",
+      "costType": "freemium",
+      "goals": [
+        "online"
+      ]
     },
     {
       "aliases": [
@@ -1515,7 +1571,11 @@
       "order": 14,
       "plainName": "dein eigenes Stück Server",
       "slug": "netcup-vps",
-      "what": "Dein eigener virtueller Server, auf dem ich Websites, Automatisierung und Tools laufen lasse. Ich verwalte fünf davon, jeder mit seiner eigenen Aufgabe."
+      "what": "Dein eigener virtueller Server, auf dem ich Websites, Automatisierung und Tools laufen lasse. Ich verwalte fünf davon, jeder mit seiner eigenen Aufgabe.",
+      "costType": "paid",
+      "goals": [
+        "online"
+      ]
     },
     {
       "aliases": [
@@ -1535,7 +1595,11 @@
       "order": 15,
       "plainName": "Apps mit einem Klick online",
       "slug": "coolify",
-      "what": "Ein Panel auf deinem eigenen Server, mit dem du Apps und Websites aus GitHub ausrollst."
+      "what": "Ein Panel auf deinem eigenen Server, mit dem du Apps und Websites aus GitHub ausrollst.",
+      "costType": "free",
+      "goals": [
+        "online"
+      ]
     },
     {
       "aliases": [
@@ -1555,7 +1619,11 @@
       "order": 16,
       "plainName": "Hosting sauber verwalten",
       "slug": "cloudpanel",
-      "what": "Ein übersichtliches Panel für klassisches Hosting, vor allem WordPress-Websites mit E-Mail und Datenbanken."
+      "what": "Ein übersichtliches Panel für klassisches Hosting, vor allem WordPress-Websites mit E-Mail und Datenbanken.",
+      "costType": "free",
+      "goals": [
+        "online"
+      ]
     },
     {
       "aliases": [
@@ -1575,7 +1643,11 @@
       "order": 17,
       "plainName": "Hosting-Panel, wird abgebaut",
       "slug": "enhance",
-      "what": "Ein Hosting-Panel, das ich für Kundenwebsites genutzt habe; diese Arbeit verlagere ich Schritt für Schritt auf meine eigenen Server mit Coolify und CloudPanel."
+      "what": "Ein Hosting-Panel, das ich für Kundenwebsites genutzt habe; diese Arbeit verlagere ich Schritt für Schritt auf meine eigenen Server mit Coolify und CloudPanel.",
+      "costType": "paid",
+      "goals": [
+        "online"
+      ]
     },
     {
       "aliases": [
@@ -1595,7 +1667,11 @@
       "order": 18,
       "plainName": "der Motor deines Assistenten",
       "slug": "n8n",
-      "what": "Damit baust du Automatisierungen als Flussdiagramm: Wenn das passiert, tue jenes. Meins läuft auf meinem eigenen Server."
+      "what": "Damit baust du Automatisierungen als Flussdiagramm: Wenn das passiert, tue jenes. Meins läuft auf meinem eigenen Server.",
+      "costType": "freemium",
+      "goals": [
+        "automatiseren"
+      ]
     },
     {
       "aliases": [
@@ -1615,7 +1691,11 @@
       "order": 19,
       "plainName": "Blöcke visuell ziehen",
       "slug": "make",
-      "what": "Automatisiere, indem du Blöcke zusammenziehst, mit vielen fertigen Verbindungen."
+      "what": "Automatisiere, indem du Blöcke zusammenziehst, mit vielen fertigen Verbindungen.",
+      "costType": "freemium",
+      "goals": [
+        "automatiseren"
+      ]
     },
     {
       "aliases": [
@@ -1635,7 +1715,11 @@
       "order": 20,
       "plainName": "die Steckdosenleiste",
       "slug": "composio",
-      "what": "Verbindet deinen KI-Assistenten sicher mit Apps wie Gmail, Calendar, Drive und Slack, ohne dass du programmieren musst."
+      "what": "Verbindet deinen KI-Assistenten sicher mit Apps wie Gmail, Calendar, Drive und Slack, ohne dass du programmieren musst.",
+      "costType": "freemium",
+      "goals": [
+        "automatiseren"
+      ]
     },
     {
       "aliases": [
@@ -1655,7 +1739,11 @@
       "order": 21,
       "plainName": "der schnellste Start",
       "slug": "zapier",
-      "what": "Fertige Verbindungen zwischen tausenden Apps: Wenn hier etwas passiert, tue dort etwas."
+      "what": "Fertige Verbindungen zwischen tausenden Apps: Wenn hier etwas passiert, tue dort etwas.",
+      "costType": "freemium",
+      "goals": [
+        "automatiseren"
+      ]
     },
     {
       "aliases": [
@@ -1672,7 +1760,12 @@
       "order": 22,
       "plainName": "mein eigener Bot auf meinem eigenen Server, über n8n",
       "slug": "nod",
-      "what": "Mein selbstgebauter KI-Assistent auf meinem eigenen Server, verbunden mit n8n. Er behält den Überblick, meldet sich und bereitet Dinge vor."
+      "what": "Mein selbstgebauter KI-Assistent auf meinem eigenen Server, verbunden mit n8n. Er behält den Überblick, meldet sich und bereitet Dinge vor.",
+      "costType": "varies",
+      "goals": [
+        "automatiseren",
+        "ai"
+      ]
     },
     {
       "aliases": [
@@ -1693,7 +1786,12 @@
       "order": 23,
       "plainName": "Agenten, die Arbeit erledigen",
       "slug": "hermes",
-      "what": "KI-Agenten, die auf meinem Server selbstständig Aufgaben ausführen, zum Beispiel prüfen und berichten."
+      "what": "KI-Agenten, die auf meinem Server selbstständig Aufgaben ausführen, zum Beispiel prüfen und berichten.",
+      "costType": "varies",
+      "goals": [
+        "automatiseren",
+        "ai"
+      ]
     },
     {
       "aliases": [
@@ -1714,7 +1812,11 @@
       "order": 24,
       "plainName": "der Vorbereiter",
       "slug": "lumo",
-      "what": "Meine feste KI zur Vorbereitung: Pläne, Texte und Bauaufträge so aufsetzen, dass die Ausführung leicht wird."
+      "what": "Meine feste KI zur Vorbereitung: Pläne, Texte und Bauaufträge so aufsetzen, dass die Ausführung leicht wird.",
+      "costType": "paid",
+      "goals": [
+        "ai"
+      ]
     },
     {
       "aliases": [
@@ -1746,7 +1848,11 @@
       "order": 25,
       "plainName": "OpenAIs Assistent, immer an",
       "slug": "chatgpt",
-      "what": "ChatGPT ist OpenAIs bekannter KI-Assistent. Mit Dots bekommt er einen eigenen Computer in der Cloud und arbeitet zwischen Gesprächen an einem Ziel weiter. Code (Codex) ist der Baumeister, der in deinem Code arbeitet."
+      "what": "ChatGPT ist OpenAIs bekannter KI-Assistent. Mit Dots bekommt er einen eigenen Computer in der Cloud und arbeitet zwischen Gesprächen an einem Ziel weiter. Code (Codex) ist der Baumeister, der in deinem Code arbeitet.",
+      "costType": "freemium",
+      "goals": [
+        "ai"
+      ]
     },
     {
       "aliases": [
@@ -1772,7 +1878,11 @@
       "order": 26,
       "plainName": "Design und Agenten von Google",
       "slug": "gemini",
-      "what": "Gemini ist Googles KI-Assistent für Fragen, Texte und Design. Gemini Agents und Antigravity sind die Arbeitsseite: Agenten, die Pläne machen, Code schreiben und Aufgaben ausführen, in der App, im Terminal oder in der Cloud."
+      "what": "Gemini ist Googles KI-Assistent für Fragen, Texte und Design. Gemini Agents und Antigravity sind die Arbeitsseite: Agenten, die Pläne machen, Code schreiben und Aufgaben ausführen, in der App, im Terminal oder in der Cloud.",
+      "costType": "freemium",
+      "goals": [
+        "ai"
+      ]
     },
     {
       "aliases": [
@@ -1804,7 +1914,11 @@
       "order": 27,
       "plainName": "Anthropics proaktiver Assistent",
       "slug": "claude",
-      "what": "Claude ist Anthropics KI. Duet ist der proaktive Assistent, der von sich aus meldet, was Aufmerksamkeit braucht, und auf seinem eigenen Cloud-Computer weiterarbeitet; Claude Code ist der Baumeister im Terminal. Achtung: Duet ist in Europa noch nicht verfügbar, es gibt eine Warteliste."
+      "what": "Claude ist Anthropics KI. Duet ist der proaktive Assistent, der von sich aus meldet, was Aufmerksamkeit braucht, und auf seinem eigenen Cloud-Computer weiterarbeitet; Claude Code ist der Baumeister im Terminal. Achtung: Duet ist in Europa noch nicht verfügbar, es gibt eine Warteliste.",
+      "costType": "freemium",
+      "goals": [
+        "ai"
+      ]
     },
     {
       "aliases": [
@@ -1830,7 +1944,11 @@
       "order": 28,
       "plainName": "Hilfe in deinem Code und ein Arbeitsplatz in der Cloud",
       "slug": "copilot",
-      "what": "Copilot ist GitHubs KI-Hilfe, die in deinem Code mitschreibt und mitdenkt. Codespaces ist ein kompletter Arbeitsplatz in der Cloud, damit du von jedem Gerät aus in deinem Repo arbeiten kannst."
+      "what": "Copilot ist GitHubs KI-Hilfe, die in deinem Code mitschreibt und mitdenkt. Codespaces ist ein kompletter Arbeitsplatz in der Cloud, damit du von jedem Gerät aus in deinem Repo arbeiten kannst.",
+      "costType": "freemium",
+      "goals": [
+        "ai"
+      ]
     },
     {
       "aliases": [
@@ -1856,7 +1974,11 @@
       "order": 29,
       "plainName": "KI-Teamkollegen von xAI",
       "slug": "grok",
-      "what": "Grok ist xAIs KI. Grok Bots sind benannte KI-Teamkollegen, jeder mit eigener Aufgabe, die auf einem gemeinsamen Cloud-Computer arbeiten und weitermachen, wenn du weg bist."
+      "what": "Grok ist xAIs KI. Grok Bots sind benannte KI-Teamkollegen, jeder mit eigener Aufgabe, die auf einem gemeinsamen Cloud-Computer arbeiten und weitermachen, wenn du weg bist.",
+      "costType": "freemium",
+      "goals": [
+        "ai"
+      ]
     },
     {
       "aliases": [
@@ -1877,7 +1999,11 @@
       "order": 30,
       "plainName": "der persönliche Assistent",
       "slug": "muse",
-      "what": "Mein Assistent für Kalender, E-Mail, Admin, Erinnerungen und das Prüfen von Ergebnissen."
+      "what": "Mein Assistent für Kalender, E-Mail, Admin, Erinnerungen und das Prüfen von Ergebnissen.",
+      "costType": "paid",
+      "goals": [
+        "ai"
+      ]
     },
     {
       "aliases": [
@@ -1897,7 +2023,12 @@
       "order": 31,
       "plainName": "der Baumeister im Terminal",
       "slug": "muse-code",
-      "what": "Ein KI-Baumeister, der im Code eines Repos arbeitet: bauen, testen und anpassen, mit mir als Kontrolleur."
+      "what": "Ein KI-Baumeister, der im Code eines Repos arbeitet: bauen, testen und anpassen, mit mir als Kontrolleur.",
+      "costType": "paid",
+      "goals": [
+        "website",
+        "ai"
+      ]
     },
     {
       "aliases": [
@@ -1924,7 +2055,11 @@
       "order": 32,
       "plainName": "die französische KI, kostenlose Version",
       "slug": "vibe",
-      "what": "Vibe ist Mistrals KI-Assistent aus Frankreich, früher Le Chat. Ich nutze die kostenlose Version; mein kostenpflichtiges Abo habe ich bewusst gestoppt, weil kostenlos für meinen Einsatz reichte."
+      "what": "Vibe ist Mistrals KI-Assistent aus Frankreich, früher Le Chat. Ich nutze die kostenlose Version; mein kostenpflichtiges Abo habe ich bewusst gestoppt, weil kostenlos für meinen Einsatz reichte.",
+      "costType": "freemium",
+      "goals": [
+        "ai"
+      ]
     },
     {
       "aliases": [
@@ -1945,7 +2080,11 @@
       "order": 33,
       "plainName": "der eigenständige Baumeister",
       "slug": "devin",
-      "what": "Devin ist ein KI-Baumeister, der selbstständig an einem Auftrag in einem Repo arbeitet und eine fertige Änderung liefert. In meinem Stack läuft er aus; ich lasse das Abo stoppen."
+      "what": "Devin ist ein KI-Baumeister, der selbstständig an einem Auftrag in einem Repo arbeitet und eine fertige Änderung liefert. In meinem Stack läuft er aus; ich lasse das Abo stoppen.",
+      "costType": "paid",
+      "goals": [
+        "ai"
+      ]
     },
     {
       "aliases": [
@@ -1967,7 +2106,12 @@
       "order": 34,
       "plainName": "Apps im Browser bauen",
       "slug": "replit",
-      "what": "Replit ist ein Online-Arbeitsplatz, um mit KI-Hilfe Apps zu bauen, direkt im Browser. Es hat Cline übernommen, den Baumeister, den ich früher genutzt habe."
+      "what": "Replit ist ein Online-Arbeitsplatz, um mit KI-Hilfe Apps zu bauen, direkt im Browser. Es hat Cline übernommen, den Baumeister, den ich früher genutzt habe.",
+      "costType": "freemium",
+      "goals": [
+        "website",
+        "ai"
+      ]
     },
     {
       "aliases": [
@@ -1987,7 +2131,11 @@
       "order": 35,
       "plainName": "der Faktenfinder",
       "slug": "perplexity",
-      "what": "Eine Such-KI, die Antworten gleich mit Quellen liefert, praktisch zum Prüfen von Fakten und Preisen."
+      "what": "Eine Such-KI, die Antworten gleich mit Quellen liefert, praktisch zum Prüfen von Fakten und Preisen.",
+      "costType": "freemium",
+      "goals": [
+        "ai"
+      ]
     },
     {
       "aliases": [
@@ -2018,7 +2166,12 @@
       "order": 36,
       "plainName": "erst sehen, dann bauen",
       "slug": "figma",
-      "what": "Design-Tools, um eine Website erst als Bild zu machen und zu besprechen, bevor Code ins Spiel kommt."
+      "what": "Design-Tools, um eine Website erst als Bild zu machen und zu besprechen, bevor Code ins Spiel kommt.",
+      "costType": "freemium",
+      "goals": [
+        "website",
+        "ai"
+      ]
     },
     {
       "aliases": [
@@ -2041,7 +2194,11 @@
       "order": 37,
       "plainName": "das Büro",
       "slug": "google-workspace",
-      "what": "Gmail, Calendar, Drive und Docs auf deiner eigenen Domain, sauber miteinander verbunden."
+      "what": "Gmail, Calendar, Drive und Docs auf deiner eigenen Domain, sauber miteinander verbunden.",
+      "costType": "paid",
+      "goals": [
+        "kantoor"
+      ]
     },
     {
       "aliases": [
@@ -2061,7 +2218,11 @@
       "order": 38,
       "plainName": "der Tresor",
       "slug": "proton-drive",
-      "what": "Verschlüsselter Speicher für wichtige Dateien und Backups, in den nur du hineinkommst."
+      "what": "Verschlüsselter Speicher für wichtige Dateien und Backups, in den nur du hineinkommst.",
+      "costType": "freemium",
+      "goals": [
+        "kantoor"
+      ]
     },
     {
       "aliases": [
@@ -2081,7 +2242,11 @@
       "order": 39,
       "plainName": "die Durchreichestelle",
       "slug": "dropbox",
-      "what": "Ein neutraler Ort, an dem meine KIs Arbeit aneinander weitergeben: Vorbereitung, Bauen und Prüfen, sauber in Ordnern."
+      "what": "Ein neutraler Ort, an dem meine KIs Arbeit aneinander weitergeben: Vorbereitung, Bauen und Prüfen, sauber in Ordnern.",
+      "costType": "freemium",
+      "goals": [
+        "kantoor"
+      ]
     },
     {
       "aliases": [
@@ -2101,7 +2266,11 @@
       "order": 40,
       "plainName": "das zweite Gehirn",
       "slug": "obsidian",
-      "what": "Notizen und Wissen lokal als einfache Textdateien gespeichert, miteinander verknüpft."
+      "what": "Notizen und Wissen lokal als einfache Textdateien gespeichert, miteinander verknüpft.",
+      "costType": "free",
+      "goals": [
+        "kantoor"
+      ]
     },
     {
       "aliases": [
@@ -2131,7 +2300,12 @@
       "order": 41,
       "plainName": "Benachrichtigungen an einem Ort",
       "slug": "communicatie",
-      "what": "Kanäle, in denen Benachrichtigungen aus Automatisierung und von Assistenten hereinkommen, gebündelt statt verstreut."
+      "what": "Kanäle, in denen Benachrichtigungen aus Automatisierung und von Assistenten hereinkommen, gebündelt statt verstreut.",
+      "costType": "freemium",
+      "goals": [
+        "automatiseren",
+        "kantoor"
+      ]
     },
     {
       "aliases": [
@@ -2146,7 +2320,319 @@
       "order": 42,
       "plainName": "kostenbewusst wählen",
       "slug": "gestopt",
-      "what": "Tools, die ich genutzt und bewusst gestoppt, abgebaut oder auf kostenlos zurückgebracht habe: Vibe von Mistral läuft jetzt kostenlos, Devin stoppt, und Cline ist Teil von Replit geworden."
+      "what": "Tools, die ich genutzt und bewusst gestoppt, abgebaut oder auf kostenlos zurückgebracht habe: Vibe von Mistral läuft jetzt kostenlos, Devin stoppt, und Cline ist Teil von Replit geworden.",
+      "costType": "varies",
+      "goals": [
+        "kantoor"
+      ]
     }
-  ]
+  ],
+  "funnel": {
+    "navLabel": "Interaktive Bereiche",
+    "views": [
+      {
+        "id": "keuzehulp",
+        "tab": "Wahlhilfe",
+        "headline": "Fünf Fragen. Ein Vorgehen, das passt.",
+        "intro": "Wähle jeweils die Antwort, die am besten zu dir passt. Du bekommst einen der vier festen Tarife als Empfehlung."
+      },
+      {
+        "id": "stack-kiezer",
+        "tab": "Stack-Finder",
+        "headline": "Wähle dein Ziel. Sieh, was dazu passt.",
+        "intro": "Filtere alle meine Werkzeuge nach Kosten und nach dem, was du erreichen willst. Klick weiter für eine Erklärung in einfacher Sprache."
+      },
+      {
+        "id": "ai-demo",
+        "tab": "KI-Demo",
+        "headline": "Der Assistent bereitet vor. Du entscheidest.",
+        "intro": "Wähle eine Aufgabe, lass den Assistenten einen Vorschlag machen und entscheide selbst, was damit passiert."
+      },
+      {
+        "id": "voortgang",
+        "tab": "Fortschritt",
+        "headline": "Vier Schritte. Hake ab, was fertig ist.",
+        "intro": "So siehst du, wo du stehst und was als Nächstes kommt."
+      }
+    ],
+    "links": {
+      "home": "Welches Vorgehen passt zu dir?",
+      "tarief": "Hilf mir bei der Wahl",
+      "stack": "Stack-Finder öffnen",
+      "assistent": "Demo ausprobieren",
+      "aanpak": "Fortschritt verfolgen"
+    },
+    "quiz": {
+      "progress": "Frage {n} von {total}",
+      "back": "Vorherige Frage",
+      "restart": "Neu beginnen",
+      "resultLabel": "Das passt zu dir",
+      "whyLabel": "Deine Antworten, die dazu passen",
+      "note": "Das ist eine erste Richtung. Im kostenlosen Erstgespräch klären wir, ob es stimmt, und vereinbaren den Betrag vorab.",
+      "tierCta": "Diesen Tarif ansehen",
+      "contactCta": "Kostenloses Erstgespräch planen",
+      "tiebreakQuestion": "doel",
+      "questions": [
+        {
+          "id": "situatie",
+          "question": "Wo stehst du gerade?",
+          "options": [
+            {
+              "id": "start",
+              "label": "Ich habe nur eine Idee oder eine Domain",
+              "tier": "boost-traject",
+              "points": 2
+            },
+            {
+              "id": "vast",
+              "label": "Es steht schon etwas, aber ich hänge an einer Sache fest",
+              "tier": "kickstart",
+              "points": 2
+            },
+            {
+              "id": "bezig",
+              "label": "Ich baue schon gut selbst weiter",
+              "tier": "op-afstand",
+              "points": 2
+            },
+            {
+              "id": "live",
+              "label": "Meine Website ist live",
+              "tier": "cms-crm",
+              "points": 2
+            }
+          ]
+        },
+        {
+          "id": "doel",
+          "question": "Was willst du zuerst erreichen?",
+          "options": [
+            {
+              "id": "oplossen",
+              "label": "Eine Blockade lösen",
+              "tier": "kickstart",
+              "points": 3
+            },
+            {
+              "id": "livegang",
+              "label": "Meine ganze Website live bringen",
+              "tier": "boost-traject",
+              "points": 3
+            },
+            {
+              "id": "doorbouwen",
+              "label": "Selbst weiterbauen und zwischendurch Fragen stellen",
+              "tier": "op-afstand",
+              "points": 3
+            },
+            {
+              "id": "beheren",
+              "label": "Kunden und Inhalte selbst verwalten",
+              "tier": "cms-crm",
+              "points": 3
+            }
+          ]
+        },
+        {
+          "id": "omvang",
+          "question": "Wie viel Arbeit ist noch übrig?",
+          "options": [
+            {
+              "id": "klein",
+              "label": "Eine klare Aufgabe",
+              "tier": "kickstart",
+              "points": 2
+            },
+            {
+              "id": "groot",
+              "label": "Fast alles, von der Domain bis zum Livegang",
+              "tier": "boost-traject",
+              "points": 2
+            },
+            {
+              "id": "stukjes",
+              "label": "Kleine Teile, die ich selbst mache",
+              "tier": "op-afstand",
+              "points": 2
+            },
+            {
+              "id": "systeem",
+              "label": "Ein CMS oder CRM muss dazukommen",
+              "tier": "cms-crm",
+              "points": 2
+            }
+          ]
+        },
+        {
+          "id": "hulp",
+          "question": "Welche Hilfe passt zu dir?",
+          "options": [
+            {
+              "id": "sessie",
+              "label": "Einmal gemeinsam am Bildschirm",
+              "tier": "kickstart",
+              "points": 2
+            },
+            {
+              "id": "traject",
+              "label": "Mehrmals gemeinsam, Schritt für Schritt",
+              "tier": "boost-traject",
+              "points": 2
+            },
+            {
+              "id": "chat",
+              "label": "Fragen per E-Mail oder Chat stellen",
+              "tier": "op-afstand",
+              "points": 2
+            },
+            {
+              "id": "overdracht",
+              "label": "Gemeinsam einrichten, danach eine kurze Übergabe",
+              "tier": "cms-crm",
+              "points": 2
+            }
+          ]
+        },
+        {
+          "id": "tevreden",
+          "question": "Wann bist du zufrieden?",
+          "options": [
+            {
+              "id": "opgelost",
+              "label": "Wenn das Problem weg ist und ich verstehe, warum",
+              "tier": "kickstart",
+              "points": 1
+            },
+            {
+              "id": "online",
+              "label": "Wenn meine Website wirklich online ist",
+              "tier": "boost-traject",
+              "points": 1
+            },
+            {
+              "id": "ritme",
+              "label": "Wenn ich in meinem eigenen Tempo weiterbaue",
+              "tier": "op-afstand",
+              "points": 1
+            },
+            {
+              "id": "overzicht",
+              "label": "Wenn ich alles an einem Ort verwalten kann",
+              "tier": "cms-crm",
+              "points": 1
+            }
+          ]
+        }
+      ]
+    },
+    "stack": {
+      "costLabel": "Kosten",
+      "goalLabel": "Ziel",
+      "all": "Alle",
+      "count": "{n} von {total} Werkzeugen",
+      "empty": "Nichts gefunden mit diesen Filtern.",
+      "reset": "Filter löschen",
+      "costs": [
+        {
+          "id": "free",
+          "label": "Kostenlos"
+        },
+        {
+          "id": "freemium",
+          "label": "Basis kostenlos, mehr kostet"
+        },
+        {
+          "id": "paid",
+          "label": "Bezahlt"
+        },
+        {
+          "id": "varies",
+          "label": "Hängt vom Einsatz ab"
+        }
+      ],
+      "goals": [
+        {
+          "id": "website",
+          "label": "Website bauen"
+        },
+        {
+          "id": "inhoud",
+          "label": "Inhalte pflegen"
+        },
+        {
+          "id": "online",
+          "label": "Online stellen"
+        },
+        {
+          "id": "automatiseren",
+          "label": "Arbeit automatisieren"
+        },
+        {
+          "id": "ai",
+          "label": "Hilfe von KI"
+        },
+        {
+          "id": "kantoor",
+          "label": "Büro und Dateien"
+        }
+      ]
+    },
+    "demo": {
+      "chooseLabel": "Wähle eine Aufgabe",
+      "notice": "Simuliertes Beispiel mit erfundenen Daten. Es läuft keine echte KI und es wird nichts verschickt.",
+      "incomingTitle": "Das kommt herein",
+      "run": "Assistenten vorbereiten lassen",
+      "draftTitle": "Das bereitet der Assistent vor",
+      "decideTitle": "Was machst du damit?",
+      "approve": "Freigeben",
+      "edit": "Anpassen",
+      "reject": "Nicht verwenden",
+      "saveEdit": "Anpassung freigeben",
+      "again": "Noch einmal versuchen",
+      "editLabel": "Vorschlag anpassen",
+      "more": "Mehr zu diesem Beispiel",
+      "contactCta": "Deinen Assistenten besprechen",
+      "outcomes": {
+        "approved": "Freigegeben. Erst jetzt würde der Assistent weitermachen. In dieser Demo passiert nichts.",
+        "edited": "Angepasst und freigegeben. Deine Version zählt, nicht die des Assistenten. In dieser Demo passiert nichts.",
+        "rejected": "Nicht verwendet. Der Vorschlag entfällt und nichts geht raus."
+      },
+      "scenarios": [
+        {
+          "slug": "aanvragen-opvangen",
+          "incoming": "Hallo, ich bin Sanne und habe einen Blumenladen. Meine Website ist halb fertig. Kannst du mir helfen, sie online zu stellen?",
+          "draft": "Zusammenfassung: Sanne will ihre halb fertige Website online stellen.\nFehlt noch: Domainname und Hosting.\n\nHallo Sanne, schön, dass du schreibst. Hast du schon einen Domainnamen und Hosting? Dann schaue ich, was der erste Schritt ist."
+        },
+        {
+          "slug": "agenda-en-opvolging",
+          "incoming": "Angebot an Mark, vor fünf Tagen verschickt. Noch keine Antwort. Dienstag um 10:00 Uhr ist im Kalender frei.",
+          "draft": "Hallo Mark, konntest du dir mein Angebot ansehen? Am Dienstag um 10:00 Uhr habe ich Zeit für deine Fragen. Passt das?"
+        },
+        {
+          "slug": "administratie-klaarzetten",
+          "incoming": "E-Mail von Noor mit einer neuen Adresse und einer Rechnung im Anhang.",
+          "draft": "Bereit zum Eintragen:\n1. Neue Adresse von Noor im CRM.\n2. Rechnung im Ordner Rechnungen.\n\nErst prüfen: Das Rechnungsdatum fehlt."
+        },
+        {
+          "slug": "dagstart-in-een-bericht",
+          "incoming": "Zwölf neue E-Mails, zwei Termine und ein Angebot ohne Antwort.",
+          "draft": "Guten Morgen. Das zählt heute:\n1. Sanne wartet auf eine Antwort.\n2. Termine um 10:00 und 14:00 Uhr.\n3. Das Angebot an Mark ist noch offen."
+        }
+      ]
+    },
+    "progress": {
+      "count": "{n} von {total} Schritten fertig",
+      "step": "Schritt {n}",
+      "markDone": "Dieser Schritt ist fertig",
+      "undo": "Doch nicht fertig",
+      "current": "Jetzt an der Reihe",
+      "done": "Fertig",
+      "todo": "Noch offen",
+      "more": "Mehr zu diesem Schritt",
+      "allDone": "Alle Schritte sind fertig. Du kannst jetzt selbst weitermachen.",
+      "reset": "Fortschritt löschen",
+      "storageNote": "Dein Fortschritt bleibt nur in diesem Browser gespeichert.",
+      "contactCta": "Kostenloses Erstgespräch planen"
+    }
+  }
 }
