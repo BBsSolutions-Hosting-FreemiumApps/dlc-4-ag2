@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 27 december 2026, ronde 74 restpunten
+Laatst bijgewerkt: 28 december 2026, ronde 74 restpunten
 
 ## Actuele stage
 Actuele stage: 4 Audit — Fase 1 audit-fixes (S-01, S-02, S-03, S-05,
@@ -28,8 +28,8 @@ Een nieuwe ronde krijgt eerst hier een regel, dan pas bouwen.
 | Ronde 69 sublabels | PR #76 gemerged (main 27e5698), productie getest | 5 Live | - |
 | Ronde 70 korte knoppen | PR #77 gemerged (main 1f2125f), productie getest | 5 Live | - |
 | Ronde 71 menu-overlay | PR #78 gemerged (main 0039a76) | 5 Live | - |
-| Ronde 72 interactieve voorkant (stap 1) | PR #79 open, preview-deploy geslaagd, niet gemerged | 3 Fase 0 | Bens beoordeling van de preview en merge-go |
-| Ronde 73 leadopslag (stap 2) | gebouwd en lokaal getest, PR open vanaf feat/leadopslag, gestapeld op PR #79 | 3 Fase 0 | eerst merge PR #79, dan Cloudflare-instellingen en Bens merge-go |
+| Ronde 72 interactieve voorkant (stap 1) | PR #79 gemerged (main c53bd25), productie-deploy geslaagd | 5 Live | - |
+| Ronde 73 leadopslag (stap 2) | gebouwd en lokaal getest, PR #80 open naar main, main bijgewerkt in de branch | 3 Fase 0 | Cloudflare-instellingen en Bens merge-go |
 | Ronde 74 restpunten (noindex, llms.txt, mailadres) | gebouwd en lokaal getest, extra commit in PR #80 | 3 Fase 0 | gaat mee met PR #80 |
 
 Afgerond in stage 5: t/m ronde 62 plus Fase 1, PR #66 en PR #67
@@ -43,7 +43,7 @@ hieronder als "niet live / wacht op upload-go" slaan op die oude
 Direct Upload-route en zijn achterhaald door de Git-workflow.
 
 ## Stap 1 — Interactieve voorkant (ronde 72, 27 dec 2026)
-Status: gebouwd, PR #79 open, Cloudflare-preview geslaagd, niet gemerged.
+Status: gemerged (PR #79, main c53bd25), live via dlc-4-ag2-git.
 - [x] `#keuzehulp`: 5 vragen, advies is altijd één van de 4 tarieven.
       Prijs, naam en uitleg komen uit `pricingTiers`.
 - [x] `#stack-kiezer`: alle 42 `stackTools`, filters op kosten en doel.
@@ -67,8 +67,7 @@ geen console-fouten, geen overflow, laagste contrast van de nieuwe
 onderdelen 4,57:1.
 
 ## Stap 2 — Leadopslag (ronde 73, 27 dec 2026)
-Status: gebouwd en lokaal getest, PR open, niet gemerged. Bouwt voort
-op PR #79; die gaat eerst.
+Status: gebouwd en lokaal getest, PR #80 open naar main, niet gemerged.
 - [x] Formulier stuurt naar `POST /api/leads` (Pages Function
       `functions/api/leads.js`), opslag in Cloudflare D1.
 - [x] Afgeronde keuzehulp en gekozen stackfilters gaan mee; de
