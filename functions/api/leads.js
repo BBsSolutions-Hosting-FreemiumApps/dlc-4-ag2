@@ -3,7 +3,8 @@
 //   LEADS_DB          D1-database
 //   LEAD_HASH_SALT    secret, voor de code waarmee we pogingen per IP tellen
 //   ALLOWED_ORIGINS   optioneel, extra origins gescheiden door komma's
-import content from "../../content.json" with { type: "json" };
+// Bewust zonder `with { type: "json" }`: de build van Cloudflare Pages kan dat niet lezen.
+import content from "../../content.json";
 
 const MAX_BODY = 20_000;
 const MAX_PER_HOUR = 5;

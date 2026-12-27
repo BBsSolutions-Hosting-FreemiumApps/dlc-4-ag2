@@ -1,11 +1,19 @@
 // Controleert de leadopslag: teksten in vijf talen, validatie, spamafweer
 // en de SQL-migratie, met een SQLite-database in het geheugen.
-// Gebruik: node scripts/check-leads.mjs (Node 22.13 of nieuwer)
+// Gebruik: node scripts/check-leads.mjs (Node 22.15 of nieuwer)
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import { registerHooks } from "node:module";
 import { DatabaseSync } from "node:sqlite";
 import vm from "node:vm";
-import { advise, ipGroup, onRequest } from "../functions/api/leads.js";
+
+// Wrangler leest JSON-imports zelf in; Node heeft daar deze omweg voor nodig.
+registerHooks({
+  load: (url, context, next) => url.endsWith(".json")
+    ? { format: "module", source: `export default ${readFileSync(new URL(url), "utf8")}`, shortCircuit: true }
+    : next(url, context),
+});
+const { advise, ipGroup, onRequest } = await import("../functions/api/leads.js");
 
 const read = (f) => JSON.parse(readFileSync(f, "utf8"));
 const nl = read("content.json");

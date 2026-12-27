@@ -97,6 +97,9 @@ Controle 27 dec 2026:
 - `wrangler pages dev` met lokale D1 en de echte migratie: opslag,
   dubbel versturen, weigeringen, limiet, bewaartermijn, 503 zonder
   instellingen en 404 op interne bestanden geslaagd.
+- Eerste Cloudflare-build van de PR mislukte op `with { type: "json" }`
+  in de Function (nagebootst met Wrangler 3). Import aangepast; bouwt
+  nu met Wrangler 3 en 4.
 - Chrome: quiz naar formulier naar D1 in 5 talen, payload gelijk aan
   de opgeslagen rij. Geen overflow op 320 t/m 767px (480 combinaties
   van scherm, breedte, taal en tekstgrootte). Laagste gemeten contrast
