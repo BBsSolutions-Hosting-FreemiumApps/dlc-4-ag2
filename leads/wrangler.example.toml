@@ -1,0 +1,18 @@
+# Alleen voor databasecommando's (migraties, leads bekijken).
+# Kopieer naar leads/wrangler.toml en vul de twee database-id's in.
+# Die kopie staat in .gitignore. Zet hier nooit secrets in.
+# De bindings van de site zelf stel je in via het Cloudflare-dashboard.
+name = "dlc-leads-beheer"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "LEADS_DB"
+database_name = "dlc-leads"
+database_id = "VUL-IN-PRODUCTIE-ID"
+migrations_dir = "migrations"
+
+[[d1_databases]]
+binding = "LEADS_DB_PREVIEW"
+database_name = "dlc-leads-preview"
+database_id = "VUL-IN-PREVIEW-ID"
+migrations_dir = "migrations"

@@ -810,6 +810,7 @@ body.nav-open .fsize{display:none!important}
  .brandwrap .logo1,body.dlc-scrolled .brandwrap .logo1{height:36px;width:82px}}
 </style>
 <link rel="stylesheet" href="./assets/funnel.css">
+<link rel="stylesheet" href="./assets/leads.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -998,12 +999,13 @@ body.nav-open .fsize{display:none!important}
 <main id="app"></main>
 <div class="strip" id="strip"></div>
 <footer class="foot"><div class="foot__in">
-<div class="foot__meta"><span class="foot__brand" id="footBrand"></span><span class="foot__tag" id="footTagline"></span><span id="copyright"></span><a href="#stack">Stack</a><a href="./llms.txt">llms.txt</a><a href="#top">Home ↑</a><span class="foot__ctrls"><span class="fsize fsize--foot" role="group" aria-label="Tekstgrootte"><button type="button" data-fs="-1" aria-label="Tekst kleiner">−</button><span class="fsLabel2" aria-live="polite">+3++</span><button type="button" data-fs="1" aria-label="Tekst groter">+</button></span><span class="foot__langs"><button type="button" data-lang2="nl">NL</button><button type="button" data-lang2="en">EN</button><button type="button" data-lang2="de">DE</button><button type="button" data-lang2="fr">FR</button><button type="button" data-lang2="es">ES</button></span></span></div>
+<div class="foot__meta"><span class="foot__brand" id="footBrand"></span><span class="foot__tag" id="footTagline"></span><span id="copyright"></span><a href="#stack">Stack</a><a href="./llms.txt">llms.txt</a><a href="#privacy" id="footPrivacy"></a><a href="#top">Home ↑</a><span class="foot__ctrls"><span class="fsize fsize--foot" role="group" aria-label="Tekstgrootte"><button type="button" data-fs="-1" aria-label="Tekst kleiner">−</button><span class="fsLabel2" aria-live="polite">+3++</span><button type="button" data-fs="1" aria-label="Tekst groter">+</button></span><span class="foot__langs"><button type="button" data-lang2="nl">NL</button><button type="button" data-lang2="en">EN</button><button type="button" data-lang2="de">DE</button><button type="button" data-lang2="fr">FR</button><button type="button" data-lang2="es">ES</button></span></span></div>
 </div></footer>
 <noscript><p style="padding:24px">Deze pagina heeft JavaScript nodig om de inhoud uit content.json te tonen.</p></noscript>
 <!-- Inhoud komt via fetch in loadLang() uit content.json (NL) of content.<taal>.json;
 index.html bevat geen sectieteksten. -->
 <script src="./assets/funnel.js"></script>
+<script src="./assets/leads.js"></script>
 <script>
 "use strict";
 var currentShowView = null;
@@ -1027,13 +1029,6 @@ tariefNote:'Zurück zu <a href="#tarief">allen vier Tarifen</a> oder sieh dir er
 inPractice:'In der Praxis', further:'Weiter schauen',
 furtherText:'Alle Begriffe stehen beisammen bei <a href="#mensentaal">Jargon</a>, und alle Werkzeuge auf der <a href="#stack">Stack-Seite</a>. Fachwörter in diesem Text verlinken auf ihre eigene Erklärung.',
 wantTogether:'Willst du das zusammen an deinem eigenen Projekt einrichten?',
-fName:'Dein Name', fNamePh:'Z. B. Sam', fEmail:'Deine E-Mail-Adresse', fEmailPh:'du@beispiel.de',
-fStart:'Womit willst du starten?', fIntake:'Kostenloses Kennenlernen (20 Min.)', fDontKnow:'Ich weiß es noch nicht',
-fBuild:'Was willst du bauen?', fBuildPh:'In zwei Sätzen: was soll entstehen?',
-fStuck:'Wo hängst du gerade fest?', fStuckPh:'Domain, Hosting, WordPress, Assistent\u2026',
-fSend:'Anfrage senden', fNote:'Senden öffnet dein eigenes E-Mail-Programm mit allem ausgefüllt. Deine Daten gehen nirgendwo sonst hin.',
-mailHi:'Hallo BENjamin,', mailName:'Name: ', mailStart:'Starten mit: ', mailBuild:'Was ich bauen will:',
-mailStuck:'Wo ich festhänge:', mailSubject:'Anfrage über datalabcoach.nl \u2014 '
 } : lang==='fr' ? {
 assistantBtn:'Assistant personnel', more:'Plus d\'explication', official:'Site officiel',
 allTerms:'Tous les termes, expliqués un par un', allTools:'Tous les outils, expliqués un par un',
@@ -1052,13 +1047,6 @@ tariefNote:'Retour aux <a href="#tarief">quatre tarifs</a> ou voir d\'abord l\'<
 inPractice:'En pratique', further:'Continuer à explorer',
 furtherText:'Tous les termes sont réunis sur <a href="#mensentaal">Jargon</a>, et tous les outils sur la <a href="#stack">page Stack</a>. Les mots techniques de ce texte mènent à leur propre explication.',
 wantTogether:'Tu veux mettre ça en place ensemble sur ton propre projet ?',
-fName:'Ton nom', fNamePh:'Par ex. Sam', fEmail:'Ton adresse e-mail', fEmailPh:'toi@exemple.fr',
-fStart:'Par quoi veux-tu commencer ?', fIntake:'Premier échange gratuit (20 min)', fDontKnow:'Je ne sais pas encore',
-fBuild:'Que veux-tu construire ?', fBuildPh:'En deux phrases : qu\'est-ce qui doit exister ?',
-fStuck:'Où es-tu bloqué en ce moment ?', fStuckPh:'Domaine, hébergement, WordPress, assistant\u2026',
-fSend:'Envoyer la demande', fNote:'L\'envoi ouvre ton propre programme e-mail avec tout déjà rempli. Tes données ne vont nulle part ailleurs.',
-mailHi:'Bonjour BENjamin,', mailName:'Nom : ', mailStart:'Commencer par : ', mailBuild:'Ce que je veux construire :',
-mailStuck:'Où je suis bloqué :', mailSubject:'Demande via datalabcoach.nl \u2014 '
 } : lang==='es' ? {
 assistantBtn:'Asistente personal', more:'Más explicación', official:'Sitio web oficial',
 allTerms:'Todos los términos, explicados uno a uno', allTools:'Todas las herramientas, explicadas una a una',
@@ -1077,13 +1065,6 @@ tariefNote:'Volver a <a href="#tarief">las cuatro tarifas</a> o ver primero el <
 inPractice:'En la práctica', further:'Seguir explorando',
 furtherText:'Todos los términos están juntos en <a href="#mensentaal">Jerga</a>, y todas las herramientas en la <a href="#stack">página Stack</a>. Las palabras técnicas de este texto enlazan a su propia explicación.',
 wantTogether:'¿Quieres montar esto juntos en tu propio proyecto?',
-fName:'Tu nombre', fNamePh:'Por ej. Sam', fEmail:'Tu correo electrónico', fEmailPh:'tu@ejemplo.es',
-fStart:'¿Con qué quieres empezar?', fIntake:'Primera llamada gratuita (20 min)', fDontKnow:'Aún no lo sé',
-fBuild:'¿Qué quieres construir?', fBuildPh:'En dos frases: ¿qué tiene que haber?',
-fStuck:'¿Dónde estás atascado ahora?', fStuckPh:'Dominio, alojamiento, WordPress, asistente\u2026',
-fSend:'Enviar solicitud', fNote:'Enviar abre tu propio programa de correo con todo ya rellenado. Tus datos no van a ningún otro sitio.',
-mailHi:'Hola BENjamin,', mailName:'Nombre: ', mailStart:'Empezar con: ', mailBuild:'Lo que quiero construir:',
-mailStuck:'Dónde estoy atascado:', mailSubject:'Solicitud vía datalabcoach.nl \u2014 '
 } : lang==='en' ? {
 
 assistantBtn:'Personal assistant', more:'More explanation', official:'Official website',
@@ -1103,13 +1084,6 @@ tariefNote:'Back to <a href="#tarief">all four prices</a> or first view the <a h
 inPractice:'In practice', further:'Keep exploring',
 furtherText:'All terms are together on <a href="#mensentaal">Jargon</a>, and all tools on the <a href="#stack">Stack page</a>. Technical words in this text link to their own explanation.',
 wantTogether:'Do you want to set this up together on your own project?',
-fName:'Your name', fNamePh:'E.g. Sam', fEmail:'Your email address', fEmailPh:'you@example.com',
-fStart:'What do you want to start with?', fIntake:'Free intake (20 min)', fDontKnow:'I do not know yet',
-fBuild:'What do you want to build?', fBuildPh:'In two sentences: what should there be?',
-fStuck:'Where are you stuck right now?', fStuckPh:'Domain, hosting, WordPress, assistant\u2026',
-fSend:'Send request', fNote:'Sending opens your own email program with everything filled in. Your details go nowhere else.',
-mailHi:'Hi BENjamin,', mailName:'Name: ', mailStart:'Starting with: ', mailBuild:'What I want to build:',
-mailStuck:'Where I am stuck:', mailSubject:'Request via datalabcoach.nl \u2014 '
 } : {
 assistantBtn:'Persoonlijke assistent', more:'Meer uitleg', official:'Officiële website',
 allTerms:'Alle termen, één voor één uitgelegd', allTools:'Alle gereedschappen, één voor één uitgelegd',
@@ -1128,13 +1102,6 @@ tariefNote:'Terug naar <a href="#tarief">alle vier de tarieven</a> of bekijk eer
 inPractice:'In de praktijk', further:'Verder kijken',
 furtherText:'Alle termen staan bij elkaar op <a href="#mensentaal">Mensentaal</a>, en alle gereedschappen op de <a href="#stack">Stack-pagina</a>. Technische woorden in deze tekst linken naar hun eigen uitleg.',
 wantTogether:'Wil je dit samen inrichten op jouw eigen project?',
-fName:'Je naam', fNamePh:'Bijv. Sanne', fEmail:'Je e-mailadres', fEmailPh:'jij@voorbeeld.nl',
-fStart:'Waar wil je mee starten?', fIntake:'Gratis intake (20 min)', fDontKnow:'Ik weet het nog niet',
-fBuild:'Wat wil je bouwen?', fBuildPh:'In twee zinnen: wat moet er komen?',
-fStuck:'Waar loop je nu vast?', fStuckPh:'Domein, hosting, WordPress, assistent\u2026',
-fSend:'Verstuur aanvraag', fNote:'Versturen opent je eigen e-mailprogramma met alles al ingevuld. Je gegevens gaan nergens anders heen.',
-mailHi:'Hoi BENjamin,', mailName:'Naam: ', mailStart:'Starten met: ', mailBuild:'Wat ik wil bouwen:',
-mailStuck:'Waar ik vastloop:', mailSubject:'Aanvraag via datalabcoach.nl \u2014 '
 };
 var S = C.siteSettings, H = C.homePage;
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){
@@ -1159,6 +1126,7 @@ return '<span class="nav__row'+(sub?' nav__row--sub':'')+'">'+arrow+'<a'+(sub?' 
 document.getElementById('footBrand').innerHTML = '<svg class="logo1" role="img" aria-label="datalabcoach logo"><use href="#logo-badge"/></svg>';
 document.getElementById('copyright').textContent = S.copyright;
 document.getElementById('footTagline').textContent = S.footerTagline;
+if(C.privacy) document.getElementById('footPrivacy').textContent = C.privacy.label;
 var eyebrow = H.hero.eyebrow, ei = eyebrow.indexOf(', ');
 var eyebrowHtml = ei<0 ? esc(eyebrow)
 : esc(eyebrow.slice(0,ei+1)) + ' <b>' + esc(eyebrow.slice(ei+2)) + '</b>';
@@ -1198,7 +1166,9 @@ return '<a href="' + href + '">' + part.text + '</a>';
 }).join('');
 }
 /* Interactieve voorkant (assets/funnel.js), teksten uit C.funnel. */
+/* Formulier en privacypagina (assets/leads.js), teksten uit C.leadForm en C.privacy. */
 var FN = C.funnel && window.dlcFunnel;
+var LEADS = C.leadForm && window.dlcLeads;
 function funnelEntry(place, href){ return FN ? FN.entry(C, place, href, esc) : ''; }
 var hero =
 '<div class="view view--home" data-view="top"><section class="hero" id="top">'
@@ -1433,34 +1403,15 @@ var contact = '<section class="contact view" id="contact" data-view="contact" hi
 + H.contactSection.quickFacts.map(function(f){
 return '<li>'+esc(f.label)+' <span>'+esc(f.value)+'</span></li>';}).join('')
 + '</ul>'
-+ '<form class="cform" id="contactForm">'
-+ '<label>'+T.fName+'<input name="naam" required autocomplete="name" placeholder="'+T.fNamePh+'"></label>'
-+ '<label>'+T.fEmail+'<input name="email" type="email" required autocomplete="email" placeholder="'+T.fEmailPh+'"></label>'
-+ '<label>'+T.fStart+'<select name="traject">'
-+ '<option>'+T.fIntake+'</option>'
-+ C.pricingTiers.slice().sort(byOrder).map(function(t){ return '<option>'+esc(t.name)+' — '+esc(t.priceLabel)+'</option>'; }).join('')
-+ '<option>'+T.fDontKnow+'</option></select></label>'
-+ '<label>'+T.fBuild+'<textarea name="bouwen" required placeholder="'+T.fBuildPh+'"></textarea></label>'
-+ '<label>'+T.fStuck+'<textarea name="vast" placeholder="'+T.fStuckPh+'"></textarea></label>'
-+ '<button class="btn btn--solid" type="submit">'+T.fSend+' <span aria-hidden="true">→</span></button>'
-+ '<p style="color:var(--band-muted)">'+T.fNote+'</p></form>'
++ (LEADS ? LEADS.render(C, lang, {esc:esc}) : '')
 + '<a class="btn" href="'+esc(S.mailtoHref)+'">'+esc(H.contactSection.ctaLabel)
 + ' <span aria-hidden="true">→</span></a></div>'
 + '</div></section>';
 document.getElementById('app').innerHTML = hero + werk + assistent + gloss + aanpak + tarief + contact + stack + toolViews + dienstViews + termViews + voorbeeldViews + stapViews + tariefViews
-+ (FN ? FN.views(C, {esc:esc, linkify:linkify, headline:headline}) : '');
++ (FN ? FN.views(C, {esc:esc, linkify:linkify, headline:headline}) : '')
++ (LEADS ? LEADS.privacyView(C, {esc:esc, headline:headline}) : '');
 if(FN) FN.mount();
-var cf = document.getElementById('contactForm');
-if(cf) cf.addEventListener('submit', function(ev){
-ev.preventDefault();
-var d = new FormData(cf);
-var body = T.mailHi+'\n\n'+T.mailName + d.get('naam') + '\nE-mail: ' + d.get('email')
-+ '\n'+T.mailStart + d.get('traject') + '\n\n'+T.mailBuild+'\n' + d.get('bouwen')
-+ '\n\n'+T.mailStuck+'\n' + (d.get('vast') || '-');
-location.href = 'mailto:' + S.email + '?subject='
-+ encodeURIComponent(T.mailSubject + d.get('traject'))
-+ '&body=' + encodeURIComponent(body);
-});
+if(LEADS) LEADS.mount();
 var VIEWS = ['top','werk','assistent','mensentaal','aanpak','tarief','contact','stack']
 .concat(C.stackTools.map(function(t){ return 'tool-'+t.slug; }))
 .concat(C.services.map(function(s){ return 'dienst-'+s.slug; }))
@@ -1468,7 +1419,7 @@ var VIEWS = ['top','werk','assistent','mensentaal','aanpak','tarief','contact','
 .concat(C.assistantExamples.map(function(e){ return 'voorbeeld-'+e.slug; }))
 .concat(C.processSteps.map(function(p){ return 'stap-'+p.slug; }))
 .concat(C.pricingTiers.map(function(t){ return 'tarief-'+t.slug; }))
-.concat(FN ? FN.viewIds(C) : []);
+.concat(FN ? FN.viewIds(C) : []).concat(LEADS ? ['privacy'] : []);
 function showView(){
 var name = (location.hash||'').replace('#','') || 'top';
 if(VIEWS.indexOf(name)<0) name = 'top';

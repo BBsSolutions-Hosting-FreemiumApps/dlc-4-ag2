@@ -2634,5 +2634,89 @@
       "storageNote": "Tu progreso solo se guarda en este navegador.",
       "contactCta": "Reservar una primera llamada gratuita"
     }
+  },
+  "leadForm": {
+    "name": "Tu nombre",
+    "namePh": "Por ej. Sam",
+    "email": "Tu correo electrónico",
+    "emailPh": "tu@ejemplo.es",
+    "tier": "¿Con qué quieres empezar?",
+    "tierIntake": "Primera llamada gratuita (20 min)",
+    "tierUnknown": "Aún no lo sé",
+    "build": "¿Qué quieres construir?",
+    "buildPh": "En dos frases: ¿qué tiene que haber?",
+    "stuck": "¿Dónde estás atascado ahora?",
+    "stuckPh": "Dominio, alojamiento, WordPress, asistente…",
+    "send": "Enviar solicitud",
+    "mailHi": "Hola BENjamin,",
+    "mailName": "Nombre: ",
+    "mailStart": "Empezar con: ",
+    "mailBuild": "Lo que quiero construir:",
+    "mailStuck": "Dónde estoy atascado:",
+    "mailSubject": "Solicitud vía datalabcoach.nl — ",
+    "note": "Son obligatorios tu nombre, tu correo, lo que quieres construir y tu consentimiento.",
+    "attach": "También enviamos esto: {items}",
+    "consent": "Doy mi consentimiento para guardar estos datos y usarlos para responder a mi solicitud.",
+    "privacyLink": "Leer la declaración de privacidad",
+    "sending": "Tu solicitud se está enviando.",
+    "successTitle": "Tu solicitud ha llegado",
+    "successText": "Gracias. Recibirás una respuesta personal en {email}.",
+    "mailFallback": "Enviar por correo",
+    "errors": {
+      "name": "Escribe tu nombre, sin enlaces.",
+      "email": "Escribe un correo electrónico válido, por ejemplo nombre@ejemplo.es.",
+      "build": "Cuenta en pocas palabras qué quieres construir.",
+      "stuck": "Acorta este texto a un máximo de 2000 caracteres.",
+      "links": "Usa cinco enlaces como máximo.",
+      "consent": "Sin tu consentimiento no podemos guardar la solicitud."
+    },
+    "failures": {
+      "invalid": "Tu solicitud aún no se ha enviado. Revisa los campos marcados.",
+      "rate": "Han llegado demasiadas solicitudes desde tu conexión. Inténtalo dentro de una hora o envía tu mensaje por correo.",
+      "too_fast": "Ha sido demasiado rápido para comprobarlo. Espera unos segundos y envía de nuevo.",
+      "server": "Ahora no se puede enviar. Lo que has escrito sigue aquí. Inténtalo de nuevo o envía tu mensaje por correo."
+    }
+  },
+  "privacy": {
+    "version": "2026-12-27",
+    "label": "Privacidad",
+    "headline": "Privacidad. Qué pasa con tus datos.",
+    "intro": "Aquí lees qué datos guarda el formulario, por qué, durante cuánto tiempo y cuáles son tus derechos.",
+    "updated": "Actualizado el 27 de diciembre de 2026",
+    "back": "Ir al formulario",
+    "sections": [
+      {
+        "title": "Quién es responsable",
+        "text": "BENjamin Smit de BenBuilds Solutions. Puedes escribirle a info@datalabcoach.nl."
+      },
+      {
+        "title": "Qué guardamos",
+        "text": "Tu nombre, correo, inicio elegido, los dos campos de texto, tu idioma, la fecha y hora, y tu consentimiento. Si has usado la guía de elección o el selector de stack, también tus respuestas, el consejo y tus filtros. Encima del botón de envío ves qué se añade. No escribas contraseñas ni otros datos sensibles."
+      },
+      {
+        "title": "Por qué podemos hacerlo",
+        "text": "Usamos tus datos solo para responder a tu solicitud. Lo hacemos con tu consentimiento. No los vendemos ni enviamos boletines."
+      },
+      {
+        "title": "Dónde están",
+        "text": "Los datos están en una base de datos de Cloudflare, que se ocupa del sitio y del almacenamiento por nosotros. Cloudflare trabaja en todo el mundo, así que es posible un tratamiento fuera de la UE."
+      },
+      {
+        "title": "Protección contra abusos",
+        "text": "Contamos las solicitudes con un código derivado de tu dirección IP. No guardamos la dirección en sí con tu solicitud. Los códigos antiguos se borran."
+      },
+      {
+        "title": "Cuánto tiempo los guardamos",
+        "text": "Guardamos tu solicitud doce meses como máximo. Si te haces cliente, guardamos tus datos el tiempo necesario para la colaboración y la contabilidad que exige la ley."
+      },
+      {
+        "title": "En tu navegador",
+        "text": "Tu idioma, el color, el tamaño del texto, el contador de visitas y los pasos marcados se guardan solo en tu navegador. Tus respuestas de la guía de elección solo se envían cuando mandas el formulario."
+      },
+      {
+        "title": "Tus derechos",
+        "text": "Puedes consultar, corregir, borrar, limitar o llevarte tus datos. Puedes retirar tu consentimiento en cualquier momento. Para ello, escribe a info@datalabcoach.nl. Si no lo resolvemos juntos, puedes reclamar ante la autoridad neerlandesa, la Autoriteit Persoonsgegevens, o ante la autoridad de tu país."
+      }
+    ]
   }
 }

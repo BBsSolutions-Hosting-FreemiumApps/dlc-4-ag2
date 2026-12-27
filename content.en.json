@@ -2634,5 +2634,89 @@
       "storageNote": "Your progress is only kept in this browser.",
       "contactCta": "Book a free intake"
     }
+  },
+  "leadForm": {
+    "name": "Your name",
+    "namePh": "E.g. Sam",
+    "email": "Your email address",
+    "emailPh": "you@example.com",
+    "tier": "What do you want to start with?",
+    "tierIntake": "Free intake (20 min)",
+    "tierUnknown": "I do not know yet",
+    "build": "What do you want to build?",
+    "buildPh": "In two sentences: what should there be?",
+    "stuck": "Where are you stuck right now?",
+    "stuckPh": "Domain, hosting, WordPress, assistant…",
+    "send": "Send request",
+    "mailHi": "Hi BENjamin,",
+    "mailName": "Name: ",
+    "mailStart": "Starting with: ",
+    "mailBuild": "What I want to build:",
+    "mailStuck": "Where I am stuck:",
+    "mailSubject": "Request via datalabcoach.nl — ",
+    "note": "Your name, email address, what you want to build and your consent are required.",
+    "attach": "We also send this: {items}",
+    "consent": "I consent to storing these details and using them to respond to my request.",
+    "privacyLink": "Read the privacy statement",
+    "sending": "Sending your request.",
+    "successTitle": "Your request has arrived",
+    "successText": "Thank you. You will get a personal reply at {email}.",
+    "mailFallback": "Send by email",
+    "errors": {
+      "name": "Enter your name, without a link.",
+      "email": "Enter a valid email address, such as name@example.com.",
+      "build": "Briefly describe what you want to build.",
+      "stuck": "Shorten this text to 2000 characters or fewer.",
+      "links": "Use no more than five links.",
+      "consent": "We cannot store the request without your consent."
+    },
+    "failures": {
+      "invalid": "Your request has not been sent yet. Check the marked fields.",
+      "rate": "Too many requests came from your connection. Try again in an hour or send your message by email.",
+      "too_fast": "That was too fast to check. Wait a few seconds and send again.",
+      "server": "Sending is not working right now. What you filled in is still here. Try again or send your message by email."
+    }
+  },
+  "privacy": {
+    "version": "2026-12-27",
+    "label": "Privacy",
+    "headline": "Privacy. What happens to your details.",
+    "intro": "Here you can read which details the form stores, why, for how long, and what your rights are.",
+    "updated": "Updated on 27 December 2026",
+    "back": "To the form",
+    "sections": [
+      {
+        "title": "Who is responsible",
+        "text": "BENjamin Smit of BenBuilds Solutions. You can reach him at info@datalabcoach.nl."
+      },
+      {
+        "title": "What we store",
+        "text": "Your name, email address, chosen start, the two text fields, your language, the time and your consent. If you used the approach quiz or stack finder, we also store your answers, the advice and your filters. Above the send button you can see what is added. Do not enter passwords or other sensitive details."
+      },
+      {
+        "title": "Why we may do this",
+        "text": "We only use your details to respond to your request. We do that with your consent. We do not sell them and do not send a newsletter."
+      },
+      {
+        "title": "Where it is kept",
+        "text": "The details are in a database at Cloudflare, which provides the site and storage for us. Cloudflare works worldwide, so processing outside the EU is possible."
+      },
+      {
+        "title": "Protection against abuse",
+        "text": "We count requests with a code derived from your IP address. We do not store the address itself with your request. Old codes are deleted."
+      },
+      {
+        "title": "How long we keep it",
+        "text": "We keep your request for up to twelve months. If you become a client, we keep your details for as long as needed for our work together and legally required records."
+      },
+      {
+        "title": "In your browser",
+        "text": "Your language, colour, text size, visit counter and ticked steps are only kept in your own browser. Your quiz answers are only sent when you submit the form."
+      },
+      {
+        "title": "Your rights",
+        "text": "You may view, correct, delete, restrict or take your details with you. You can withdraw your consent at any time. Email info@datalabcoach.nl to do so. If we cannot resolve it together, you can complain to the Dutch data protection authority, the Autoriteit Persoonsgegevens, or to the authority in your own country."
+      }
+    ]
   }
 }

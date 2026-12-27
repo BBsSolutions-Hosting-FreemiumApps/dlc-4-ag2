@@ -13,8 +13,12 @@
   Ids, punten, `costType` en `goals` zijn in alle talen gelijk;
   controleer met `node scripts/check-funnel.mjs`. Prijzen staan
   alleen in `pricingTiers`.
+- `leadForm` en `privacy` bevatten alle teksten van het
+  contactformulier en de privacypagina (`assets/leads.js`).
+  `privacy.version` is in alle talen gelijk en gaat mee met elke
+  lead; controleer met `node scripts/check-leads.mjs`.
 - `index.html` rendert alles uit de gekozen content (fetch), geen
-  copy hardcoded in secties. UI-teksten (formulier, knoppen,
+  copy hardcoded in secties. UI-teksten (knoppen,
   aria-labels) staan per taal in index.html; bekende Nederlandse
   restpunten in EN-modus staan in STATUS.md (S-07).
   Hash-routes, één scherm tegelijk. Passend schalen vanaf 768px

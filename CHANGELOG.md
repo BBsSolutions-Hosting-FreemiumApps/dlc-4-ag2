@@ -1,5 +1,15 @@
 # CHANGELOG — datalabcoach.nl
 
+## 27 dec 2026 — Ronde 73: leadopslag (stap 2)
+- Contactformulier slaat aanvragen op via `functions/api/leads.js`
+  in Cloudflare D1, met keuzehulp en stackkeuze erbij. Mailen blijft
+  mogelijk als opslaan niet lukt.
+- Toestemming en privacypagina `#privacy` in vijf talen. Teksten in
+  content*.json, sleutels `leadForm` en `privacy`.
+- Spamafweer en bewaartermijn van 365 dagen (niet voor klanten).
+- Instellen en beheren: `leads/README.md`. Controle:
+  `scripts/check-leads.mjs`.
+
 ## 27 dec 2026 — Ronde 72: interactieve voorkant (stap 1)
 - Vier nieuwe schermen: keuzehulp, stack-kiezer, AI-demo en
   voortgang, in `assets/funnel.js` en `assets/funnel.css`.

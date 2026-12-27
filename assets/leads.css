@@ -1,0 +1,16 @@
+/* Contactformulier: fouten, toestemming en verzendstand. */
+.lf-field{min-width:0}
+.lf-error,.lf-failure{color:var(--band-accent);font-weight:600}
+.lf-error{margin-top:4px;font-size:.95rem}
+.lf-note{color:var(--band-muted)}
+.cform [aria-invalid="true"]{border-color:var(--band-accent);box-shadow:0 0 0 1px var(--band-accent)}
+.cform .lf-check{display:flex;align-items:flex-start;gap:12px;font:400 1rem/1.5 var(--font-sans);letter-spacing:0;cursor:pointer}
+.contact .cform .lf-check input{flex:none;width:24px;height:24px;margin:0;padding:0;accent-color:var(--band-accent)}
+.lf-link{display:inline-flex;align-items:center;min-height:44px;margin-left:36px;color:var(--band-accent);text-decoration:underline;text-underline-offset:3px}
+.lf-trap{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#lfStatus:focus,.lf-done:focus{outline:none}
+.cform #lfStatus .btn{margin-top:10px;background:transparent;color:var(--band-fg)}
+.cform .btn{max-width:100%;min-height:44px;line-height:1.25;justify-self:start}
+.cform .btn:disabled{cursor:progress}
+.lf-done{margin-top:24px;padding:20px;border:2px solid var(--band-accent);border-radius:14px;overflow-wrap:anywhere}
+.lf-done h3{margin-bottom:8px;font:400 1.6rem/1.15 var(--font-display)}
