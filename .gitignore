@@ -8,3 +8,8 @@ credentials*
 last-deploy.json
 
 dist/
+
+# Cloudflare lokaal
+.wrangler/
+.dev.vars*
+leads/wrangler.toml

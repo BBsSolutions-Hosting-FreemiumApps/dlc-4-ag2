@@ -2,6 +2,7 @@
   "siteSettings": {
     "brandName": "datalab*coach",
     "domain": "datalabcoach.nl",
+    "noindex": true,
     "email": "info@datalabcoach.nl",
     "mailtoHref": "mailto:info@datalabcoach.nl?subject=Gratis%20intake%20datalabcoach&body=Hoi%2C%0A%0AWat%20ik%20wil%20bouwen%3A%20%0AWaar%20ik%20nu%20vastloop%3A%20",
     "footerTagline": "Jouw digitale werkplaats — zelf bouwen, met rugdekking.",
@@ -2634,5 +2635,89 @@
       "storageNote": "Je voortgang blijft alleen in deze browser staan.",
       "contactCta": "Plan gratis intake"
     }
+  },
+  "leadForm": {
+    "name": "Je naam",
+    "namePh": "Bijv. Sanne",
+    "email": "Je e-mailadres",
+    "emailPh": "jij@voorbeeld.nl",
+    "tier": "Waar wil je mee starten?",
+    "tierIntake": "Gratis intake (20 min)",
+    "tierUnknown": "Ik weet het nog niet",
+    "build": "Wat wil je bouwen?",
+    "buildPh": "In twee zinnen: wat moet er komen?",
+    "stuck": "Waar loop je nu vast?",
+    "stuckPh": "Domein, hosting, WordPress, assistent…",
+    "send": "Verstuur aanvraag",
+    "mailHi": "Hoi BENjamin,",
+    "mailName": "Naam: ",
+    "mailStart": "Starten met: ",
+    "mailBuild": "Wat ik wil bouwen:",
+    "mailStuck": "Waar ik vastloop:",
+    "mailSubject": "Aanvraag via datalabcoach.nl — ",
+    "note": "Verplicht zijn je naam, e-mailadres, wat je wilt bouwen en je toestemming.",
+    "attach": "Dit sturen we mee: {items}",
+    "consent": "Ik geef toestemming om deze gegevens op te slaan en te gebruiken om op mijn aanvraag te reageren.",
+    "privacyLink": "Lees de privacyverklaring",
+    "sending": "Je aanvraag wordt verstuurd.",
+    "successTitle": "Je aanvraag is binnen",
+    "successText": "Bedankt. Je krijgt persoonlijk antwoord op {email}.",
+    "mailFallback": "Verstuur per e-mail",
+    "errors": {
+      "name": "Vul je naam in, zonder link.",
+      "email": "Vul een geldig e-mailadres in, zoals naam@voorbeeld.nl.",
+      "build": "Vertel kort wat je wilt bouwen.",
+      "stuck": "Kort deze tekst in tot maximaal 2000 tekens.",
+      "links": "Gebruik maximaal vijf links.",
+      "consent": "Zonder je toestemming kunnen we de aanvraag niet opslaan."
+    },
+    "failures": {
+      "invalid": "Je aanvraag is nog niet verstuurd. Controleer de gemarkeerde velden.",
+      "rate": "Er kwamen te veel aanvragen vanaf jouw verbinding. Probeer het over een uur opnieuw of verstuur je bericht per e-mail.",
+      "too_fast": "Dat ging te snel om te controleren. Wacht een paar tellen en verstuur opnieuw.",
+      "server": "Versturen lukt nu niet. Wat je hebt ingevuld staat er nog. Probeer het opnieuw of verstuur je bericht per e-mail."
+    }
+  },
+  "privacy": {
+    "version": "2026-12-27",
+    "label": "Privacy",
+    "headline": "Privacy. Wat er met je gegevens gebeurt.",
+    "intro": "Je leest hier welke gegevens het formulier opslaat, waarom, hoe lang en wat je rechten zijn.",
+    "updated": "Bijgewerkt op 27 december 2026",
+    "back": "Naar het formulier",
+    "sections": [
+      {
+        "title": "Wie is verantwoordelijk",
+        "text": "BENjamin Smit van BenBuilds Solutions. Je bereikt hem via info@datalabcoach.nl."
+      },
+      {
+        "title": "Wat we opslaan",
+        "text": "Je naam, e-mailadres, gekozen start, de twee tekstvelden, je taal, het tijdstip en je toestemming. Heb je de keuzehulp of stack-kiezer gebruikt, dan ook je antwoorden, het advies en je filters. Boven de verzendknop zie je wat er extra meegaat. Vul geen wachtwoorden of andere gevoelige gegevens in."
+      },
+      {
+        "title": "Waarom we dat mogen",
+        "text": "We gebruiken je gegevens alleen om op je aanvraag te reageren. Dat doen we met jouw toestemming. We verkopen ze niet en sturen geen nieuwsbrief."
+      },
+      {
+        "title": "Waar het staat",
+        "text": "De gegevens staan in een database bij Cloudflare, die de site en de opslag voor ons verzorgt. Cloudflare werkt wereldwijd, dus verwerking buiten de EU is mogelijk."
+      },
+      {
+        "title": "Bescherming tegen misbruik",
+        "text": "We tellen aanvragen met een code die is afgeleid van je IP-adres. Het adres zelf slaan we niet bij je aanvraag op. Oude codes worden gewist."
+      },
+      {
+        "title": "Hoe lang we het bewaren",
+        "text": "We bewaren je aanvraag maximaal twaalf maanden. Word je klant, dan bewaren we je gegevens zolang dat voor de samenwerking en de wettelijke administratie nodig is."
+      },
+      {
+        "title": "In je browser",
+        "text": "Je taal, kleur, tekstgrootte, bezoekteller en afgevinkte stappen staan alleen in je eigen browser. Je antwoorden in de keuzehulp gaan pas mee als je het formulier verstuurt."
+      },
+      {
+        "title": "Jouw rechten",
+        "text": "Je mag je gegevens inzien, laten verbeteren, laten wissen, beperken of meenemen. Je kunt je toestemming altijd intrekken. Mail daarvoor naar info@datalabcoach.nl. Kom je er met ons niet uit, dan kun je een klacht indienen bij de Autoriteit Persoonsgegevens."
+      }
+    ]
   }
 }

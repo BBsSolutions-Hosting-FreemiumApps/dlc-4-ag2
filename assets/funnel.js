@@ -7,7 +7,7 @@
 var STORE='dlc-route';
 var C=null, F=null, esc=null, linkify=null;
 var state={
-  answers:{}, question:0, tier:null,
+  answers:{}, question:0,
   cost:'all', goal:'all',
   demo:null, phase:'start', edited:null,
   done:loadDone()
@@ -167,13 +167,17 @@ function draw(id,focus){
   var target=focus&&panel.querySelector(focus);
   if(target) target.focus();
 }
-/* Zelfde traject alvast kiezen in het contactformulier: optie 0 is de
-   gratis intake, daarna staan de tarieven in vaste volgorde. */
-function preselect(){
-  if(!state.tier) return;
-  var select=document.querySelector('#contactForm select[name="traject"]');
-  var index=sorted(C.pricingTiers).map(function(t){return t.slug;}).indexOf(state.tier);
-  if(select&&index>=0) select.selectedIndex=index+1;
+/* Wat het contactformulier meestuurt: alleen een afgeronde keuzehulp en
+   alleen filters die de bezoeker zelf heeft gekozen. */
+function snapshot(){
+  if(!F) return {quiz:null,stack:null,labels:[]};
+  var quiz=state.question>=F.quiz.questions.length?Object.assign({},state.answers):null;
+  var stack=state.cost!=='all'||state.goal!=='all'?{cost:state.cost,goal:state.goal}:null;
+  var tab=function(id){ return by(F.views,'id',id).tab+': '; }, labels=[];
+  if(quiz) labels.push(tab('keuzehulp')+by(C.pricingTiers,'slug',advise(C,quiz)).name);
+  if(stack) labels.push(tab('stack-kiezer')+[by(F.stack.goals,'id',stack.goal),by(F.stack.costs,'id',stack.cost)]
+    .filter(Boolean).map(function(x){return x.label;}).join(', '));
+  return {quiz:quiz,stack:stack,labels:labels};
 }
 
 var ACTIONS={
@@ -183,7 +187,7 @@ var ACTIONS={
   },
   back:function(){ state.question=Math.max(0,state.question-1); draw('keuzehulp','.fn-title'); },
   restart:function(){ state.answers={}; state.question=0; draw('keuzehulp','.fn-title'); },
-  contact:function(v){ state.tier=v; preselect(); },
+  contact:function(v){ if(window.dlcLeads) window.dlcLeads.choose(v); },
   cost:function(v){ state.cost=v; draw('stack-kiezer','[data-fn="cost"][data-value="'+v+'"]'); },
   goal:function(v){ state.goal=v; draw('stack-kiezer','[data-fn="goal"][data-value="'+v+'"]'); },
   resetFilters:function(){ state.cost='all'; state.goal='all'; draw('stack-kiezer','[data-fn="goal"]'); },
@@ -211,6 +215,7 @@ document.addEventListener('input',function(ev){
 
 window.dlcFunnel={
   advise:advise,
+  snapshot:snapshot,
   viewIds:function(content){ return content.funnel.views.map(function(v){return v.id;}); },
   entry:function(content,place,href,escape){
     return '<p class="fn-entry"><a class="btn" href="#'+href+'">'+escape(content.funnel.links[place])+' <span aria-hidden="true">→</span></a></p>';
@@ -228,6 +233,6 @@ window.dlcFunnel={
         +'<div data-fn-panel="'+esc(view.id)+'"></div></section>';
     }).join('');
   },
-  mount:function(){ Object.keys(PANELS).forEach(function(id){draw(id);}); preselect(); }
+  mount:function(){ Object.keys(PANELS).forEach(function(id){draw(id);}); }
 };
 })();

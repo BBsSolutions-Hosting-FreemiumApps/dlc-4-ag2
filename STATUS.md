@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 27 december 2026, ronde 72 interactieve voorkant
+Laatst bijgewerkt: 28 december 2026, ronde 74 restpunten
 
 ## Actuele stage
 Actuele stage: 4 Audit — Fase 1 audit-fixes (S-01, S-02, S-03, S-05,
@@ -28,7 +28,9 @@ Een nieuwe ronde krijgt eerst hier een regel, dan pas bouwen.
 | Ronde 69 sublabels | PR #76 gemerged (main 27e5698), productie getest | 5 Live | - |
 | Ronde 70 korte knoppen | PR #77 gemerged (main 1f2125f), productie getest | 5 Live | - |
 | Ronde 71 menu-overlay | PR #78 gemerged (main 0039a76) | 5 Live | - |
-| Ronde 72 interactieve voorkant (stap 1) | gebouwd en lokaal getest, branch feat/interactieve-voorkant | 3 Fase 0 | Bens beoordeling van de preview en merge-go |
+| Ronde 72 interactieve voorkant (stap 1) | PR #79 gemerged (main c53bd25), productie-deploy geslaagd | 5 Live | - |
+| Ronde 73 leadopslag (stap 2) | gebouwd en lokaal getest, PR #80 open naar main, main bijgewerkt in de branch | 3 Fase 0 | Cloudflare-instellingen en Bens merge-go |
+| Ronde 74 restpunten (noindex, llms.txt, mailadres) | gebouwd en lokaal getest, extra commit in PR #80 | 3 Fase 0 | gaat mee met PR #80 |
 
 Afgerond in stage 5: t/m ronde 62 plus Fase 1, PR #66 en PR #67
 (docs Git-workflow), live
@@ -41,7 +43,7 @@ hieronder als "niet live / wacht op upload-go" slaan op die oude
 Direct Upload-route en zijn achterhaald door de Git-workflow.
 
 ## Stap 1 — Interactieve voorkant (ronde 72, 27 dec 2026)
-Status: gebouwd, PR open, niet gemerged.
+Status: gemerged (PR #79, main c53bd25), live via dlc-4-ag2-git.
 - [x] `#keuzehulp`: 5 vragen, advies is altijd één van de 4 tarieven.
       Prijs, naam en uitleg komen uit `pricingTiers`.
 - [x] `#stack-kiezer`: alle 42 `stackTools`, filters op kosten en doel.
@@ -58,12 +60,76 @@ Status: gebouwd, PR open, niet gemerged.
 - [ ] Ben: DE/FR/ES-teksten laten nalezen door een moedertaalspreker.
 - [ ] Ben: wel of niet in het hoofdmenu. Nu te vinden via knoppen op
       Home, Tarief, Stack, Assistent en Aanpak.
-- [ ] CHECK: `pagina/*/index.html` heeft geen noindex-meta en robots.txt
-      staat alles toe. Dit bestond al en is in deze ronde niet gewijzigd.
+- [x] `pagina/*/index.html` heeft noindex sinds ronde 74.
 Controle: `node scripts/check-funnel.mjs` (alle 1024 combinaties per
 taal) en Chrome-test op dist/: 5 talen, 5 thema's, 320 t/m 1920px,
 geen console-fouten, geen overflow, laagste contrast van de nieuwe
 onderdelen 4,57:1.
+
+## Stap 2 — Leadopslag (ronde 73, 27 dec 2026)
+Status: gebouwd en lokaal getest, PR #80 open naar main, niet gemerged.
+- [x] Formulier stuurt naar `POST /api/leads` (Pages Function
+      `functions/api/leads.js`), opslag in Cloudflare D1.
+- [x] Afgeronde keuzehulp en gekozen stackfilters gaan mee; de
+      bezoeker ziet boven de knop wat er meegaat.
+- [x] Toestemmingsvakje en privacypagina `#privacy` in 5 talen.
+- [x] Spamafweer: honeypot, minimale invultijd, 5 per uur per IP.
+- [x] Lukt opslaan niet, dan blijft de invoer staan en komt er een
+      knop om te mailen.
+- [x] Prijzen gelijk aan main in alle 5 talen, noindex op de
+      hoofdpagina aan, geen secrets in de wijzigingen.
+- [ ] Ben, vóór de merge: D1-databases, binding `LEADS_DB` en secret
+      `LEAD_HASH_SALT` instellen voor preview en productie, zie
+      `leads/README.md`. Tot dan geeft het formulier 503 met mailknop.
+- [ ] Daarna: testaanvraag op de Cloudflare-preview. Dit is nog niet
+      getest; alle tests hieronder zijn lokaal.
+- [ ] Ben: privacytekst inhoudelijk goedkeuren en DE/FR/ES laten
+      nalezen door een moedertaalspreker.
+- [ ] Ben: er gaat geen melding uit bij een nieuwe lead. Besluit of
+      dagelijks kijken genoeg is.
+- [x] `llms.txt` en het mailadres op 320px: opgelost in ronde 74.
+Controle 27 dec 2026:
+- `node scripts/check-leads.mjs` en `check-funnel.mjs`: geslaagd.
+- `wrangler pages dev` met lokale D1 en de echte migratie: opslag,
+  dubbel versturen, weigeringen, limiet, bewaartermijn, 503 zonder
+  instellingen en 404 op interne bestanden geslaagd.
+- Eerste Cloudflare-build van de PR mislukte op `with { type: "json" }`
+  in de Function (nagebootst met Wrangler 3). Import aangepast; bouwt
+  nu met Wrangler 3 en 4.
+- Chrome: quiz naar formulier naar D1 in 5 talen, payload gelijk aan
+  de opgeslagen rij. Geen overflow op 320 t/m 767px (480 combinaties
+  van scherm, breedte, taal en tekstgrootte). Laagste gemeten contrast
+  4,57:1 in 5 thema's. Geen onverwachte console-fouten.
+
+## Ronde 74 — Restpunten (27 dec 2026)
+Status: gebouwd en lokaal getest op feat/leadopslag (PR #80), niet
+gemerged.
+- [x] Noindex op de hoofdpagina en alle 90 pagina's, met één
+      schakelaar: `siteSettings.noindex` in content.json.
+- [x] Sitemap is leeg en robots.txt verwijst er niet naar zolang de
+      site dicht is. Crawlers blijven toegelaten, anders kunnen ze de
+      noindex niet lezen.
+- [x] llms.txt gebruikt de korte menunamen (`shortLabel`) en is
+      opnieuw gemaakt. Hij was sinds de menurondes niet meer
+      gegenereerd, en de generator kende `shortLabel` niet.
+- [x] Mailadres op Contact blijft op één regel bij elke tekststand.
+- [x] `generate-pages.py` leest en schrijft nu vast UTF-8; op Windows
+      liep hij daar op vast.
+Controle: generatoren tweemaal (geen verschil), check-funnel,
+check-leads, build-dist, en Chrome op dist/ in 5 talen en 5 thema's,
+320 t/m 1920px.
+
+### Terugdraaien bij de opening (alleen na Bens "openbaar")
+1. Zet in content.json `siteSettings.noindex` op `false`.
+2. Draai `python generate-pages.py` en `python generate-llms.py`.
+3. Controleer: index.html en de 90 pagina's op `index,follow`, 91
+   adressen in sitemap.xml, een Sitemap-regel in robots.txt en geen
+   "nog noindex" meer in llms.txt.
+4. Commit via branch en PR; merge na Bens go.
+Let op: canonical, sitemap en llms.txt wijzen naar datalabcoach.nl.
+Neem eerst het domeinbesluit (S-08). De opening is in een losse kopie
+geoefend: de sitemap en robots.txt zijn dan gelijk aan die van vóór
+deze ronde.
 
 ## Stand
 - Hoofdbron/live blijft `datalabcoach` variant 004

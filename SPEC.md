@@ -13,8 +13,12 @@
   Ids, punten, `costType` en `goals` zijn in alle talen gelijk;
   controleer met `node scripts/check-funnel.mjs`. Prijzen staan
   alleen in `pricingTiers`.
+- `leadForm` en `privacy` bevatten alle teksten van het
+  contactformulier en de privacypagina (`assets/leads.js`).
+  `privacy.version` is in alle talen gelijk en gaat mee met elke
+  lead; controleer met `node scripts/check-leads.mjs`.
 - `index.html` rendert alles uit de gekozen content (fetch), geen
-  copy hardcoded in secties. UI-teksten (formulier, knoppen,
+  copy hardcoded in secties. UI-teksten (knoppen,
   aria-labels) staan per taal in index.html; bekende Nederlandse
   restpunten in EN-modus staan in STATUS.md (S-07).
   Hash-routes, één scherm tegelijk. Passend schalen vanaf 768px
@@ -35,7 +39,11 @@
 - `llms.txt` wordt gegenereerd uit content.json, nooit handmatig.
 - `pagina/<slug>/` wordt gegenereerd uit content.json met
   `generate-pages.py`, nooit handmatig.
-- noindex blijft aan tot Ben "openbaar" zegt.
+- noindex blijft aan tot Ben "openbaar" zegt. De schakelaar is
+  `siteSettings.noindex`, alleen in content.json (niet in de
+  vertalingen). `generate-pages.py` zet hem door naar index.html,
+  `pagina/`, sitemap.xml en robots.txt, `generate-llms.py` naar
+  llms.txt. Bewerk die robots-regels en bestanden nooit met de hand.
 - Prijzen incl. btw zoals in content.json; niets verzinnen:
   Kickstart €27,50, Boost €135–265, Op afstand €19,50,
   CMS·CRM €250–400. Naam exact: BENjamin Smit van BenBuilds Solutions.

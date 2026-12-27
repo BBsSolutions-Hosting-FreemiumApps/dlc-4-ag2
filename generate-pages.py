@@ -1,16 +1,22 @@
 # Genereert echte statische pagina's per subroute (SEO/GEO/AI-vindbaarheid)
 # uit content.json. Draaien na content-wijziging; output in pagina/<slug>/.
-import json, html, pathlib
+# siteSettings.noindex stuurt de robots-meta in index.html en elke pagina,
+# en bepaalt wat er in sitemap.xml en robots.txt staat.
+import json, html, pathlib, re
 root=pathlib.Path(__file__).parent
-c=json.load(open(root/'content.json'))
+c=json.loads((root/'content.json').read_text(encoding='utf-8'))
+dicht=c['siteSettings']['noindex']
+robots_meta='<meta name="robots" content="'+('noindex,nofollow' if dicht else 'index,follow')+'">'
+def write(path,text): path.write_text(text,encoding='utf-8',newline='\n')
 base='https://datalabcoach.nl'
 pages=[]
 def page(slug,title,desc,body,ld=None):
     d=root/'pagina'/slug; d.mkdir(parents=True,exist_ok=True)
     ldhtml=''
     if ld: ldhtml='<script type="application/ld+json">'+json.dumps(ld,ensure_ascii=False)+'</script>'
-    (d/'index.html').write_text(f'''<!doctype html><html lang="nl"><head><meta charset="utf-8">
+    write(d/'index.html',f'''<!doctype html><html lang="nl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+{robots_meta}
 <title>{html.escape(title)} — datalabcoach.nl</title>
 <meta name="description" content="{html.escape(desc)}">
 <link rel="canonical" href="{base}/pagina/{slug}/">{ldhtml}
@@ -43,8 +49,17 @@ for t in c['pricingTiers']:
       paras(t['description'],t.get('detailIntro')),
       {"@context":"https://schema.org","@type":"Offer","name":t['name'],
        "priceCurrency":"EUR","description":t['description']})
-urls=[base+'/']+[f'{base}/pagina/{p}/' for p in pages]
-(root/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+# Hoofdpagina: alleen de robots-regel, de rest van index.html blijft gelijk.
+home=(root/'index.html').read_bytes()
+new_home,n=re.subn(rb'<meta name="robots" content="[^"]*">',robots_meta.encode(),home)
+assert n==1, f'robots-meta in index.html: {n} gevonden, 1 verwacht'
+if new_home!=home: (root/'index.html').write_bytes(new_home)
+# Dicht: geen noindex-pagina's in de sitemap en geen verwijzing ernaar.
+urls=[] if dicht else [base+'/']+[f'{base}/pagina/{p}/' for p in pages]
+write(root/'sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n'
  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
  ''.join(f'<url><loc>{u}</loc></url>\n' for u in urls)+'</urlset>\n')
-print(len(pages),'paginas + sitemap')
+# Crawlers blijven altijd welkom: alleen dan kunnen ze de noindex lezen.
+write(root/'robots.txt','\n'.join(f'User-agent: {bot}\nAllow: /\n' for bot in ['*','GPTBot','ClaudeBot','PerplexityBot'])
+ +('' if dicht else f'\nSitemap: {base}/sitemap.xml\n'))
+print(len(pages),'paginas,',len(urls),'urls in sitemap,','noindex' if dicht else 'openbaar')

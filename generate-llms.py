@@ -5,7 +5,9 @@ base = pathlib.Path(__file__).parent
 c = json.loads((base / "content.json").read_text(encoding="utf-8"))
 site = "https://datalabcoach.nl"
 navigation = c["siteSettings"]["navigation"]
-nav_labels = {item["href"]: item["label"] for item in navigation}
+# Zelfde korte naam als de knop in het menu (index.html, nav__tog-label).
+nav_labels = {item["href"]: item.get("shortLabel") or item["label"] for item in navigation}
+status = " (nog noindex tot de officiële opening)" if c["siteSettings"]["noindex"] else ""
 pricing = ", ".join(
     f"{tier['name']} {tier['priceLabel'].replace(' incl. btw', '')}"
     for tier in sorted(c["pricingTiers"], key=lambda x: x["order"])
@@ -24,7 +26,7 @@ lines = [
 "",
 "> 1-op-1 coaching om zelf je website, hosting, CMS en persoonlijke AI-assistent te bouwen en te beheren. Doe het zelf, ik zit ernaast. Geen bureau en geen verplicht abonnement: accounts, code en kennis blijven van de klant. Coach: BENjamin Smit van BenBuilds Solutions. Start met een gratis intake van 20 minuten via info@datalabcoach.nl.",
 "",
-"Deze tekst is de kale versie voor AI-assistenten en taalmodellen. De menselijke versie staat op de Stack-pagina van de website; elke tool hieronder heeft ook een eigen uitlegpagina op de site (submenu onder Stack, niet in het hoofdmenu). De site staat op " + site + " (nog noindex tot de officiële opening).",
+"Deze tekst is de kale versie voor AI-assistenten en taalmodellen. De menselijke versie staat op de Stack-pagina van de website; elke tool hieronder heeft ook een eigen uitlegpagina op de site (submenu onder Stack, niet in het hoofdmenu). De site staat op " + site + status + ".",
 "",
 "## Pagina's",
 "",
@@ -32,7 +34,7 @@ f"- [Home]({site}/#top): Je kunt het zelf. Ik zorg dat het live komt.",
 "",
 ]
 for item in navigation:
-    lines.append(f"- [{item['label']}]({site}/{item['href']}): {page_descriptions[item['href']]}")
+    lines.append(f"- [{nav_labels[item['href']]}]({site}/{item['href']}): {page_descriptions[item['href']]}")
 lines += [
 f"- [Stack]({site}/#stack): De hele stack, wat gratis is, waar de kosten zitten en hoe het wordt aangeleerd. Alleen via de footer en de klikbare tekstband, niet in het hoofdmenu.",
 "",
@@ -109,5 +111,5 @@ f"4. {c['processSteps'][3]['title']}: accounts, code en kennis blijven bij de kl
 "- Reactietijd: binnen 1 werkdag",
 "",
 ]
-(base / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
+(base / "llms.txt").write_text("\n".join(lines), encoding="utf-8", newline="\n")
 print("llms.txt", (base / "llms.txt").stat().st_size, "bytes")

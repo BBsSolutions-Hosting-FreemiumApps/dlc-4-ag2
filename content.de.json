@@ -2634,5 +2634,89 @@
       "storageNote": "Dein Fortschritt bleibt nur in diesem Browser gespeichert.",
       "contactCta": "Kostenloses Erstgespräch planen"
     }
+  },
+  "leadForm": {
+    "name": "Dein Name",
+    "namePh": "Z. B. Sam",
+    "email": "Deine E-Mail-Adresse",
+    "emailPh": "du@beispiel.de",
+    "tier": "Womit willst du starten?",
+    "tierIntake": "Kostenloses Kennenlernen (20 Min.)",
+    "tierUnknown": "Ich weiß es noch nicht",
+    "build": "Was willst du bauen?",
+    "buildPh": "In zwei Sätzen: was soll entstehen?",
+    "stuck": "Wo hängst du gerade fest?",
+    "stuckPh": "Domain, Hosting, WordPress, Assistent…",
+    "send": "Anfrage senden",
+    "mailHi": "Hallo BENjamin,",
+    "mailName": "Name: ",
+    "mailStart": "Starten mit: ",
+    "mailBuild": "Was ich bauen will:",
+    "mailStuck": "Wo ich festhänge:",
+    "mailSubject": "Anfrage über datalabcoach.nl — ",
+    "note": "Pflichtangaben sind dein Name, deine E-Mail-Adresse, was du bauen willst und deine Einwilligung.",
+    "attach": "Das senden wir mit: {items}",
+    "consent": "Ich willige ein, dass diese Daten gespeichert und verwendet werden, um auf meine Anfrage zu antworten.",
+    "privacyLink": "Datenschutzerklärung lesen",
+    "sending": "Deine Anfrage wird gesendet.",
+    "successTitle": "Deine Anfrage ist angekommen",
+    "successText": "Danke. Du bekommst eine persönliche Antwort an {email}.",
+    "mailFallback": "Per E-Mail senden",
+    "errors": {
+      "name": "Gib deinen Namen ein, ohne Link.",
+      "email": "Gib eine gültige E-Mail-Adresse ein, zum Beispiel name@beispiel.de.",
+      "build": "Beschreibe kurz, was du bauen willst.",
+      "stuck": "Kürze diesen Text auf höchstens 2000 Zeichen.",
+      "links": "Verwende höchstens fünf Links.",
+      "consent": "Ohne deine Einwilligung können wir die Anfrage nicht speichern."
+    },
+    "failures": {
+      "invalid": "Deine Anfrage wurde noch nicht gesendet. Prüfe die markierten Felder.",
+      "rate": "Von deiner Verbindung kamen zu viele Anfragen. Versuche es in einer Stunde noch einmal oder sende deine Nachricht per E-Mail.",
+      "too_fast": "Das ging zu schnell für die Prüfung. Warte ein paar Sekunden und sende noch einmal.",
+      "server": "Senden klappt gerade nicht. Deine Eingaben sind noch da. Versuche es noch einmal oder sende deine Nachricht per E-Mail."
+    }
+  },
+  "privacy": {
+    "version": "2026-12-27",
+    "label": "Datenschutz",
+    "headline": "Datenschutz. Was mit deinen Daten passiert.",
+    "intro": "Hier liest du, welche Daten das Formular speichert, warum, wie lange und welche Rechte du hast.",
+    "updated": "Aktualisiert am 27. Dezember 2026",
+    "back": "Zum Formular",
+    "sections": [
+      {
+        "title": "Wer verantwortlich ist",
+        "text": "BENjamin Smit von BenBuilds Solutions. Du erreichst ihn unter info@datalabcoach.nl."
+      },
+      {
+        "title": "Was wir speichern",
+        "text": "Deinen Namen, deine E-Mail-Adresse, den gewählten Start, die zwei Textfelder, deine Sprache, den Zeitpunkt und deine Einwilligung. Hast du die Wahlhilfe oder den Stack-Finder benutzt, dann auch deine Antworten, die Empfehlung und deine Filter. Über dem Sendeknopf siehst du, was zusätzlich mitgeht. Gib keine Passwörter oder andere sensible Daten ein."
+      },
+      {
+        "title": "Warum wir das dürfen",
+        "text": "Wir verwenden deine Daten nur, um auf deine Anfrage zu antworten. Das tun wir mit deiner Einwilligung. Wir verkaufen sie nicht und verschicken keinen Newsletter."
+      },
+      {
+        "title": "Wo die Daten liegen",
+        "text": "Die Daten liegen in einer Datenbank bei Cloudflare. Cloudflare betreibt die Website und den Speicher für uns und arbeitet weltweit. Eine Verarbeitung außerhalb der EU ist daher möglich."
+      },
+      {
+        "title": "Schutz vor Missbrauch",
+        "text": "Wir zählen Anfragen mit einem Code, der aus deiner IP-Adresse abgeleitet ist. Die Adresse selbst speichern wir nicht bei deiner Anfrage. Alte Codes werden gelöscht."
+      },
+      {
+        "title": "Wie lange wir sie aufbewahren",
+        "text": "Wir bewahren deine Anfrage höchstens zwölf Monate auf. Wirst du Kunde, dann bewahren wir deine Daten so lange auf, wie es für die Zusammenarbeit und die gesetzliche Buchführung nötig ist."
+      },
+      {
+        "title": "In deinem Browser",
+        "text": "Sprache, Farbe, Textgröße, Besuchszähler und abgehakte Schritte bleiben nur in deinem eigenen Browser. Deine Antworten in der Wahlhilfe werden erst gesendet, wenn du das Formular abschickst."
+      },
+      {
+        "title": "Deine Rechte",
+        "text": "Du darfst deine Daten einsehen, berichtigen, löschen, einschränken oder mitnehmen. Du kannst deine Einwilligung jederzeit widerrufen. Schreib dafür an info@datalabcoach.nl. Finden wir keine Lösung, kannst du dich bei der niederländischen Aufsichtsbehörde Autoriteit Persoonsgegevens oder bei der Behörde in deinem Land beschweren."
+      }
+    ]
   }
 }
