@@ -53,5 +53,5 @@
   llms.txt. Bewerk die robots-regels en bestanden nooit met de hand.
 - Prijzen incl. btw zoals in content.json; niets verzinnen:
   Kickstart €27,50, Boost €135–265, Op afstand €19,50,
-  CMS·CRM €250–400. Naam exact: BENjamin Smit van BenBuilds Solutions.
+  CMS·CRM €250–400. Naam exact: Benjamin Smit van BenBuilds Solutions.
 - Zichtbare scrollbalk met rode/accent greep aan de rechterrand.

@@ -11,6 +11,10 @@
 - Nieuw `GET /api/intake/availability`: bezette momenten, zonder
   persoonsgegevens. `/intake/` schakelt bezette en overlappende slots
   uit, bij laden en direct na een aanvraag. Labels tonen 20 + 10 min.
+  ## 28 dec 2026 — Ronde 81: naam Benjamin Smit
+- Overal "BENjamin" → "Benjamin": `AGENTS.md`, `SPEC.md`, de vijf
+  content-bestanden, `index.html`, `intake/`, `llms.txt`, de
+  generators en de gegenereerde `pagina/`-routes. Alleen tekst.
 
 ## 28 dec 2026 — Ronde 79: mails, afsluiter en intakemoment
 - Afzender en afsluiter van de mails: "Benjamin Smit" (was "BENjamin").
