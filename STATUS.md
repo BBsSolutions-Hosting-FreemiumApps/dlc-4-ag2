@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 28 december 2026, ronde 78 opvolging in het CRM
+Laatst bijgewerkt: 29 december 2026, ronde 83 Google Agenda gemerged (staat nog uit)
 
 ## Actuele stage
 Actuele stage: 4 Audit — Fase 1 audit-fixes (S-01, S-02, S-03, S-05,
@@ -35,7 +35,7 @@ Een nieuwe ronde krijgt eerst hier een regel, dan pas bouwen.
 | Ronde 76 e-mailopvolging (stap 4) | PR #82 gemerged (main d20f8ef), vakje zichtbaar op datalabcoach.nl | 5 Live | testaanvraag met echte e-mail, eerste geplande run |
 | Ronde 77 assets met versiecode | fix/assets-versie, go van Ben op 28 dec 2026 | 5 Live | - |
 | Ronde 78 opvolging in het CRM | feat/crm-opvolgstatus, nog niet gemerged | 5 Live | Bens merge-go |
-| Ronde 83 Google Agenda met Meet-link | feat/google-agenda, nog niet gemerged; staat uit tot migratie 0006 en de Google-secrets er zijn | 5 Live | Ben: migratie 0006 en Google-secrets zetten (leads/README.md), daarna merge-go. PR #90 blijft concept tot dan. Privacytekst en /intake/-tekst zijn bijgewerkt (29 dec); na de AVG-check: Google-kalender van /intake/ af, doorgifte/waarborgen, grondslag en bewaartermijn agenda-items in de privacytekst (versie 2026-12-29.2). Nog open voor Ben: soort Google-account (Workspace of Gmail) en de bijbehorende verwerkersovereenkomst; elke maand oude intake-afspraken uit Google Agenda wissen (leads/README.md) |
+| Ronde 83 Google Agenda met Meet-link | PR #90 gemerged (squash, main 2073f08), productie-deploy geslaagd, productie gecontroleerd op 29 dec 2026 (alleen lezen, geen intake verstuurd). **Google Agenda staat nog uit**: zonder migratie 0006 en de Google-secrets op productie krijgt een intake de bevestiging met `.ics`, zoals in ronde 82 | 5 Live | Ben: migratie 0006 en de drie Google-secrets zetten op preview en productie (leads/README.md), daarna een echte intake testen. Tot dan lopen de teksten voor: het vakje op /intake/ en de privacytekst (versie 2026-12-29.2) noemen Google Agenda al. Ook open voor Ben: soort Google-account (Workspace of Gmail) en de bijbehorende verwerkersovereenkomst; elke maand oude intake-afspraken uit Google Agenda wissen (leads/README.md) |
 
 Afgerond in stage 5: t/m ronde 62 plus Fase 1, PR #66 en PR #67
 (docs Git-workflow), live
