@@ -19,6 +19,11 @@
 - `scripts/check-email.mjs`: Google nagebootst; tests voor 409 in D1,
   409 bij Google (zelfde id), `invalid_grant`, tijdelijke storing,
   Meet-status en ontbrekende migratie.
+- 29 dec: privacytekst in alle vijf talen noemt Google Agenda en Google
+  Meet bij een intake met moment (wat we opslaan, waar het staat);
+  `privacy.version` is nu `2026-12-29.1`. `/intake/` belooft geen
+  bevestiging "binnen 1 werkdag" meer, maar een directe bevestiging per
+  e-mail (`intake.intro`, `intake.done`).
 
 ## 28 dec 2026 — Ronde 82: agenda-uitnodiging (.ics) bij intake
 - Nieuw `leads/ics.js`: maakt een geldige VCALENDAR/VEVENT (RFC 5545)

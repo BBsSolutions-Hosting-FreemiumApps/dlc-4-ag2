@@ -176,7 +176,7 @@ de uitnodiging, met de knoppen Ja en Nee. De bevestiging via Resend
 bevat dan de Meet-link en geen `.ics`-bijlage.
 
 Zonder deze stappen verandert er niets: de bevestiging gaat met de
-`.ics`-bijlage. Lees eerst het punt over Google onder AVG.
+`.ics`-bijlage. Lees eerst de punten over Google onder AVG.
 
 1. Voer migratie 0006 uit, eerst op preview.
 
@@ -246,10 +246,17 @@ npx wrangler d1 execute dlc-leads --remote -c leads/wrangler.toml --command "SEL
 
 ## AVG
 
-- Met Google Agenda aan gaan naam en e-mailadres van de deelnemer naar
-  Google (agenda-item en uitnodiging). Zet dat in de privacytekst en
-  pas `privacy.version` aan vóór je de secrets op productie zet.
-- Wis je een lead, verwijder dan ook het agenda-item in Google Agenda.
+- Met Google Agenda aan gaan naam, e-mailadres en het gekozen moment
+  van de deelnemer naar Google (agenda-item, uitnodiging en Meet). Dat
+  staat in de privacytekst sinds versie `2026-12-29.1`.
+- Welke rol Google heeft, hangt af van het account. Met Google Workspace
+  is Google verwerker: accepteer dan de Cloud Data Processing Addendum
+  in de Admin-console (Account > Account settings > Legal and
+  compliance). Voor een gewoon Gmail-account biedt Google geen
+  verwerkersovereenkomst; Google is dan zelf verantwoordelijke.
+- Agenda-items worden niet automatisch gewist. De privacytekst noemt
+  maximaal twaalf maanden: verwijder oude intake-afspraken dus zelf uit
+  Google Agenda, en ook als je een lead wist.
 - Toestemming voor de opvolgmails staat in `followup_consent_at`. De ACM
   vraagt dat je die tot 5 jaar na verzending kunt bewijzen, maar leads
   worden na 365 dagen gewist. Kies hoe je dit bewijs bewaart.

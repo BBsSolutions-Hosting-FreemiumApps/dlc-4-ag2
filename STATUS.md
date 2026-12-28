@@ -35,7 +35,7 @@ Een nieuwe ronde krijgt eerst hier een regel, dan pas bouwen.
 | Ronde 76 e-mailopvolging (stap 4) | PR #82 gemerged (main d20f8ef), vakje zichtbaar op datalabcoach.nl | 5 Live | testaanvraag met echte e-mail, eerste geplande run |
 | Ronde 77 assets met versiecode | fix/assets-versie, go van Ben op 28 dec 2026 | 5 Live | - |
 | Ronde 78 opvolging in het CRM | feat/crm-opvolgstatus, nog niet gemerged | 5 Live | Bens merge-go |
-| Ronde 83 Google Agenda met Meet-link | feat/google-agenda, nog niet gemerged; staat uit tot migratie 0006 en de Google-secrets er zijn | 5 Live | Bens merge-go, privacytekst, instellen volgens leads/README.md |
+| Ronde 83 Google Agenda met Meet-link | feat/google-agenda, nog niet gemerged; staat uit tot migratie 0006 en de Google-secrets er zijn | 5 Live | Ben: migratie 0006 en Google-secrets zetten (leads/README.md), daarna merge-go. PR #90 blijft concept tot dan. Privacytekst en /intake/-tekst zijn bijgewerkt (29 dec) |
 
 Afgerond in stage 5: t/m ronde 62 plus Fase 1, PR #66 en PR #67
 (docs Git-workflow), live

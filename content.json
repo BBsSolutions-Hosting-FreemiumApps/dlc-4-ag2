@@ -15,7 +15,7 @@
     "daysAhead": 21,
     "eyebrow": "Gratis intake · 20 minuten",
     "headline": "Kies een moment voor je gratis intake.",
-    "intro": "Intakes zijn op werkdagen tussen 17:30 en 19:30: 20 minuten gesprek plus 10 minuten buffer. Bezette blokken zie je meteen. Kies een vrije dag en tijd, en ik bevestig binnen 1 werkdag per e-mail.",
+    "intro": "Intakes zijn op werkdagen tussen 17:30 en 19:30: 20 minuten gesprek plus 10 minuten buffer. Bezette blokken zie je meteen. Kies een vrije dag en tijd; je krijgt de bevestiging direct per e-mail.",
     "calendarTitle": "DataLab·COACH-kalender (Europe/Amsterdam)",
     "calendarFallback": "Kalender niet zichtbaar? Open hem in een nieuw tabblad",
     "date": "Datum",
@@ -24,7 +24,7 @@
     "note": "Notitie (optioneel): wat wil je bouwen of waar loop je vast?",
     "submit": "Vraag intake aan",
     "sending": "Bezig met versturen…",
-    "done": "Gelukt. Je aanvraag staat erin; je krijgt binnen 1 werkdag een bevestiging met de link voor het gesprek.",
+    "done": "Gelukt, je intake staat vast. Je krijgt nu een bevestiging per e-mail; de link voor het gesprek staat erin of volgt apart. Niets ontvangen? Kijk in je spam of mail naar info@datalabcoach.nl.",
     "defaultBuild": "Gratis intake aangevraagd via /intake/",
     "back": "Terug naar de site"
   },  "siteSettings": {
@@ -2708,11 +2708,11 @@
     }
   },
   "privacy": {
-    "version": "2026-12-28.2",
+    "version": "2026-12-29.1",
     "label": "Privacy",
     "headline": "Privacy. Wat er met je gegevens gebeurt.",
     "intro": "Je leest hier welke gegevens het formulier opslaat, waarom, hoe lang en wat je rechten zijn.",
-    "updated": "Bijgewerkt op 28 december 2026",
+    "updated": "Bijgewerkt op 29 december 2026",
     "back": "Naar het formulier",
     "sections": [
       {
@@ -2721,7 +2721,7 @@
       },
       {
         "title": "Wat we opslaan",
-        "text": "Je naam, e-mailadres, gekozen start, de twee tekstvelden, je taal, het tijdstip en je toestemming. Heb je de keuzehulp of stack-kiezer gebruikt, dan ook je antwoorden, het advies en je filters. Boven de verzendknop zie je wat er extra meegaat. Vul geen wachtwoorden of andere gevoelige gegevens in. Na je aanvraag kunnen we een status en korte notities over ons contact toevoegen. Van automatische e-mails bewaren we het moment van verzending, een eventuele fout en je afmelding."
+        "text": "Je naam, e-mailadres, gekozen start, de twee tekstvelden, je taal, het tijdstip en je toestemming. Heb je de keuzehulp of stack-kiezer gebruikt, dan ook je antwoorden, het advies en je filters. Kies je een intakemoment, dan ook dat moment en de link voor het videogesprek. Boven de verzendknop zie je wat er extra meegaat. Vul geen wachtwoorden of andere gevoelige gegevens in. Na je aanvraag kunnen we een status en korte notities over ons contact toevoegen. Van automatische e-mails bewaren we het moment van verzending, een eventuele fout en je afmelding."
       },
       {
         "title": "Waarom we dat mogen",
@@ -2729,7 +2729,7 @@
       },
       {
         "title": "Waar het staat",
-        "text": "De gegevens staan in een database bij Cloudflare, die de site en de opslag voor ons verzorgt. Cloudflare werkt wereldwijd, dus verwerking buiten de EU is mogelijk. Automatische e-mails gaan via Resend. Dat bedrijf verwerkt daarvoor je naam, e-mailadres, gekozen start en antwoorden in de keuzehulp. Ook dat kan buiten de EU gebeuren."
+        "text": "De gegevens staan in een database bij Cloudflare, die de site en de opslag voor ons verzorgt. Cloudflare werkt wereldwijd, dus verwerking buiten de EU is mogelijk. Automatische e-mails gaan via Resend. Dat bedrijf verwerkt daarvoor je naam, e-mailadres, gekozen start en antwoorden in de keuzehulp. Ook dat kan buiten de EU gebeuren. Kies je een intakemoment, dan zetten we de afspraak in Google Agenda en maken we een Google Meet-link. Google verwerkt daarvoor je naam, e-mailadres en het gekozen moment, en stuurt je de uitnodiging. Het gesprek zelf loopt via Google Meet. Ook bij Google kan verwerking buiten de EU gebeuren."
       },
       {
         "title": "Bescherming tegen misbruik",

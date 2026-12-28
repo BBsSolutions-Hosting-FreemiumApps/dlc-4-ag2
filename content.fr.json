@@ -2679,11 +2679,11 @@
     }
   },
   "privacy": {
-    "version": "2026-12-28.2",
+    "version": "2026-12-29.1",
     "label": "Confidentialité",
     "headline": "Confidentialité. Ce que deviennent tes données.",
     "intro": "Tu lis ici quelles données le formulaire enregistre, pourquoi, combien de temps et quels sont tes droits.",
-    "updated": "Mis à jour le 28 décembre 2026",
+    "updated": "Mis à jour le 29 décembre 2026",
     "back": "Vers le formulaire",
     "sections": [
       {
@@ -2692,7 +2692,7 @@
       },
       {
         "title": "Ce que nous enregistrons",
-        "text": "Ton nom, ton adresse e-mail, le départ choisi, les deux champs de texte, ta langue, la date et l'heure, et ton accord. Si tu as utilisé l'aide au choix ou le choix de la stack, aussi tes réponses, le conseil et tes filtres. Au-dessus du bouton d'envoi, tu vois ce qui est ajouté. N'indique pas de mots de passe ni d'autres données sensibles. Après ta demande, nous pouvons ajouter un statut et de courtes notes sur nos échanges. Pour les e-mails automatiques, nous enregistrons le moment d'envoi, une éventuelle erreur et ta désinscription."
+        "text": "Ton nom, ton adresse e-mail, le départ choisi, les deux champs de texte, ta langue, la date et l'heure, et ton accord. Si tu as utilisé l'aide au choix ou le choix de la stack, aussi tes réponses, le conseil et tes filtres. Si tu choisis un créneau pour le premier échange, aussi ce créneau et le lien de la visioconférence. Au-dessus du bouton d'envoi, tu vois ce qui est ajouté. N'indique pas de mots de passe ni d'autres données sensibles. Après ta demande, nous pouvons ajouter un statut et de courtes notes sur nos échanges. Pour les e-mails automatiques, nous enregistrons le moment d'envoi, une éventuelle erreur et ta désinscription."
       },
       {
         "title": "Pourquoi nous pouvons le faire",
@@ -2700,7 +2700,7 @@
       },
       {
         "title": "Où elles se trouvent",
-        "text": "Les données sont dans une base de données chez Cloudflare, qui fournit le site et le stockage pour nous. Cloudflare travaille dans le monde entier : un traitement hors de l'UE est donc possible. Les e-mails automatiques passent par Resend. Cette entreprise traite pour cela ton nom, ton adresse e-mail, le départ choisi et tes réponses à l'aide au choix. Cela peut aussi se faire hors de l'UE."
+        "text": "Les données sont dans une base de données chez Cloudflare, qui fournit le site et le stockage pour nous. Cloudflare travaille dans le monde entier : un traitement hors de l'UE est donc possible. Les e-mails automatiques passent par Resend. Cette entreprise traite pour cela ton nom, ton adresse e-mail, le départ choisi et tes réponses à l'aide au choix. Cela peut aussi se faire hors de l'UE. Si tu choisis un créneau pour le premier échange, nous inscrivons le rendez-vous dans Google Agenda et créons un lien Google Meet. Google traite pour cela ton nom, ton adresse e-mail et le créneau choisi, et t'envoie l'invitation. L'échange lui-même se fait sur Google Meet. Chez Google aussi, un traitement hors de l'UE est possible."
       },
       {
         "title": "Protection contre les abus",

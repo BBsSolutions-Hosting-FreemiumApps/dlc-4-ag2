@@ -2679,11 +2679,11 @@
     }
   },
   "privacy": {
-    "version": "2026-12-28.2",
+    "version": "2026-12-29.1",
     "label": "Privacy",
     "headline": "Privacy. What happens to your details.",
     "intro": "Here you can read which details the form stores, why, for how long, and what your rights are.",
-    "updated": "Updated on 28 December 2026",
+    "updated": "Updated on 29 December 2026",
     "back": "To the form",
     "sections": [
       {
@@ -2692,7 +2692,7 @@
       },
       {
         "title": "What we store",
-        "text": "Your name, email address, chosen start, the two text fields, your language, the time and your consent. If you used the approach quiz or stack finder, we also store your answers, the advice and your filters. Above the send button you can see what is added. Do not enter passwords or other sensitive details. After your request we may add a status and short notes about our contact. For automatic emails we store when they were sent, any error and whether you unsubscribed."
+        "text": "Your name, email address, chosen start, the two text fields, your language, the time and your consent. If you used the approach quiz or stack finder, we also store your answers, the advice and your filters. If you pick an intake time, we also store that time and the link for the video call. Above the send button you can see what is added. Do not enter passwords or other sensitive details. After your request we may add a status and short notes about our contact. For automatic emails we store when they were sent, any error and whether you unsubscribed."
       },
       {
         "title": "Why we may do this",
@@ -2700,7 +2700,7 @@
       },
       {
         "title": "Where it is kept",
-        "text": "The details are in a database at Cloudflare, which provides the site and storage for us. Cloudflare works worldwide, so processing outside the EU is possible. Automatic emails are sent through Resend. For this, that company processes your name, email address, chosen start and quiz answers. This can also happen outside the EU."
+        "text": "The details are in a database at Cloudflare, which provides the site and storage for us. Cloudflare works worldwide, so processing outside the EU is possible. Automatic emails are sent through Resend. For this, that company processes your name, email address, chosen start and quiz answers. This can also happen outside the EU. If you pick an intake time, we put the appointment in Google Calendar and create a Google Meet link. For this, Google processes your name, email address and the chosen time, and sends you the invitation. The call itself runs on Google Meet. At Google, too, processing outside the EU is possible."
       },
       {
         "title": "Protection against abuse",
