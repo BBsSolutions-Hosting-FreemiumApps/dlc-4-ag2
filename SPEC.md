@@ -21,6 +21,9 @@
   `/crm/` (`assets/crm.js`). Status-ids zijn in alle talen gelijk;
   controleer met `node scripts/check-crm.mjs`. `/crm/` blijft ook na
   de opening noindex en krijgt geen link op de publieke site.
+- `emails` bevat alle teksten van de automatische e-mails en de
+  afmeldpagina. De sleutel staat alleen in content.json: deze e-mails
+  zijn altijd Nederlands. Controleer met `node scripts/check-email.mjs`.
 - `index.html` rendert alles uit de gekozen content (fetch), geen
   copy hardcoded in secties. UI-teksten (knoppen,
   aria-labels) staan per taal in index.html; bekende Nederlandse

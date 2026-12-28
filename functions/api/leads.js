@@ -5,6 +5,7 @@
 //   ALLOWED_ORIGINS   optioneel, extra origins gescheiden door komma's
 // Bewust zonder `with { type: "json" }`: de build van Cloudflare Pages kan dat niet lezen.
 import content from "../../content.json";
+import { enqueue, sendDue, sign } from "../../leads/email.js";
 
 const MAX_BODY = 20_000;
 const MAX_PER_HOUR = 5;
@@ -18,7 +19,7 @@ const TIERS = [...content.pricingTiers].sort((a, b) => a.order - b.order).map((t
 const CHOICES = ["intake", ...TIERS, "onbekend"];
 const COSTS = ["all", ...content.funnel.stack.costs.map((x) => x.id)];
 const GOALS = ["all", ...content.funnel.stack.goals.map((x) => x.id)];
-const KEYS = ["id", "lang", "name", "email", "tier", "build", "stuck", "quiz", "stack", "consent", "trap", "elapsed"];
+const KEYS = ["id", "lang", "name", "email", "tier", "build", "stuck", "quiz", "stack", "consent", "followup", "trap", "elapsed"];
 
 export const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;
 const EMAIL = /^[^\s@<>"'(),;:\\[\]]+@[^\s@<>"'(),;:\\[\]]+\.[^\s@<>"'(),;:\\[\].]{2,}$/;
@@ -69,6 +70,7 @@ export function validate(body) {
   if (!LANGS.includes(body.lang)) fields.lang = "invalid";
   if (!CHOICES.includes(body.tier)) fields.tier = "invalid";
   if (body.consent !== true) fields.consent = "required";
+  if (![true, false, undefined].includes(body.followup)) fields.followup = "invalid";
   if (!Number.isFinite(body.elapsed) || body.elapsed < 0) fields.elapsed = "invalid";
   if (body.quiz !== null && !validQuiz(body.quiz)) fields.quiz = "invalid";
   if (body.stack !== null && !(isObject(body.stack) && Object.keys(body.stack).length === 2
@@ -117,10 +119,7 @@ export function ipGroup(ip) {
 
 export async function rateKey(request, env, hour) {
   const ip = ipGroup(request.headers.get("CF-Connecting-IP") || "onbekend");
-  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(env.LEAD_HASH_SALT),
-    { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
-  const mac = await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(`${hour}|${ip}`));
-  return [...new Uint8Array(mac)].map((b) => b.toString(16).padStart(2, "0")).join("");
+  return sign(env, `${hour}|${ip}`);
 }
 
 async function store(request, env, lead) {
@@ -147,7 +146,22 @@ async function store(request, env, lead) {
   return true;
 }
 
-export async function onRequest({ request, env }) {
+// De lead staat al in D1. Een fout hier, ook een ontbrekende migratie of een
+// storing bij Resend, mag het antwoord aan de bezoeker nooit veranderen.
+async function mail(context, lead, followup) {
+  const report = (error) => console.error("e-mail klaarzetten of versturen mislukt:", error instanceof Error ? error.name : "onbekend");
+  try {
+    await enqueue(context.env.LEADS_DB, lead, followup);
+    const sending = sendDue(context.env, new URL(context.request.url).origin, { leadId: lead.id }).catch(report);
+    if (context.waitUntil) context.waitUntil(sending);
+    else await sending;
+  } catch (error) {
+    report(error);
+  }
+}
+
+export async function onRequest(context) {
+  const { request, env } = context;
   const origin = allowedOrigin(request, env);
   const reply = (status, data, extra = {}) => new Response(data ? JSON.stringify(data) : null, {
     status,
@@ -182,6 +196,7 @@ export async function onRequest({ request, env }) {
     if (fields) return fail(422, "invalid", {}, fields);
     if (body.elapsed < MIN_FILL_MS) return fail(422, "too_fast");
     if (!(await store(request, env, lead))) return fail(429, "rate", { "Retry-After": "3600" });
+    await mail(context, lead, body.followup === true);
     return reply(201, { ok: true });
   } catch (error) {
     // Alleen de foutsoort loggen: een databasefout kan persoonsgegevens bevatten.

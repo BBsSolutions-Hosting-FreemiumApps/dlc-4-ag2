@@ -2657,6 +2657,7 @@
     "note": "Ton nom, ton adresse e-mail, ce que tu veux construire et ton accord sont obligatoires.",
     "attach": "Nous joignons aussi : {items}",
     "consent": "J'accepte que ces données soient enregistrées et utilisées pour répondre à ma demande.",
+    "followup": "Facultatif : envoyez-moi un e-mail après 3 et 7 jours sur ma demande et l'offre de coaching. Ces e-mails sont en néerlandais. Je peux me désinscrire dans chaque e-mail.",
     "privacyLink": "Lire la déclaration de confidentialité",
     "sending": "Ta demande est en cours d'envoi.",
     "successTitle": "Ta demande est bien arrivée",
@@ -2678,7 +2679,7 @@
     }
   },
   "privacy": {
-    "version": "2026-12-28",
+    "version": "2026-12-28.2",
     "label": "Confidentialité",
     "headline": "Confidentialité. Ce que deviennent tes données.",
     "intro": "Tu lis ici quelles données le formulaire enregistre, pourquoi, combien de temps et quels sont tes droits.",
@@ -2691,15 +2692,15 @@
       },
       {
         "title": "Ce que nous enregistrons",
-        "text": "Ton nom, ton adresse e-mail, le départ choisi, les deux champs de texte, ta langue, la date et l'heure, et ton accord. Si tu as utilisé l'aide au choix ou le choix de la stack, aussi tes réponses, le conseil et tes filtres. Au-dessus du bouton d'envoi, tu vois ce qui est ajouté. N'indique pas de mots de passe ni d'autres données sensibles. Après ta demande, nous pouvons ajouter un statut et de courtes notes sur nos échanges."
+        "text": "Ton nom, ton adresse e-mail, le départ choisi, les deux champs de texte, ta langue, la date et l'heure, et ton accord. Si tu as utilisé l'aide au choix ou le choix de la stack, aussi tes réponses, le conseil et tes filtres. Au-dessus du bouton d'envoi, tu vois ce qui est ajouté. N'indique pas de mots de passe ni d'autres données sensibles. Après ta demande, nous pouvons ajouter un statut et de courtes notes sur nos échanges. Pour les e-mails automatiques, nous enregistrons le moment d'envoi, une éventuelle erreur et ta désinscription."
       },
       {
         "title": "Pourquoi nous pouvons le faire",
-        "text": "Nous utilisons tes données uniquement pour répondre à ta demande. Nous le faisons avec ton accord. Nous ne les vendons pas et n'envoyons pas de newsletter."
+        "text": "Nous utilisons tes données pour répondre à ta demande. Seulement si tu coches la case, nous t'envoyons aussi un e-mail après 3 et 7 jours sur ta demande et notre offre. Nous le faisons avec ton accord. Tu peux te désinscrire dans chaque e-mail automatique. Nous ne vendons pas tes données et n'envoyons pas de newsletter."
       },
       {
         "title": "Où elles se trouvent",
-        "text": "Les données sont dans une base de données chez Cloudflare, qui fournit le site et le stockage pour nous. Cloudflare travaille dans le monde entier : un traitement hors de l'UE est donc possible."
+        "text": "Les données sont dans une base de données chez Cloudflare, qui fournit le site et le stockage pour nous. Cloudflare travaille dans le monde entier : un traitement hors de l'UE est donc possible. Les e-mails automatiques passent par Resend. Cette entreprise traite pour cela ton nom, ton adresse e-mail, le départ choisi et tes réponses à l'aide au choix. Cela peut aussi se faire hors de l'UE."
       },
       {
         "title": "Protection contre les abus",

@@ -44,9 +44,9 @@ assert.equal(ipGroup("203.0.113.9"), "203.0.113.9");
 assert.equal(ipGroup("2001:db8:1:2:3:4:5:6"), ipGroup("2001:0db8:1:2::9"));
 assert.notEqual(ipGroup("2001:db8:1:2::1"), ipGroup("2001:db8:1:3::1"));
 
-// D1 nagebootst op node:sqlite, met de echte migratie.
+// D1 nagebootst op node:sqlite, met de echte migraties.
 const sql = new DatabaseSync(":memory:");
-sql.exec(readFileSync("leads/migrations/0001_leads.sql", "utf8"));
+for (const f of ["0001_leads", "0002_crm", "0003_email"]) sql.exec(readFileSync(`leads/migrations/${f}.sql`, "utf8"));
 const LEADS_DB = {
   prepare(q) {
     const make = (args) => ({
@@ -98,7 +98,7 @@ const bad = {
   build: ["", " ", "x".repeat(2001), "a\u0000b", "http://a ".repeat(6)], stuck: [null, "x".repeat(2001)],
   consent: [false, "true", 1, undefined], lang: ["it", undefined], tier: ["gratis", "__proto__", null], id: ["1", undefined],
   quiz: [{}, { ...combos[0], extra: "x" }, { ...combos[0], doel: "x" }, [], undefined], stack: [{ cost: "free" }, { cost: "x", goal: "all" }, "x"],
-  elapsed: [-1, "9000", null],
+  elapsed: [-1, "9000", null], followup: ["true", 1, null],
 };
 for (const [key, values] of Object.entries(bad)) for (const value of values) {
   const r = await send(good({ [key]: value }));

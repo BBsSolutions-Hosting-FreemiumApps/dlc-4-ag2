@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 28 december 2026, ronde 75 mini-CRM
+Laatst bijgewerkt: 28 december 2026, ronde 76 e-mailopvolging
 
 ## Actuele stage
 Actuele stage: 4 Audit — Fase 1 audit-fixes (S-01, S-02, S-03, S-05,
@@ -31,7 +31,8 @@ Een nieuwe ronde krijgt eerst hier een regel, dan pas bouwen.
 | Ronde 72 interactieve voorkant (stap 1) | PR #79 gemerged (main c53bd25), productie-deploy geslaagd | 5 Live | - |
 | Ronde 73 leadopslag (stap 2) | PR #80 gemerged (main 5c56572), productie-deploy geslaagd | 5 Live | testaanvraag op productie |
 | Ronde 74 restpunten (noindex, llms.txt, mailadres) | gemerged met PR #80 (main 5c56572) | 5 Live | - |
-| Ronde 75 mini-CRM (stap 3) | gebouwd en lokaal getest, PR open vanaf feat/mini-crm | 3 Fase 0 | Cloudflare-instellingen, privacytekst en Bens merge-go |
+| Ronde 75 mini-CRM (stap 3) | PR #81 gemerged (main 30b5d36), productie vraagt om login | 5 Live | inloggen en testlead op productie |
+| Ronde 76 e-mailopvolging (stap 4) | gebouwd en lokaal getest, PR open vanaf feat/resend-opvolging | 3 Fase 0 | Resend-domein, instellingen, teksten en Bens merge-go |
 
 Afgerond in stage 5: t/m ronde 62 plus Fase 1, PR #66 en PR #67
 (docs Git-workflow), live
@@ -85,8 +86,7 @@ zijn op preview en productie ingesteld: het formulier geeft geen 503.
       bestaan is niet gecontroleerd; de tests hieronder zijn lokaal.
 - [ ] Ben: privacytekst inhoudelijk goedkeuren en DE/FR/ES laten
       nalezen door een moedertaalspreker.
-- [ ] Ben: er gaat geen melding uit bij een nieuwe lead. Besluit of
-      dagelijks kijken genoeg is.
+- [x] Melding bij een nieuwe lead: gebouwd in ronde 76 (nog niet live).
 - [x] `llms.txt` en het mailadres op 320px: opgelost in ronde 74.
 Controle 27 dec 2026:
 - `node scripts/check-leads.mjs` en `check-funnel.mjs`: geslaagd.
@@ -101,9 +101,33 @@ Controle 27 dec 2026:
   van scherm, breedte, taal en tekstgrootte). Laagste gemeten contrast
   4,57:1 in 5 thema's. Geen onverwachte console-fouten.
 
+## Stap 4 — E-mailopvolging (ronde 76, 28 dec 2026)
+Status: gebouwd en lokaal getest op feat/resend-opvolging, PR open,
+niet gemerged. Er is nog geen echte e-mail verstuurd.
+- [x] Bevestiging naar de lead en melding naar Ben, direct na opslag.
+- [x] Opvolging na 3 en 7 dagen, alleen met het losse, niet
+      aangevinkte vakje en zolang de status `nieuw` is.
+- [x] Migratie `0003_email.sql`: wachtrij en logboek in één tabel.
+- [x] Beveiligde route `/api/cron/emails`, elk uur aangeroepen door
+      `.github/workflows/email-opvolging.yml`. Pages kan zelf niet plannen.
+- [x] `/api/unsubscribe`: afmelden met knop of via het mailprogramma.
+- [x] Storing bij Resend of ontbrekende migratie: de lead wordt altijd
+      opgeslagen.
+- [ ] Ben: domein in Resend verifiëren, migratie 0003 draaien en de
+      instellingen zetten, zie `leads/README.md`.
+- [ ] Ben: testaanvraag op de preview, met echte e-mail.
+- [ ] Ben: e-mailteksten, vakje en privacytekst (versie 2026-12-28.2)
+      goedkeuren; DE/FR/ES laten nalezen.
+- [ ] Ben: bewaartermijn van toestemming bepalen, zie AVG in
+      `leads/README.md`.
+Controle 28 dec 2026, lokaal: `check-email`, `check-leads`,
+`check-crm`, `check-funnel` en `build-dist`. In `wrangler pages dev`
+met lokale D1 en een ongeldige sleutel: lead opgeslagen, e-mails
+wachten. Chrome: formulier in 5 talen op 320, 390, 768 en 1280px zonder
+horizontale overflow.
+
 ## Stap 3 — Mini-CRM (ronde 75, 28 dec 2026)
-Status: gebouwd en lokaal getest op feat/mini-crm, PR open, niet
-gemerged.
+Status: gemerged (PR #81, main 30b5d36).
 - [x] Beheerscherm op `/crm/`, zonder link vanaf de publieke site en
       altijd noindex. Het scherm zelf bevat geen gegevens.
 - [x] `functions/api/crm/[[path]].js`: alles dicht zonder geldige

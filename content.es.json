@@ -2657,6 +2657,7 @@
     "note": "Son obligatorios tu nombre, tu correo, lo que quieres construir y tu consentimiento.",
     "attach": "También enviamos esto: {items}",
     "consent": "Doy mi consentimiento para guardar estos datos y usarlos para responder a mi solicitud.",
+    "followup": "Opcional: enviadme un correo a los 3 y a los 7 días sobre mi solicitud y la oferta de coaching. Estos correos están en neerlandés. Puedo darme de baja en cada correo.",
     "privacyLink": "Leer la declaración de privacidad",
     "sending": "Tu solicitud se está enviando.",
     "successTitle": "Tu solicitud ha llegado",
@@ -2678,7 +2679,7 @@
     }
   },
   "privacy": {
-    "version": "2026-12-28",
+    "version": "2026-12-28.2",
     "label": "Privacidad",
     "headline": "Privacidad. Qué pasa con tus datos.",
     "intro": "Aquí lees qué datos guarda el formulario, por qué, durante cuánto tiempo y cuáles son tus derechos.",
@@ -2691,15 +2692,15 @@
       },
       {
         "title": "Qué guardamos",
-        "text": "Tu nombre, correo, inicio elegido, los dos campos de texto, tu idioma, la fecha y hora, y tu consentimiento. Si has usado la guía de elección o el selector de stack, también tus respuestas, el consejo y tus filtros. Encima del botón de envío ves qué se añade. No escribas contraseñas ni otros datos sensibles. Después de tu solicitud podemos añadir un estado y notas breves sobre nuestro contacto."
+        "text": "Tu nombre, correo, inicio elegido, los dos campos de texto, tu idioma, la fecha y hora, y tu consentimiento. Si has usado la guía de elección o el selector de stack, también tus respuestas, el consejo y tus filtros. Encima del botón de envío ves qué se añade. No escribas contraseñas ni otros datos sensibles. Después de tu solicitud podemos añadir un estado y notas breves sobre nuestro contacto. De los correos automáticos guardamos el momento de envío, un posible error y tu baja."
       },
       {
         "title": "Por qué podemos hacerlo",
-        "text": "Usamos tus datos solo para responder a tu solicitud. Lo hacemos con tu consentimiento. No los vendemos ni enviamos boletines."
+        "text": "Usamos tus datos para responder a tu solicitud. Solo si marcas la casilla, también te enviamos un correo a los 3 y a los 7 días sobre tu solicitud y nuestra oferta. Lo hacemos con tu consentimiento. Puedes darte de baja en cada correo automático. No vendemos tus datos ni enviamos boletines."
       },
       {
         "title": "Dónde están",
-        "text": "Los datos están en una base de datos de Cloudflare, que se ocupa del sitio y del almacenamiento por nosotros. Cloudflare trabaja en todo el mundo, así que es posible un tratamiento fuera de la UE."
+        "text": "Los datos están en una base de datos de Cloudflare, que se ocupa del sitio y del almacenamiento por nosotros. Cloudflare trabaja en todo el mundo, así que es posible un tratamiento fuera de la UE. Los correos automáticos se envían a través de Resend. Para ello, esa empresa trata tu nombre, tu correo, el inicio elegido y tus respuestas en la guía de elección. Esto también puede ocurrir fuera de la UE."
       },
       {
         "title": "Protección contra abusos",

@@ -8,7 +8,7 @@ var FIELDS=['name','email','build','stuck','consent'];
 var EMAIL=/^[^\s@<>"'(),;:\\[\]]+@[^\s@<>"'(),;:\\[\]]+\.[^\s@<>"'(),;:\\[\].]{2,}$/;
 var LINK=/https?:\/\/|www\./gi;
 var started=Date.now();
-var state={values:{name:'',email:'',tier:'intake',build:'',stuck:'',consent:false},
+var state={values:{name:'',email:'',tier:'intake',build:'',stuck:'',consent:false,followup:false},
   phase:'idle', errors:{}, failure:null, id:null, sentTo:''};
 
 function tiers(){ return C.pricingTiers.slice().sort(function(a,b){return (a.order||0)-(b.order||0);}); }
@@ -42,6 +42,8 @@ function formHtml(){
     +'<div class="lf-field"><label class="lf-check"><input type="checkbox"'+(v.consent?' checked':'')+attrs('consent',1,true).replace(' maxlength="1"','')+'>'
     +'<span>'+esc(L.consent)+'</span></label><a class="lf-link" href="#privacy">'+esc(L.privacyLink)+'</a>'
     +'<p class="lf-error" id="lf-consent-error" hidden></p></div>'
+    +'<div class="lf-field"><label class="lf-check"><input type="checkbox" name="followup"'+(v.followup?' checked':'')+'>'
+    +'<span>'+esc(L.followup)+'</span></label></div>'
     +'<div id="lfStatus" role="status" tabindex="-1"></div>'
     +'<button class="btn btn--solid" type="submit">'+esc(L.send)+' <span aria-hidden="true">→</span></button>'
     +'<p class="lf-note">'+esc(L.note)+'</p></form>';
@@ -80,6 +82,7 @@ function readForm(){
   var f=form();
   ['name','email','tier','build','stuck'].forEach(function(k){ state.values[k]=f.elements[k].value; });
   state.values.consent=f.elements.consent.checked;
+  state.values.followup=f.elements.followup.checked;
 }
 function check(){
   var v=state.values, e={};
@@ -117,7 +120,7 @@ function submit(){
   var timer=setTimeout(function(){ abort.abort(); },15000);
   fetch('/api/leads',{method:'POST',headers:{'Content-Type':'application/json'},signal:abort.signal,body:JSON.stringify({
     id:state.id, lang:lang, name:v.name, email:v.email, tier:v.tier, build:v.build, stuck:v.stuck,
-    quiz:extra.quiz, stack:extra.stack, consent:v.consent, trap:form().elements.trap.value, elapsed:Date.now()-started
+    quiz:extra.quiz, stack:extra.stack, consent:v.consent, followup:v.followup, trap:form().elements.trap.value, elapsed:Date.now()-started
   })}).then(function(r){
     return r.json().then(function(data){ return {ok:r.ok&&data.ok===true,code:data.code,fields:data.fields}; });
   }).catch(function(){ return {ok:false,code:'server'}; }).then(function(result){
