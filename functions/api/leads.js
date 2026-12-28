@@ -26,11 +26,14 @@ const INTAKE = content.intake;
 const SLOT = /^(\d{4})-(\d{2})-(\d{2})T([01]\d|2[0-3]):([0-5]\d)$/;
 const SLOT_DAYS = 120;
 const toMin = (hhmm) => +hhmm.slice(0, 2) * 60 + +hhmm.slice(3, 5);
-// Slot moet in de lijst staan en uiterlijk op windowEnd eindigen.
+// Blok = intake + buffer. Slot moet in de lijst staan en het blok moet uiterlijk op windowEnd eindigen.
+export const BLOCK = INTAKE.durationMinutes + (INTAKE.bufferMinutes || 0);
 export function inWindow(hhmm) {
   return INTAKE.slotTimes.includes(hhmm) && toMin(hhmm) >= toMin(INTAKE.windowStart)
-    && toMin(hhmm) + INTAKE.durationMinutes <= toMin(INTAKE.windowEnd);
+    && toMin(hhmm) + BLOCK <= toMin(INTAKE.windowEnd);
 }
+// Twee slots op dezelfde dag overlappen als hun blokken (intake + buffer) elkaar raken.
+export const overlaps = (a, b) => a.slice(0, 10) === b.slice(0, 10) && Math.abs(toMin(a.slice(11)) - toMin(b.slice(11))) < BLOCK;
 export function validSlot(v, now = Date.now()) {
   const m = typeof v === "string" && SLOT.exec(v);
   if (!m) return false;
@@ -160,8 +163,9 @@ async function store(request, env, lead) {
   if (rate.results[0].count > MAX_PER_HOUR) return false;
   // Slot al bezet door een andere lead: weigeren. De unieke index (0005) vangt gelijktijdige aanvragen.
   if (lead.slot) {
-    const { results } = await db.prepare("SELECT 1 FROM leads WHERE intake_slot = ? AND id <> ?").bind(lead.slot, lead.id).run();
-    if (results.length) return "taken";
+    const { results } = await db.prepare("SELECT intake_slot AS slot FROM leads WHERE substr(intake_slot, 1, 10) = ? AND id <> ?")
+      .bind(lead.slot.slice(0, 10), lead.id).run();
+    if (results.some((r) => overlaps(r.slot, lead.slot))) return "taken";
   }
   // Zelfde id nogmaals (dubbelklik, nieuwe poging) geeft geen tweede lead.
   const inserted = await db.prepare("INSERT INTO leads (id, created_at, lang, name, email, chosen_tier, advised_tier, "

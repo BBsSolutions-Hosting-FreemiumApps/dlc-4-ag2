@@ -13,7 +13,7 @@ registerHooks({
     ? { format: "module", source: `export default ${readFileSync(new URL(url), "utf8")}`, shortCircuit: true }
     : next(url, context),
 });
-const { advise, ipGroup, onRequest } = await import("../functions/api/leads.js");
+const { advise, ipGroup, onRequest, overlaps, BLOCK } = await import("../functions/api/leads.js");
 
 const read = (f) => JSON.parse(readFileSync(f, "utf8"));
 const nl = read("content.json");
@@ -78,7 +78,7 @@ async function send(body, { headers = {}, method = "POST", e = env, from = `198.
 }
 const count = () => sql.prepare("SELECT count(*) AS n FROM leads").get().n;
 
-// Intake (/intake/): alleen 17:30-19:10 op werkdagen, één lead per moment, beschikbaarheid zonder PII.
+// Intake (/intake/): alleen 17:30-19:30 op werkdagen (20 min + 10 min buffer), één lead per moment, beschikbaarheid zonder PII.
 {
   const { onRequest: availability } = await import("../functions/api/intake/availability.js");
   const day = (n) => { const x = new Date(Date.now() + n * 24 * 3_600_000); while ([0, 6].includes(x.getUTCDay())) x.setUTCDate(x.getUTCDate() + 1); return x.toISOString().slice(0, 10); };
@@ -93,14 +93,23 @@ const count = () => sql.prepare("SELECT count(*) AS n FROM leads").get().n;
   assert.equal(sql.prepare("SELECT count(*) AS n FROM leads WHERE intake_slot = ?").get(`${d}T17:30`).n, 1);
   // Index vangt ook een gelijktijdige tweede insert.
   assert.throws(() => sql.prepare("INSERT INTO leads (id, created_at, lang, name, email, chosen_tier, build, consent_at, privacy_version, intake_slot) VALUES ('x', '', 'nl', 'a', 'a@b.nl', 'intake', 'b', '', '1', ?)").run(`${d}T17:30`), /UNIQUE/);
-  // Alle vijf de slots in het venster zijn geldig.
-  for (const t of ["17:50", "18:10", "18:30", "18:50"]) assert.equal((await send(good({ tier: "intake", slot: `${d}T${t}` }))).status, 201, t);
-  // Buiten 17:30-19:10, niet op het raster, weekend, verleden of fout formaat: 422.
-  for (const slot of [`${d}T17:00`, `${d}T17:29`, `${d}T17:40`, `${d}T19:00`, `${d}T19:10`, `${d}T10:30`, `${sat}T17:30`,
+  // Alle vier de starttijden in het venster zijn geldig.
+  for (const t of ["18:00", "18:30", "19:00"]) assert.equal((await send(good({ tier: "intake", slot: `${d}T${t}` }))).status, 201, t);
+  // Buiten 17:30-19:30, niet op het raster, weekend, verleden of fout formaat: 422.
+  for (const slot of [`${d}T17:00`, `${d}T17:29`, `${d}T17:40`, `${d}T17:50`, `${d}T19:10`, `${d}T19:30`, `${d}T10:30`, `${sat}T17:30`,
     "2020-01-06T17:30", `${d}T25:00`, `${d} 17:30`, "2027-02-30T17:30", 5]) {
     assert.equal((await send(good({ tier: "intake", slot }))).status, 422, String(slot));
   }
-  assert.equal((await send(good({ tier: "kickstart", slot: `${d}T18:10` }))).status, 422);
+  assert.equal((await send(good({ tier: "kickstart", slot: `${d}T18:30` }))).status, 422);
+  // Bufferoverlap: een (oud) blok om 17:50 maakt 18:00 bezet (10 < 30 min), 18:30 blijft vrij.
+  const d2 = day(5);
+  sql.prepare("INSERT INTO leads (id, created_at, lang, name, email, chosen_tier, build, consent_at, privacy_version, intake_slot) VALUES ('oud', ?, 'nl', 'a', 'a@b.nl', 'intake', 'b', '', '1', ?)").run(new Date().toISOString(), `${d2}T17:50`);
+  const lap = await send(good({ tier: "intake", slot: `${d2}T18:00` }));
+  assert.deepEqual([lap.status, lap.code], [409, "slot_taken"], "bufferoverlap");
+  assert.equal((await send(good({ tier: "intake", slot: `${d2}T18:30` }))).status, 201);
+  assert.ok(overlaps(`${d2}T17:30`, `${d2}T17:59`) && !overlaps(`${d2}T17:30`, `${d2}T18:00`) && !overlaps(`${d2}T17:30`, `${d}T17:30`));
+  assert.equal(BLOCK, 30);
+  sql.exec(`DELETE FROM leads WHERE intake_slot LIKE '${d2}%'`);
   // Gewone contactleads (NULL) botsen niet met elkaar.
   assert.equal((await send(good())).status, 201);
   assert.equal((await send(good())).status, 201);
@@ -108,7 +117,7 @@ const count = () => sql.prepare("SELECT count(*) AS n FROM leads").get().n;
   const res = await availability({ env, request: new Request(`${site}/api/intake/availability`) });
   const body = await res.json();
   assert.equal(res.status, 200);
-  assert.deepEqual(body.taken, ["17:30", "17:50", "18:10", "18:30", "18:50"].map((t) => `${d}T${t}`));
+  assert.deepEqual(body.taken, ["17:30", "18:00", "18:30", "19:00"].map((t) => `${d}T${t}`));
   assert.ok(!/@|Test Persoon/.test(JSON.stringify(body)) && res.headers.get("Cache-Control") === "no-store");
   assert.equal((await availability({ env, request: new Request(`${site}/api/intake/availability`, { method: "POST" }) })).status, 405);
   sql.exec("DELETE FROM leads");
