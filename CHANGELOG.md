@@ -1,5 +1,11 @@
 # CHANGELOG — datalabcoach.nl
 
+## 28 dec 2026 — Ronde 78: opvolging zichtbaar in het CRM
+- `/crm/` toont per lead de e-mails na 3 en 7 dagen: gepland, verzonden,
+  overgeslagen of mislukt, met tijdstip. Teksten in vijf talen.
+- De CRM-link in de melding is altijd https://datalabcoach.nl/crm/.
+- Geen migratie nodig. Controle: `check-crm.mjs` en `check-email.mjs`.
+
 ## 28 dec 2026 — Ronde 77: assets met versiecode
 - Scripts en stijlbladen krijgen in `dist/` een versiecode, zodat een
   wijziging op datalabcoach.nl direct zichtbaar is.

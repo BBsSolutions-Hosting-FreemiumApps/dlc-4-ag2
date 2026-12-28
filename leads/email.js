@@ -16,6 +16,8 @@ const FOLLOWUPS = { opvolg3: 3 * DAY, opvolg7: 7 * DAY };
 
 const texts = content.emails;
 const site = content.siteSettings;
+// Vast adres: de melding wijst nooit naar een preview- of pages.dev-adres.
+const CRM_URL = `https://${site.domain}/crm/`;
 const rows = async (statement) => (await statement.run()).results;
 const fill = (text, values) => text.replace(/\{(\w+)\}/g, (_, key) => values[key]);
 export const escapeHtml = (text) => text.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -66,7 +68,7 @@ export async function unsubscribe(db, leadId, now = Date.now()) {
 const tierName = (slug) => content.pricingTiers.find((t) => t.slug === slug)?.name
   || { intake: content.leadForm.tierIntake, onbekend: content.leadForm.tierUnknown }[slug] || slug;
 
-function notificationLines(lead, origin) {
+function notificationLines(lead) {
   const t = texts.melding;
   const lines = [`${t.name}: ${lead.name}`, `${t.email}: ${lead.email}`, `${t.choice}: ${tierName(lead.chosen_tier)}`];
   if (lead.advised_tier) lines.push(`${t.advice}: ${tierName(lead.advised_tier)}`);
@@ -75,7 +77,7 @@ function notificationLines(lead, origin) {
     const option = q.options.find((o) => o.id === answers[q.id]);
     if (option) lines.push(`${q.question} ${option.label}`);
   }
-  return { lines, link: { label: t.link, url: `${origin}/crm/` } };
+  return { lines, link: { label: t.link, url: CRM_URL } };
 }
 
 export async function buildMessage(env, kind, lead, origin) {
@@ -88,7 +90,7 @@ export async function buildMessage(env, kind, lead, origin) {
   const toLead = kind !== "melding";
   const { lines, link } = toLead
     ? { lines: [texts.greeting, ...t.lines, texts.signature].map((line) => fill(line, values)), link: null }
-    : notificationLines(lead, origin);
+    : notificationLines(lead);
   const stop = toLead ? `${origin}/api/unsubscribe?lead=${lead.id}&code=${await unsubscribeCode(env, lead.id)}` : "";
   const anchor = (url, label) => `<a href="${escapeHtml(url)}" style="color:#9a3412">${escapeHtml(label)}</a>`;
   const text = [...lines, ...(link ? [`${link.label}: ${link.url}`] : []), ...(stop ? [`${texts.unsubscribe.link}: ${stop}`] : [])].join("\n\n");

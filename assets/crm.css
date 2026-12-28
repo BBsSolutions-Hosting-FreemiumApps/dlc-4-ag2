@@ -34,6 +34,9 @@ button.crm-main{background:var(--fg);color:var(--bg)}
 .crm-card{min-width:0;padding:16px;border:1px solid var(--line);border-radius:14px}
 .crm-row{display:grid;grid-template-columns:minmax(0,1fr) 190px auto;gap:12px;align-items:end}
 .crm-row>div{align-self:center}
+.crm-followup{display:flex;flex-wrap:wrap;gap:2px 12px;margin-top:10px}
+.crm-followup>p:first-child{font-weight:600}
+.crm-followup ul{min-width:0;list-style:none}
 .crm-facts{display:grid;grid-template-columns:minmax(120px,220px) minmax(0,1fr);gap:8px 20px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
 .crm-facts dt{font-weight:600}
 .crm-facts dd,.crm-notes p{white-space:pre-line}

@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 28 december 2026, ronde 77 assets met versiecode
+Laatst bijgewerkt: 28 december 2026, ronde 78 opvolging in het CRM
 
 ## Actuele stage
 Actuele stage: 4 Audit — Fase 1 audit-fixes (S-01, S-02, S-03, S-05,
@@ -34,6 +34,7 @@ Een nieuwe ronde krijgt eerst hier een regel, dan pas bouwen.
 | Ronde 75 mini-CRM (stap 3) | PR #81 gemerged (main 30b5d36), productie vraagt om login | 5 Live | inloggen en testlead op productie |
 | Ronde 76 e-mailopvolging (stap 4) | PR #82 gemerged (main d20f8ef), vakje zichtbaar op datalabcoach.nl | 5 Live | testaanvraag met echte e-mail, eerste geplande run |
 | Ronde 77 assets met versiecode | fix/assets-versie, go van Ben op 28 dec 2026 | 5 Live | - |
+| Ronde 78 opvolging in het CRM | feat/crm-opvolgstatus, nog niet gemerged | 5 Live | Bens merge-go |
 
 Afgerond in stage 5: t/m ronde 62 plus Fase 1, PR #66 en PR #67
 (docs Git-workflow), live

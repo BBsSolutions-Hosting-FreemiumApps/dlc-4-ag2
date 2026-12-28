@@ -2761,6 +2761,34 @@
     "noteSave": "Guardar nota",
     "statusSaved": "Estado guardado.",
     "noteSaved": "Nota guardada.",
+    "followup": {
+      "title": "Seguimiento",
+      "none": "No solicitado",
+      "unavailable": "Aún no configurado",
+      "day": "Día {n}",
+      "statuses": [
+        {
+          "id": "wacht",
+          "label": "previsto para el {n}"
+        },
+        {
+          "id": "gepauzeerd",
+          "label": "previsto para el {n}, se omitirá mientras el estado no sea Nuevo"
+        },
+        {
+          "id": "verzonden",
+          "label": "enviado el {n}"
+        },
+        {
+          "id": "vervallen",
+          "label": "omitido, estaba previsto para el {n}"
+        },
+        {
+          "id": "mislukt",
+          "label": "fallido, estaba previsto para el {n}"
+        }
+      ]
+    },
     "statuses": [
       {
         "id": "nieuw",
