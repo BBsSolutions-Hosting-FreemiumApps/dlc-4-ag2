@@ -17,6 +17,10 @@
   contactformulier en de privacypagina (`assets/leads.js`).
   `privacy.version` is in alle talen gelijk en gaat mee met elke
   lead; controleer met `node scripts/check-leads.mjs`.
+- `crm` bevat alle teksten en de statussen van het beheerscherm
+  `/crm/` (`assets/crm.js`). Status-ids zijn in alle talen gelijk;
+  controleer met `node scripts/check-crm.mjs`. `/crm/` blijft ook na
+  de opening noindex en krijgt geen link op de publieke site.
 - `index.html` rendert alles uit de gekozen content (fetch), geen
   copy hardcoded in secties. UI-teksten (knoppen,
   aria-labels) staan per taal in index.html; bekende Nederlandse

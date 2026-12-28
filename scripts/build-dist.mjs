@@ -3,7 +3,7 @@
 // (AGENTS.md, STATUS.md, CHANGELOG.md, stages/, _config/, scripts)
 // komen bewust NIET in dist/ terecht.
 import { cpSync, existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
+import { dirname, join } from "node:path";
 
 const root = process.cwd();
 const dist = join(root, "dist");
@@ -18,6 +18,7 @@ const files = [
   "llms.txt",
   "robots.txt",
   "sitemap.xml",
+  "crm/index.html",
 ];
 
 // Optioneel publiek, alleen als ze bestaan:
@@ -29,6 +30,7 @@ mkdirSync(dist, { recursive: true });
 
 let count = 0;
 for (const rel of files) {
+  mkdirSync(dirname(join(dist, rel)), { recursive: true });
   cpSync(join(root, rel), join(dist, rel));
   count++;
 }

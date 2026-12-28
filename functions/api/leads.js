@@ -20,10 +20,10 @@ const COSTS = ["all", ...content.funnel.stack.costs.map((x) => x.id)];
 const GOALS = ["all", ...content.funnel.stack.goals.map((x) => x.id)];
 const KEYS = ["id", "lang", "name", "email", "tier", "build", "stuck", "quiz", "stack", "consent", "trap", "elapsed"];
 
-const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;
+export const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;
 const EMAIL = /^[^\s@<>"'(),;:\\[\]]+@[^\s@<>"'(),;:\\[\]]+\.[^\s@<>"'(),;:\\[\].]{2,}$/;
 const LINK = /https?:\/\/|www\./gi;
-const CONTROL = /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/;
+export const CONTROL = /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/;
 
 const isObject = (v) => v !== null && typeof v === "object" && !Array.isArray(v);
 const hasOnly = (v, keys) => Object.keys(v).every((k) => keys.includes(k));
@@ -84,7 +84,7 @@ function allowedOrigin(request, env) {
   return [new URL(request.url).origin, ...extra].includes(origin) ? origin : null;
 }
 
-async function readBody(request) {
+export async function readBody(request) {
   if (Number(request.headers.get("Content-Length")) > MAX_BODY) return { code: "too_large" };
   const chunks = [];
   let size = 0;
@@ -115,7 +115,7 @@ export function ipGroup(ip) {
   return full.slice(0, 4).map((x) => parseInt(x, 16).toString(16)).join(":");
 }
 
-async function rateKey(request, env, hour) {
+export async function rateKey(request, env, hour) {
   const ip = ipGroup(request.headers.get("CF-Connecting-IP") || "onbekend");
   const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(env.LEAD_HASH_SALT),
     { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);

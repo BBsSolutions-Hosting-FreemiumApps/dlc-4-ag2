@@ -1,0 +1,51 @@
+/* Mini-CRM. Zelfde vijf thema's als de site; de keuze komt uit dlc-theme. */
+:root{--bg:#ECE8E0;--fg:#1A1917;--muted:#5C5A55;--accent:#A63D0E;--line:#8A867D;color-scheme:light;
+ --display:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+html[data-theme="ereader"]{--bg:#98968E;--fg:#100F0E;--muted:#1B1916;--accent:#2E150B;--line:#3D3B37}
+html[data-theme="warm"]{--bg:#2C2521;--fg:#EFE6D7;--muted:#B4A793;--accent:#E2774D;--line:#8C806F;color-scheme:dark}
+html[data-theme="dark"]{--bg:#121212;--fg:#F4F2EE;--muted:#9A9A9A;--accent:#E8622E;--line:#777;color-scheme:dark}
+html[data-theme="ai"]{--bg:#04070A;--fg:#C9FFF2;--muted:#7FA8A0;--accent:#00FFD0;--line:#4B8176;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:400 1rem/1.55 var(--sans);overflow-wrap:anywhere}
+#crm{max-width:1100px;margin:0 auto;padding:20px clamp(16px,4vw,40px) 64px}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.15;letter-spacing:-.02em}
+h1{font-size:clamp(1.8rem,5vw,2.6rem)}
+h2{font-size:1.45rem}
+h3{margin:24px 0 8px;font-size:1.2rem}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+[tabindex="-1"]:focus{outline:none}
+.crm-top{display:flex;flex-wrap:wrap;align-items:end;justify-content:flex-end;gap:12px;margin-bottom:24px}
+.crm-muted{color:var(--muted)}
+.crm-head{margin-bottom:24px}
+.crm-head p{margin-top:8px;max-width:64ch}
+label{display:grid;gap:4px;font-weight:600}
+input,select,textarea{width:100%;min-width:0;min-height:44px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);font:400 1rem/1.4 var(--sans)}
+textarea{min-height:96px;resize:vertical}
+::placeholder{color:var(--muted);opacity:1}
+button{min-height:44px;max-width:100%;padding:9px 18px;border:1px solid var(--fg);border-radius:10px;background:transparent;color:var(--fg);font:600 1rem/1.25 var(--sans);cursor:pointer}
+button:hover{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+button.crm-main{background:var(--fg);color:var(--bg)}
+:disabled{cursor:progress}
+.crm-login{display:grid;gap:16px;max-width:420px}
+.crm-login button{justify-self:start}
+.crm-filters{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:12px;margin-bottom:12px}
+.crm-list{display:grid;gap:12px;margin:12px 0;list-style:none}
+.crm-card{min-width:0;padding:16px;border:1px solid var(--line);border-radius:14px}
+.crm-row{display:grid;grid-template-columns:minmax(0,1fr) 190px auto;gap:12px;align-items:end}
+.crm-row>div{align-self:center}
+.crm-facts{display:grid;grid-template-columns:minmax(120px,220px) minmax(0,1fr);gap:8px 20px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.crm-facts dt{font-weight:600}
+.crm-facts dd,.crm-notes p{white-space:pre-line}
+.crm-notes{display:grid;gap:10px;margin-top:16px;list-style:none}
+.crm-notes li{padding-left:12px;border-left:3px solid var(--accent)}
+.crm-form{display:grid;gap:10px;margin-bottom:16px}
+.crm-form button{justify-self:start}
+.crm-error{color:var(--accent);font-weight:600}
+.crm-msg:not(:empty){margin-top:10px;font-weight:600}
+@media (max-width:767px){
+ .crm-row,.crm-facts,.crm-filters{grid-template-columns:minmax(0,1fr)}
+ .crm-facts{gap:2px}
+ .crm-facts dd{margin-bottom:10px}
+ .crm-row button{justify-self:start}
+}
