@@ -131,6 +131,17 @@ function redraw(lead,focus){
   const target=focus&&next.querySelector(focus);
   if(target) target.focus();
 }
+/* Opvolging na 3 en 7 dagen. Buiten status Nieuw slaat de verzending een geplande e-mail over. */
+function followups(lead){
+  const F=T.followup, list=lead.followups;
+  const line=mail=>{
+    const id=mail.status==="wacht"&&lead.status!=="nieuw"?"gepauzeerd":mail.status, known=byId(F.statuses,id);
+    return fill(F.day,mail.day)+": "+(known?fill(known.label,date(mail.at)):id);
+  };
+  return el("div",{className:"crm-followup"},el("p",{},F.title),
+    list&&list.length?el("ul",{},list.map(mail=>el("li",{},line(mail))))
+    :el("p",{className:"crm-muted"},list?F.none:F.unavailable));
+}
 function card(lead){
   const open=state.open.has(lead.id), known=byId(T.statuses,lead.status);
   return el("li",{className:"crm-card",id:"lead-"+lead.id},
@@ -142,6 +153,7 @@ function card(lead){
         T.statuses.map(s=>el("option",{value:s.id,selected:s.id===lead.status},s.label)))),
       el("button",{type:"button","data-toggle":"","aria-expanded":String(open),"aria-label":(open?T.close:T.open)+": "+lead.name,
         onclick:()=>toggle(lead)},open?T.close:T.open)),
+    followups(lead),
     el("p",{className:"crm-msg",role:"status"},state.messages[lead.id]||""),
     open?[facts(lead),notes(lead)]:"");
 }

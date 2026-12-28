@@ -2761,6 +2761,34 @@
     "noteSave": "Enregistrer la note",
     "statusSaved": "Statut enregistré.",
     "noteSaved": "Note enregistrée.",
+    "followup": {
+      "title": "Suivi",
+      "none": "Non demandé",
+      "unavailable": "Pas encore configuré",
+      "day": "Jour {n}",
+      "statuses": [
+        {
+          "id": "wacht",
+          "label": "prévu pour le {n}"
+        },
+        {
+          "id": "gepauzeerd",
+          "label": "prévu pour le {n}, sera ignoré tant que le statut n'est pas Nouveau"
+        },
+        {
+          "id": "verzonden",
+          "label": "envoyé le {n}"
+        },
+        {
+          "id": "vervallen",
+          "label": "ignoré, était prévu pour le {n}"
+        },
+        {
+          "id": "mislukt",
+          "label": "échec, était prévu pour le {n}"
+        }
+      ]
+    },
     "statuses": [
       {
         "id": "nieuw",

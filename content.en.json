@@ -2761,6 +2761,34 @@
     "noteSave": "Save note",
     "statusSaved": "Status saved.",
     "noteSaved": "Note saved.",
+    "followup": {
+      "title": "Follow-up",
+      "none": "Not requested",
+      "unavailable": "Not set up yet",
+      "day": "Day {n}",
+      "statuses": [
+        {
+          "id": "wacht",
+          "label": "scheduled for {n}"
+        },
+        {
+          "id": "gepauzeerd",
+          "label": "scheduled for {n}, will be skipped unless the status is New"
+        },
+        {
+          "id": "verzonden",
+          "label": "sent on {n}"
+        },
+        {
+          "id": "vervallen",
+          "label": "skipped, was scheduled for {n}"
+        },
+        {
+          "id": "mislukt",
+          "label": "failed, was scheduled for {n}"
+        }
+      ]
+    },
     "statuses": [
       {
         "id": "nieuw",

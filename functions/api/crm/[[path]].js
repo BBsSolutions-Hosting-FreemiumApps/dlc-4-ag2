@@ -2,7 +2,7 @@
 //   POST   session            inloggen met { password }
 //   GET    session            { active }: is er een geldige sessie?
 //   DELETE session            uitloggen
-//   GET    leads              lijst; ?q= zoeken, ?status= filter, ?after= volgende bladzijde
+//   GET    leads              lijst met opvolging; ?q= zoeken, ?status= filter, ?after= volgende bladzijde
 //   PATCH  leads/<id>         { status }
 //   GET    leads/<id>/notes   notities
 //   POST   leads/<id>/notes   { id, body }
@@ -83,6 +83,27 @@ async function login(request, env, body) {
   return reply(200, { ok: true }, cookie(token, SESSION_MS / 1000));
 }
 
+// Stand van de e-mails na 3 en 7 dagen, per lead-id. Null als migratie 0003
+// nog niet is gedraaid; de leadlijst moet dan gewoon blijven werken.
+async function followups(db, ids) {
+  let found;
+  try {
+    found = await rows(db.prepare("SELECT lead_id, kind, status, due_at, next_at, sent_at FROM email_queue "
+      + "WHERE kind IN ('opvolg3', 'opvolg7') AND lead_id IN (SELECT value FROM json_each(?)) ORDER BY kind").bind(JSON.stringify(ids)));
+  } catch (error) {
+    if (/no such table: email_queue/.test(error?.message)) return null;
+    throw error;
+  }
+  const byLead = Object.fromEntries(ids.map((id) => [id, []]));
+  for (const { lead_id, kind, status, due_at, next_at, sent_at } of found) {
+    // 'bezig' duurt hooguit een kwartier en telt hier als gepland. Bij 'wacht' is
+    // next_at de eerstvolgende poging. Van overslaan of mislukken is geen tijdstip bekend.
+    const at = status === "verzonden" ? sent_at : status === "wacht" ? next_at : due_at;
+    byLead[lead_id].push({ day: Number(kind.slice(-1)), status: status === "bezig" ? "wacht" : status, at });
+  }
+  return byLead;
+}
+
 async function listLeads(db, search) {
   const q = (search.get("q") || "").trim();
   const status = search.get("status") || "";
@@ -98,10 +119,11 @@ async function listLeads(db, search) {
     + "ORDER BY l.created_at DESC, l.id DESC LIMIT ?5").bind(status, q, created, id, PAGE + 1));
   const page = found.slice(0, PAGE);
   const last = page[page.length - 1];
+  const mails = await followups(db, page.map((lead) => lead.id));
   return reply(200, {
     ok: true,
     leads: page.map(({ quiz_answers, stack_choice, privacy_version, ...lead }) => ({
-      ...lead, quiz: JSON.parse(quiz_answers), stack: JSON.parse(stack_choice),
+      ...lead, quiz: JSON.parse(quiz_answers), stack: JSON.parse(stack_choice), followups: mails && mails[lead.id],
     })),
     next: found.length > PAGE ? `${last.created_at}|${last.id}` : "",
   });

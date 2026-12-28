@@ -100,6 +100,21 @@ assert.deepEqual(await find("P12@EXAMPLE"), [lead(12)]);
 assert.deepEqual(await find("' OR 1=1 --"), []);
 for (const q of ["status=weg", `q=${"x".repeat(101)}`, "after=x|y"]) assert.equal((await call("GET", `leads?${q}`, { cookie })).status, 422, q);
 
+// Opvolging: zonder migratie 0003 onbekend, daarna per lead de stand en het tijdstip.
+assert.equal(first.leads[0].followups, null);
+sql.exec(readFileSync("leads/migrations/0003_email.sql", "utf8"));
+const mail = sql.prepare("INSERT INTO email_queue (key, lead_id, kind, status, created_at, due_at, next_at, sent_at, last_error) VALUES (?, ?, ?, ?, 1, 100, 200, ?, ?)");
+const states = [[60, "opvolg7", "wacht"], [60, "opvolg3", "verzonden", 300], [59, "opvolg3", "vervallen", null, "afgemeld"], [59, "opvolg7", "mislukt", null, "422_validation_error"], [58, "opvolg3", "bezig"], [57, "bevestiging", "verzonden", 300], [57, "melding", "wacht"]];
+for (const [n, kind, status, sentAt = null, error = null] of states) mail.run(`${kind}/${lead(n)}`, lead(n), kind, status, sentAt, error);
+const followed = (await call("GET", "leads", { cookie })).leads;
+assert.deepEqual(followed.slice(0, 4).map((l) => l.followups), [
+  [{ day: 3, status: "verzonden", at: 300 }, { day: 7, status: "wacht", at: 200 }],
+  [{ day: 3, status: "vervallen", at: 100 }, { day: 7, status: "mislukt", at: 100 }],
+  [{ day: 3, status: "wacht", at: 100 }],
+  [],
+]);
+assert.deepEqual(nl.followup.statuses.map((s) => s.id), ["wacht", "gepauzeerd", "verzonden", "vervallen", "mislukt"]);
+
 // Status.
 for (const { id: status } of nl.statuses) {
   assert.equal((await call("PATCH", `leads/${lead(3)}`, { cookie, body: { status } })).status, 200);
@@ -137,4 +152,4 @@ const broken = await call("GET", "leads", { cookie: old, e: { ...env, LEADS_DB: 
 console.error = original;
 assert.deepEqual([broken.status, broken.code], [500, "server"]);
 assert.ok(log.length && !log.join().includes("@"));
-console.log("crm ok: toegang, sessies, zoeken, status en notities; vijf talen compleet");
+console.log("crm ok: toegang, sessies, zoeken, opvolging, status en notities; vijf talen compleet");

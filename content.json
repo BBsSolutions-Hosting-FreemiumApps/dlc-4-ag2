@@ -2762,6 +2762,34 @@
     "noteSave": "Notitie opslaan",
     "statusSaved": "Status opgeslagen.",
     "noteSaved": "Notitie opgeslagen.",
+    "followup": {
+      "title": "Opvolging",
+      "none": "Niet aangevraagd",
+      "unavailable": "Nog niet ingesteld",
+      "day": "Dag {n}",
+      "statuses": [
+        {
+          "id": "wacht",
+          "label": "gepland voor {n}"
+        },
+        {
+          "id": "gepauzeerd",
+          "label": "gepland voor {n}, wordt overgeslagen zolang de status niet Nieuw is"
+        },
+        {
+          "id": "verzonden",
+          "label": "verzonden op {n}"
+        },
+        {
+          "id": "vervallen",
+          "label": "overgeslagen, stond gepland voor {n}"
+        },
+        {
+          "id": "mislukt",
+          "label": "mislukt, stond gepland voor {n}"
+        }
+      ]
+    },
     "statuses": [
       {
         "id": "nieuw",
