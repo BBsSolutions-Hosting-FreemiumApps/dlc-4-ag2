@@ -102,7 +102,7 @@ for (const q of ["status=weg", `q=${"x".repeat(101)}`, "after=x|y"]) assert.equa
 
 // Opvolging: zonder migratie 0003 onbekend, daarna per lead de stand en het tijdstip.
 assert.equal(first.leads[0].followups, null);
-sql.exec(readFileSync("leads/migrations/0003_email.sql", "utf8"));
+for (const f of ["0003_email", "0006_agenda"]) sql.exec(readFileSync(`leads/migrations/${f}.sql`, "utf8"));
 const mail = sql.prepare("INSERT INTO email_queue (key, lead_id, kind, status, created_at, due_at, next_at, sent_at, last_error) VALUES (?, ?, ?, ?, 1, 100, 200, ?, ?)");
 const states = [[60, "opvolg7", "wacht"], [60, "opvolg3", "verzonden", 300], [59, "opvolg3", "vervallen", null, "afgemeld"], [59, "opvolg7", "mislukt", null, "422_validation_error"], [58, "opvolg3", "bezig"], [57, "bevestiging", "verzonden", 300], [57, "melding", "wacht"]];
 for (const [n, kind, status, sentAt = null, error = null] of states) mail.run(`${kind}/${lead(n)}`, lead(n), kind, status, sentAt, error);

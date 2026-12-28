@@ -15,15 +15,12 @@
   <h1 id="itHeadline">Kies een moment voor je gratis intake.</h1>
   <p class="it-intro" id="itIntro"></p>
   <div class="it-grid">
-    <section class="it-cal" aria-labelledby="itCalTitle">
-      <h2 id="itCalTitle" class="it-h2">Kalender</h2>
-      <div class="it-frame"><iframe id="itFrame" title="DataLab·COACH-kalender" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
-      <p class="it-small"><a id="itCalLink" target="_blank" rel="noopener">Open de kalender in een nieuw tabblad</a></p>
-    </section>
     <section class="it-form-wrap" aria-label="Intake aanvragen">
       <form id="itForm" class="it-form" novalidate>
-        <label>Je naam<input name="name" autocomplete="name" maxlength="100" required></label>
-        <label>Je e-mailadres<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+        <div class="it-row">
+          <label>Je naam<input name="name" autocomplete="name" maxlength="100" required></label>
+          <label>Je e-mailadres<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+        </div>
         <div class="it-row">
           <label><span id="itDateL">Datum</span><select name="date" required></select></label>
           <label><span id="itTimeL">Tijdslot</span><select name="time" required></select></label>

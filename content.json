@@ -1,7 +1,6 @@
 {
   "intake": {
     "path": "/intake/",
-    "calendarEmbedUrl": "https://calendar.google.com/calendar/embed?src=c_6aa86a79d7783fa9ed8b287c470b88b8f8a7a183e55f17bb44cbf7c903e55cfa%40group.calendar.google.com&ctz=Europe%2FAmsterdam&mode=WEEK&showTitle=0&showPrint=0&showCalendars=0",
     "timezone": "Europe/Amsterdam",
     "durationMinutes": 20,
     "bufferMinutes": 10,
@@ -15,16 +14,15 @@
     "daysAhead": 21,
     "eyebrow": "Gratis intake · 20 minuten",
     "headline": "Kies een moment voor je gratis intake.",
-    "intro": "Intakes zijn op werkdagen tussen 17:30 en 19:30: 20 minuten gesprek plus 10 minuten buffer. Bezette blokken zie je meteen. Kies een vrije dag en tijd, en ik bevestig binnen 1 werkdag per e-mail.",
-    "calendarTitle": "DataLab·COACH-kalender (Europe/Amsterdam)",
-    "calendarFallback": "Kalender niet zichtbaar? Open hem in een nieuw tabblad",
+    "intro": "Intakes zijn op werkdagen tussen 17:30 en 19:30: 20 minuten gesprek plus 10 minuten buffer. Bezette blokken zie je meteen. Kies een vrije dag en tijd; je krijgt de bevestiging direct per e-mail.",
     "date": "Datum",
     "time": "Tijdslot (20 min intake + 10 min buffer)",
     "slotLabel": "{start}–{end} intake (+10 min buffer)",
     "note": "Notitie (optioneel): wat wil je bouwen of waar loop je vast?",
+    "consent": "Ik geef toestemming om deze gegevens op te slaan en te gebruiken om mijn intake te plannen en te bevestigen. De afspraak komt in Google Agenda en Google stuurt mij de uitnodiging.",
     "submit": "Vraag intake aan",
     "sending": "Bezig met versturen…",
-    "done": "Gelukt. Je aanvraag staat erin; je krijgt binnen 1 werkdag een bevestiging met de link voor het gesprek.",
+    "done": "Gelukt, je intake staat vast. Je krijgt nu een bevestiging per e-mail; de link voor het gesprek staat erin of volgt apart. Niets ontvangen? Kijk in je spam of mail naar info@datalabcoach.nl.",
     "defaultBuild": "Gratis intake aangevraagd via /intake/",
     "back": "Terug naar de site"
   },  "siteSettings": {
@@ -2708,11 +2706,11 @@
     }
   },
   "privacy": {
-    "version": "2026-12-28.2",
+    "version": "2026-12-29.2",
     "label": "Privacy",
     "headline": "Privacy. Wat er met je gegevens gebeurt.",
     "intro": "Je leest hier welke gegevens het formulier opslaat, waarom, hoe lang en wat je rechten zijn.",
-    "updated": "Bijgewerkt op 28 december 2026",
+    "updated": "Bijgewerkt op 29 december 2026",
     "back": "Naar het formulier",
     "sections": [
       {
@@ -2721,15 +2719,15 @@
       },
       {
         "title": "Wat we opslaan",
-        "text": "Je naam, e-mailadres, gekozen start, de twee tekstvelden, je taal, het tijdstip en je toestemming. Heb je de keuzehulp of stack-kiezer gebruikt, dan ook je antwoorden, het advies en je filters. Boven de verzendknop zie je wat er extra meegaat. Vul geen wachtwoorden of andere gevoelige gegevens in. Na je aanvraag kunnen we een status en korte notities over ons contact toevoegen. Van automatische e-mails bewaren we het moment van verzending, een eventuele fout en je afmelding."
+        "text": "Je naam, e-mailadres, gekozen start, de twee tekstvelden, je taal, het tijdstip en je toestemming. Heb je de keuzehulp of stack-kiezer gebruikt, dan ook je antwoorden, het advies en je filters. Kies je een intakemoment, dan ook dat moment en de link voor het videogesprek. Boven de verzendknop zie je wat er extra meegaat. Vul geen wachtwoorden of andere gevoelige gegevens in. Na je aanvraag kunnen we een status en korte notities over ons contact toevoegen. Van automatische e-mails bewaren we het moment van verzending, een eventuele fout en je afmelding."
       },
       {
         "title": "Waarom we dat mogen",
-        "text": "We gebruiken je gegevens om op je aanvraag te reageren. Alleen als je dat aanvinkt, sturen we na 3 en 7 dagen ook een e-mail over je aanvraag en ons aanbod. Dat doen we met jouw toestemming. Afmelden kan in elke automatische e-mail. We verkopen je gegevens niet en sturen geen nieuwsbrief."
+        "text": "Je aanvraag verwerken we op basis van jouw toestemming. Die geef je met het vakje bij het formulier. We gebruiken je gegevens om op je aanvraag te reageren. Kies je een intakemoment, dan ook om die afspraak te plannen en te bevestigen. Alleen als je dat apart aanvinkt, sturen we na 3 en 7 dagen ook een e-mail over je aanvraag en ons aanbod. Afmelden kan in elke automatische e-mail. We verkopen je gegevens niet en sturen geen nieuwsbrief."
       },
       {
         "title": "Waar het staat",
-        "text": "De gegevens staan in een database bij Cloudflare, die de site en de opslag voor ons verzorgt. Cloudflare werkt wereldwijd, dus verwerking buiten de EU is mogelijk. Automatische e-mails gaan via Resend. Dat bedrijf verwerkt daarvoor je naam, e-mailadres, gekozen start en antwoorden in de keuzehulp. Ook dat kan buiten de EU gebeuren."
+        "text": "De gegevens staan in een database bij Cloudflare, die de site en de opslag voor ons verzorgt. Cloudflare werkt wereldwijd, dus verwerking buiten de EU is mogelijk. Automatische e-mails gaan via Resend. Dat bedrijf verwerkt daarvoor je naam, e-mailadres, gekozen start en antwoorden in de keuzehulp. Ook dat kan buiten de EU gebeuren. Kies je een intakemoment, dan zetten we de afspraak in Google Agenda en maken we een Google Meet-link. Google verwerkt daarvoor je naam, e-mailadres en het gekozen moment, en stuurt je de uitnodiging. Het gesprek zelf loopt via Google Meet. Cloudflare, Resend en Google zijn Amerikaanse bedrijven. Je gegevens kunnen daardoor in de Verenigde Staten worden verwerkt. Alle drie doen mee aan het EU-VS Data Privacy Framework. Voor bedrijven die daaraan meedoen heeft de Europese Commissie besloten dat de bescherming passend is (een adequaatheidsbesluit). In de overeenkomsten met Cloudflare en Resend staan ook de standaardcontractbepalingen van de Europese Commissie. Een kopie daarvan kun je bij ons opvragen."
       },
       {
         "title": "Bescherming tegen misbruik",
@@ -2737,7 +2735,7 @@
       },
       {
         "title": "Hoe lang we het bewaren",
-        "text": "We bewaren je aanvraag maximaal twaalf maanden. Word je klant, dan bewaren we je gegevens zolang dat voor de samenwerking en de wettelijke administratie nodig is."
+        "text": "We bewaren je aanvraag maximaal twaalf maanden. Word je klant, dan bewaren we je gegevens zolang dat voor de samenwerking en de wettelijke administratie nodig is. Een intake-afspraak in Google Agenda verwijderen we zelf, uiterlijk twaalf maanden na het gesprek."
       },
       {
         "title": "In je browser",
@@ -2853,6 +2851,12 @@
     "greeting": "Hoi{name},",
     "signature": "Groet, Benjamin Smit van BenBuilds Solutions",
     "intakeSlot": "Gekozen intakemoment: {slot} (Europe/Amsterdam)",
+    "meetLink": "Google Meet-link voor het gesprek",
+    "googleInvite": "Je krijgt ook een uitnodiging van Google Agenda. Daarin kun je met Ja of Nee laten weten of je komt.",
+    "agenda": {
+      "summary": "Intake Datalab Coach met Benjamin Smit",
+      "description": "Gratis intake van 20 minuten via Google Meet. Verzetten of afzeggen? Mail naar info@datalabcoach.nl."
+    },
     "bevestiging": {
       "subject": "Je aanvraag bij datalabcoach.nl is binnen",
       "lines": [
@@ -2882,6 +2886,17 @@
       "email": "E-mail",
       "choice": "Gekozen start",
       "advice": "Advies keuzehulp",
+      "link": "Open het CRM"
+    },
+    "agendafout": {
+      "subject": "Agenda-item niet gemaakt voor {name}",
+      "subjectNoMeet": "Agenda-item zonder Meet-link voor {name}",
+      "intro": "Het agenda-item in Google Agenda is niet automatisch gemaakt.",
+      "introNoMeet": "Het agenda-item staat in Google Agenda, maar zonder Meet-link.",
+      "todo": "De deelnemer kreeg de bevestiging met een .ics-bijlage, zonder Meet-link. Maak het agenda-item zelf aan en stuur de Meet-link na.",
+      "todoNoMeet": "De deelnemer kreeg de uitnodiging van Google, zonder Meet-link. Voeg in Google Agenda een Meet-link toe en stuur die na.",
+      "reason": "Foutcode",
+      "token": "De toegang tot Google is verlopen of ingetrokken. Maak een nieuw refresh token; de stappen staan in leads/README.md.",
       "link": "Open het CRM"
     },
     "unsubscribe": {

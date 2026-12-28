@@ -3,6 +3,7 @@
 // Alle teksten staan in content.json, sleutel `emails`. Instellingen: leads/README.md.
 import content from "../content.json";
 import { buildIcs, toBase64, ICS_FILENAME } from "./ics.js";
+import { agendaConfigured, createEvent, MEET } from "./agenda.js";
 
 const MINUTE = 60_000;
 const HOUR = 60 * MINUTE;
@@ -14,6 +15,9 @@ const EXPIRES = 2 * DAY; // te laat is niet meer versturen
 const MAX_CONFIRMATIONS = 3; // per adres per dag, tegen misbruik van het formulier
 const BATCH = 20;
 const FOLLOWUPS = { opvolg3: 3 * DAY, opvolg7: 7 * DAY };
+// Google Agenda: hoogstens drie pogingen. Daarna gaat de bevestiging toch de deur uit, met .ics.
+const AGENDA_RETRY = [10 * MINUTE, 30 * MINUTE];
+const ADMIN = ["melding", "agendafout"]; // gaan naar Ben, niet naar de lead
 
 const texts = content.emails;
 const site = content.siteSettings;
@@ -54,6 +58,9 @@ export async function enqueue(db, lead, followup, now = Date.now()) {
       ...Object.entries(FOLLOWUPS).map(([kind, delay]) => add(kind, delay)),
     );
   }
+  // Intake met moment: eerst de agenda-stap klaarzetten, zodat de bevestiging daarop wacht.
+  // Mislukt dit (migratie 0006 nog niet gedraaid), dan gaat de bevestiging gewoon met .ics.
+  if (lead.slot) await add("agenda", 0).run().catch(() => {});
   await db.batch(work);
 }
 
@@ -62,7 +69,7 @@ export async function unsubscribe(db, leadId, now = Date.now()) {
   const same = "(SELECT id FROM leads WHERE lower(email) = (SELECT lower(email) FROM leads WHERE id = ?))";
   await db.batch([
     db.prepare(`UPDATE leads SET unsubscribed_at = ? WHERE unsubscribed_at IS NULL AND id IN ${same}`).bind(new Date(now).toISOString(), leadId),
-    db.prepare(`UPDATE email_queue SET status = 'vervallen', last_error = 'afgemeld' WHERE status = 'wacht' AND kind <> 'melding' AND lead_id IN ${same}`).bind(leadId),
+    db.prepare(`UPDATE email_queue SET status = 'vervallen', last_error = 'afgemeld' WHERE status = 'wacht' AND kind NOT IN ('melding', 'agendafout') AND lead_id IN ${same}`).bind(leadId),
   ]);
 }
 
@@ -80,44 +87,77 @@ function notificationLines(lead) {
   const t = texts.melding;
   const lines = [`${t.name}: ${lead.name}`, `${t.email}: ${lead.email}`, `${t.choice}: ${tierName(lead.chosen_tier)}`];
   if (slotLabel(lead)) lines.push(fill(texts.intakeSlot, { slot: slotLabel(lead) }));
+  if (MEET.test(lead.meet_url || "")) lines.push({ label: texts.meetLink, url: lead.meet_url, show: true });
   if (lead.advised_tier) lines.push(`${t.advice}: ${tierName(lead.advised_tier)}`);
   const answers = JSON.parse(lead.quiz_answers) || {};
   for (const q of content.funnel.quiz.questions) {
     const option = q.options.find((o) => o.id === answers[q.id]);
     if (option) lines.push(`${q.question} ${option.label}`);
   }
-  return { lines, link: { label: t.link, url: CRM_URL } };
+  return [...lines, { label: t.link, url: CRM_URL }];
 }
 
-export async function buildMessage(env, kind, lead, origin) {
+// Melding aan Ben als het agenda-item niet of zonder Meet-link is gemaakt. `detail` is de foutcode.
+function agendaFailureLines(lead, detail) {
+  const t = texts.agendafout;
+  const noMeet = Boolean(lead.google_event_id);
+  return [
+    noMeet ? t.introNoMeet : t.intro,
+    `${texts.melding.name}: ${lead.name}`, `${texts.melding.email}: ${lead.email}`,
+    fill(texts.intakeSlot, { slot: slotLabel(lead) }),
+    noMeet ? t.todoNoMeet : t.todo,
+    ...(detail ? [`${t.reason}: ${detail}`] : []),
+    ...(detail === "invalid_grant" ? [t.token] : []),
+    { label: t.link, url: CRM_URL },
+  ];
+}
+
+/**
+ * Bouwt het bericht voor Resend. Een regel is tekst, of { label, url } voor een link.
+ * `detail` is alleen voor 'agendafout': de foutcode van de agenda-stap.
+ */
+export async function buildMessage(env, kind, lead, origin, detail = "") {
   const t = texts[kind];
   const from = env.RESEND_FROM_EMAIL || `${texts.fromName} <${site.email}>`;
+  const toLead = !ADMIN.includes(kind);
   // Een naam met leestekens kan een webadres zijn; die komt niet in een mail naar buiten.
   const name = /^[\p{L}\p{M}' -]{1,40}$/u.test(lead.name) ? ` ${lead.name}` : "";
-  const values = { name: kind === "melding" ? lead.name : name, choice: tierName(lead.chosen_tier), slot: slotLabel(lead) };
-  const subject = fill(t.subject, values);
-  const toLead = kind !== "melding";
-  const { lines, link } = toLead
-    ? { lines: [texts.greeting, ...t.lines, ...(kind === "bevestiging" && slotLabel(lead) ? [texts.intakeSlot] : []), texts.signature].map((line) => fill(line, values)), link: null }
-    : notificationLines(lead);
+  const values = { name: toLead ? name : lead.name, choice: tierName(lead.chosen_tier), slot: slotLabel(lead) };
+  const subject = fill(kind === "agendafout" && lead.google_event_id ? t.subjectNoMeet : t.subject, values);
+  // Intake met moment: staat het agenda-item in Google Agenda, dan stuurt Google de uitnodiging
+  // en gaat er geen .ics mee. Anders krijgt de deelnemer de .ics als bijlage.
+  const intake = kind === "bevestiging" && Boolean(slotLabel(lead));
+  const invited = intake && Boolean(lead.google_event_id);
+  const meet = invited && MEET.test(lead.meet_url || "") ? lead.meet_url : "";
+  const lines = kind === "melding" ? notificationLines(lead)
+    : kind === "agendafout" ? agendaFailureLines(lead, detail)
+    : [
+      texts.greeting, ...t.lines,
+      ...(intake ? [texts.intakeSlot] : []),
+      ...(meet ? [{ label: texts.meetLink, url: meet, show: true }] : []),
+      ...(invited ? [texts.googleInvite] : []),
+      texts.signature,
+    ].map((line) => (typeof line === "string" ? fill(line, values) : line));
   const stop = toLead ? `${origin}/api/unsubscribe?lead=${lead.id}&code=${await unsubscribeCode(env, lead.id)}` : "";
   const anchor = (url, label) => `<a href="${escapeHtml(url)}" style="color:#9a3412">${escapeHtml(label)}</a>`;
-  const text = [...lines, ...(link ? [`${link.label}: ${link.url}`] : []), ...(stop ? [`${texts.unsubscribe.link}: ${stop}`] : [])].join("\n\n");
+  const asText = (line) => (typeof line === "string" ? line : `${line.label}: ${line.url}`);
+  // Bij `show` staat het adres zelf in beeld, zodat het ook te kopiëren is.
+  const asHtml = (line) => (typeof line === "string" ? `<p>${escapeHtml(line)}</p>`
+    : line.show ? `<p>${escapeHtml(line.label)}: ${anchor(line.url, line.url)}</p>` : `<p>${anchor(line.url, line.label)}</p>`);
+  const text = [...lines.map(asText), ...(stop ? [`${texts.unsubscribe.link}: ${stop}`] : [])].join("\n\n");
   const html = `<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><title>${escapeHtml(subject)}</title></head>`
     + `<body style="margin:0;padding:24px;background:#ffffff;color:#1f1f1f;font:16px/1.5 Arial,sans-serif"><div style="max-width:560px">`
-    + lines.map((line) => `<p>${escapeHtml(line)}</p>`).join("")
-    + (link ? `<p>${anchor(link.url, link.label)}</p>` : "")
+    + lines.map(asHtml).join("")
     + (stop ? `<p style="font-size:14px">${anchor(stop, texts.unsubscribe.link)}</p>` : "")
     + "</div></body></html>";
-  // Agenda-uitnodiging alleen bij een bevestiging met intakemoment. Lukt het
-  // opbouwen niet, dan gaat de mail gewoon zonder bijlage.
+  // Lukt het opbouwen van de .ics niet, dan gaat de mail gewoon zonder bijlage.
   let attachments;
-  if (kind === "bevestiging" && slotLabel(lead)) {
+  if (intake && !invited) {
     try {
       const ics = buildIcs({
         uid: lead.id, slot: lead.intake_slot, name: name.trim(), email: lead.email,
         organizerName: texts.fromName, organizerEmail: site.email,
-        summary: "Intake Datalab Coach met Benjamin Smit",
+        summary: texts.agenda.summary, duration: content.intake.durationMinutes,
         description: `${fill(texts.intakeSlot, values)}\n${fill(texts.signature, values)}`,
       });
       attachments = [{ filename: ICS_FILENAME, content: toBase64(ics), content_type: "text/calendar" }];
@@ -162,12 +202,49 @@ async function post(env, key, message) {
 }
 
 function refusal(mail, lead, now) {
-  if (mail.kind !== "melding" && lead.unsubscribed_at) return ["vervallen", "afgemeld"];
+  if (!ADMIN.includes(mail.kind) && lead.unsubscribed_at) return ["vervallen", "afgemeld"];
   if (mail.kind in FOLLOWUPS && !lead.followup_consent_at) return ["vervallen", "geen_toestemming"];
   if (mail.kind in FOLLOWUPS && lead.status !== "nieuw") return ["vervallen", "al_opgevolgd"];
   if (now > mail.due_at + EXPIRES) return ["mislukt", "verlopen"];
   if (now > mail.first_attempt_at + RETRY_WINDOW) return ["mislukt", "te_lang_geprobeerd"];
   return null;
+}
+
+/**
+ * Stap 'agenda': maakt het agenda-item in Google Agenda en bewaart id en Meet-link bij de lead.
+ * Geeft { count, notice }: de teller voor het totaal en, bij opgeven, de sleutel van de melding aan Ben.
+ * Anders dan bij e-mail mag elke verwerking opgeven: de bevestiging wacht hierop.
+ */
+async function agendaStep(env, db, mail, lead, now) {
+  const finish = (status, error, id = null) => db.prepare("UPDATE email_queue SET status = ?, last_error = ?, sent_at = ?, provider_id = ? WHERE key = ?")
+    .bind(status, error, id ? Date.now() : null, id, mail.key);
+  // Niet ingesteld (bijvoorbeeld op een preview): overslaan, de bevestiging gaat met .ics.
+  if (!lead.intake_slot || !agendaConfigured(env)) {
+    await finish("vervallen", lead.intake_slot ? "niet_ingesteld" : "geen_slot").run();
+    return { count: "vervallen" };
+  }
+  const result = await createEvent(env, lead).catch(() => ({ error: "ongeldig", permanent: true }));
+  if (result.eventId) {
+    await db.prepare("UPDATE leads SET google_event_id = ?, meet_url = ? WHERE id = ?").bind(result.eventId, result.meetUrl || null, lead.id).run();
+  }
+  if (!result.error) {
+    await finish("verzonden", null, result.eventId).run();
+    return { count: "verzonden" };
+  }
+  console.error("agenda-item niet gemaakt:", result.error);
+  if (!result.permanent && mail.attempts <= AGENDA_RETRY.length) {
+    await db.prepare("UPDATE email_queue SET status = 'wacht', last_error = ?, next_at = ? WHERE key = ?")
+      .bind(result.error, now + AGENDA_RETRY[mail.attempts - 1], mail.key).run();
+    return { count: "opnieuw" };
+  }
+  // Opgeven: de bevestiging gaat nu door (met .ics als er geen agenda-item is) en Ben krijgt bericht.
+  const notice = `agendafout/${lead.id}`;
+  await db.batch([
+    finish(result.eventId ? "verzonden" : "mislukt", result.error, result.eventId),
+    db.prepare("INSERT INTO email_queue (key, lead_id, kind, created_at, due_at, next_at) VALUES (?1, ?2, 'agendafout', ?3, ?3, ?3) ON CONFLICT (key) DO NOTHING")
+      .bind(notice, lead.id, now),
+  ]);
+  return { count: result.eventId ? "verzonden" : "mislukt", notice };
 }
 
 /**
@@ -179,7 +256,10 @@ export async function sendDue(env, origin, { leadId = "", final = false } = {}) 
   const db = env.LEADS_DB;
   const total = { verzonden: 0, opnieuw: 0, vervallen: 0, mislukt: 0, instelling: 0 };
   const ready = "status IN ('wacht', 'bezig') AND next_at <= ?";
-  const due = await rows(db.prepare(`SELECT key FROM email_queue WHERE ${ready} AND (? = '' OR lead_id = ?) ORDER BY next_at, key LIMIT ?`)
+  // De bevestiging van een intake wacht tot de agenda-stap klaar is: dan pas is bekend of er een Meet-link is.
+  const free = "NOT (kind = 'bevestiging' AND EXISTS (SELECT 1 FROM email_queue a WHERE a.key = 'agenda/' || email_queue.lead_id AND a.status IN ('wacht', 'bezig')))";
+  // Agenda-stappen eerst, zodat de bevestiging in dezelfde verwerking kan volgen.
+  const due = await rows(db.prepare(`SELECT key FROM email_queue WHERE ${ready} AND (? = '' OR lead_id = ?) ORDER BY kind <> 'agenda', next_at, key LIMIT ?`)
     .bind(Date.now(), leadId, leadId, BATCH));
   if (!env.RESEND_API_KEY) return due.length ? { ...total, instelling: due.length } : total;
 
@@ -187,7 +267,7 @@ export async function sendDue(env, origin, { leadId = "", final = false } = {}) 
     const now = Date.now();
     // Reserveren in één stap: twee verwerkingen tegelijk pakken nooit dezelfde e-mail.
     const [mail] = await rows(db.prepare("UPDATE email_queue SET status = 'bezig', attempts = attempts + 1, "
-      + `first_attempt_at = coalesce(first_attempt_at, ?), next_at = ? WHERE key = ? AND ${ready} RETURNING *`).bind(now, now + LEASE, key, now));
+      + `first_attempt_at = coalesce(first_attempt_at, ?), next_at = ? WHERE key = ? AND ${ready} AND ${free} RETURNING *`).bind(now, now + LEASE, key, now));
     if (!mail) continue;
     const [lead] = await rows(db.prepare("SELECT * FROM leads WHERE id = ?").bind(mail.lead_id));
     if (!lead) continue;
@@ -200,7 +280,15 @@ export async function sendDue(env, origin, { leadId = "", final = false } = {}) 
       total[refused[0]]++;
       continue;
     }
-    const result = await post(env, key, await buildMessage(env, mail.kind, lead, origin));
+    if (mail.kind === "agenda") {
+      const step = await agendaStep(env, db, mail, lead, now);
+      total[step.count]++;
+      if (step.notice) due.push({ key: step.notice }); // melding aan Ben nog in deze verwerking
+      continue;
+    }
+    const [failed] = mail.kind === "agendafout"
+      ? await rows(db.prepare("SELECT last_error FROM email_queue WHERE key = ?").bind(`agenda/${lead.id}`)) : [];
+    const result = await post(env, key, await buildMessage(env, mail.kind, lead, origin, failed?.last_error || ""));
     if (!result.error) {
       await db.prepare("UPDATE email_queue SET status = 'verzonden', sent_at = ?, provider_id = ?, last_error = NULL WHERE key = ?")
         .bind(Date.now(), result.id, key).run();

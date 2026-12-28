@@ -9,10 +9,7 @@ a{color:var(--accent)}
 .it-eyebrow{font:500 .75rem/1.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 h1{font:400 clamp(1.6rem,4vw,2.6rem)/1.05 Georgia,"Palatino Linotype",serif;letter-spacing:-.02em;margin-top:8px;overflow-wrap:anywhere}
 .it-intro{margin-top:10px;color:var(--muted);max-width:62ch}
-.it-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);margin-top:clamp(16px,2.5vw,28px)}
-.it-h2{font:600 .8rem/1.3 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
-.it-frame{position:relative;width:100%;height:clamp(360px,60vh,560px);border:1px solid var(--line);background:#fff;overflow:hidden}
-.it-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.it-grid{max-width:680px;margin-top:clamp(16px,2.5vw,28px)}
 .it-small{margin-top:8px;font-size:.9rem}
 .it-form{display:grid;gap:12px}
 .it-form label{display:grid;gap:4px;font:600 .85rem/1.3 ui-monospace,Menlo,Consolas,monospace;min-width:0}
@@ -26,5 +23,4 @@ h1{font:400 clamp(1.6rem,4vw,2.6rem)/1.05 Georgia,"Palatino Linotype",serif;lett
 .it-btn:disabled{opacity:.6;cursor:progress}
 .it-status{min-height:1.4em;overflow-wrap:anywhere}.it-status.err{color:var(--accent);font-weight:600}
 .it-status.ok{padding:14px;border:2px solid var(--accent);border-radius:12px}
-@media (max-width:900px){.it-grid{grid-template-columns:1fr}.it-frame{height:420px}}
-@media (max-width:420px){.it-row{grid-template-columns:1fr}.it-frame{height:380px}}
+@media (max-width:420px){.it-row{grid-template-columns:1fr}}
