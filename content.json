@@ -2842,9 +2842,10 @@
     }
   },
   "emails": {
-    "fromName": "BENjamin Smit",
+    "fromName": "Benjamin Smit",
     "greeting": "Hoi{name},",
-    "signature": "Groet, BENjamin Smit van BenBuilds Solutions",
+    "signature": "Groet, Benjamin Smit van BenBuilds Solutions",
+    "intakeSlot": "Gekozen intakemoment: {slot} (Europe/Amsterdam)",
     "bevestiging": {
       "subject": "Je aanvraag bij datalabcoach.nl is binnen",
       "lines": [

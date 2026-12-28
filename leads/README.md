@@ -135,7 +135,7 @@ De opvolging stopt bij afmelden en zodra de status in het CRM niet meer
      anders.
    - `ADMIN_NOTIFY_EMAIL` is optioneel; standaard `siteSettings.email`.
    - `RESEND_FROM_EMAIL` is optioneel; standaard
-     `BENjamin Smit <info@datalabcoach.nl>`. Het domein moet hetzelfde
+     `Benjamin Smit <info@datalabcoach.nl>`. Het domein moet hetzelfde
      zijn als in stap 1.
 
 4. Zet de productiewaarde van `EMAIL_CRON_SECRET` ook in GitHub:

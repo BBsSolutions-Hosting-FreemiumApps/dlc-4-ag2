@@ -65,13 +65,20 @@ export async function unsubscribe(db, leadId, now = Date.now()) {
   ]);
 }
 
+// intake_slot is lokale tijd Europe/Amsterdam ("YYYY-MM-DDTHH:MM"); geen slot geeft "".
+const SLOT_FMT = new Intl.DateTimeFormat("nl-NL", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+export function slotLabel(lead) {
+  const m = /^(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})$/.exec(lead.intake_slot || "");
+  return m ? `${SLOT_FMT.format(new Date(`${m[1]}T12:00:00Z`))} om ${m[2]}` : "";
+}
+
 const tierName = (slug) => content.pricingTiers.find((t) => t.slug === slug)?.name
   || { intake: content.leadForm.tierIntake, onbekend: content.leadForm.tierUnknown }[slug] || slug;
 
 function notificationLines(lead) {
   const t = texts.melding;
   const lines = [`${t.name}: ${lead.name}`, `${t.email}: ${lead.email}`, `${t.choice}: ${tierName(lead.chosen_tier)}`];
-  if (lead.intake_slot) lines.push(`Gewenst intakemoment: ${lead.intake_slot.replace("T", " ")} (Europe/Amsterdam)`);
+  if (slotLabel(lead)) lines.push(fill(texts.intakeSlot, { slot: slotLabel(lead) }));
   if (lead.advised_tier) lines.push(`${t.advice}: ${tierName(lead.advised_tier)}`);
   const answers = JSON.parse(lead.quiz_answers) || {};
   for (const q of content.funnel.quiz.questions) {
@@ -86,11 +93,11 @@ export async function buildMessage(env, kind, lead, origin) {
   const from = env.RESEND_FROM_EMAIL || `${texts.fromName} <${site.email}>`;
   // Een naam met leestekens kan een webadres zijn; die komt niet in een mail naar buiten.
   const name = /^[\p{L}\p{M}' -]{1,40}$/u.test(lead.name) ? ` ${lead.name}` : "";
-  const values = { name: kind === "melding" ? lead.name : name, choice: tierName(lead.chosen_tier) };
+  const values = { name: kind === "melding" ? lead.name : name, choice: tierName(lead.chosen_tier), slot: slotLabel(lead) };
   const subject = fill(t.subject, values);
   const toLead = kind !== "melding";
   const { lines, link } = toLead
-    ? { lines: [texts.greeting, ...t.lines, texts.signature].map((line) => fill(line, values)), link: null }
+    ? { lines: [texts.greeting, ...t.lines, ...(kind === "bevestiging" && slotLabel(lead) ? [texts.intakeSlot] : []), texts.signature].map((line) => fill(line, values)), link: null }
     : notificationLines(lead);
   const stop = toLead ? `${origin}/api/unsubscribe?lead=${lead.id}&code=${await unsubscribeCode(env, lead.id)}` : "";
   const anchor = (url, label) => `<a href="${escapeHtml(url)}" style="color:#9a3412">${escapeHtml(label)}</a>`;
