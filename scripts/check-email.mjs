@@ -77,7 +77,8 @@ assert.equal(a.status, 201);
 assert.deepEqual(sent.map((m) => m.key).sort(), [`bevestiging/${a.id}`, `melding/${a.id}`]);
 const [confirm] = to("test@example.com");
 assert.equal(confirm.auth, "Bearer re_test");
-assert.equal(confirm.from, `BENjamin Smit <${nl.siteSettings.email}>`);
+assert.equal(confirm.from, `Benjamin Smit <${nl.siteSettings.email}>`);
+assert.ok(!/BENjamin|undefined|[Ii]ntakemoment/.test(confirm.text), "gewone aanvraag: geen slotregel");
 assert.ok(confirm.text.startsWith("Hoi Zoë Test,") && confirm.text.includes("Kickstart"));
 assert.ok(!/\{\w+\}|undefined/.test(JSON.stringify(sent.map(({ html, text, subject }) => [html, text, subject]))));
 const link = confirm.headers["List-Unsubscribe"].slice(1, -1);
@@ -89,6 +90,13 @@ assert.ok(!notice.headers);
 // Ook vanaf een pages.dev-adres wijst de melding naar het vaste CRM-adres.
 const { buildMessage } = await import("../leads/email.js");
 const previewNotice = await buildMessage(env, "melding", lead(a.id), "https://test.dlc-4-ag2-git.pages.dev");
+// Intake met slot: moment in bevestiging en melding; zonder slot geen regel.
+assert.ok(!/intakemoment/i.test(notice.text));
+for (const kind of ["bevestiging", "melding"]) {
+  const m = await buildMessage(env, kind, { ...lead(a.id), intake_slot: "2027-01-12T10:30" }, site);
+  assert.ok(m.text.includes("Gekozen intakemoment: dinsdag 12 januari 2027 om 10:30 (Europe/Amsterdam)"), kind);
+  assert.ok(m.html.includes("dinsdag 12 januari 2027 om 10:30") && !/undefined|\{\w+\}/.test(m.text + m.html), kind);
+}
 assert.ok(previewNotice.html.includes('href="https://datalabcoach.nl/crm/"') && !JSON.stringify(previewNotice).includes("pages.dev"));
 assert.equal(queue("opvolg3").length, 0);
 // Dubbel versturen geeft geen dubbele e-mail.

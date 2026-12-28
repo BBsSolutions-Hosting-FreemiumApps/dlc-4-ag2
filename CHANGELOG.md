@@ -1,6 +1,13 @@
 # CHANGELOG — datalabcoach.nl
 
-  ## 28 dec 2026 — Ronde 77: assets met versiecode
+  ## 28 dec 2026 — Ronde 79: mails, afsluiter en intakemoment
+- Afzender en afsluiter van de mails: "Benjamin Smit" (was "BENjamin").
+- Bevestiging en melding noemen bij een intake het gekozen moment,
+  bv. "dinsdag 12 januari 2027 om 10:30 (Europe/Amsterdam)". Zonder
+  slot komt er geen regel. Tekst in `content.json` > `emails.intakeSlot`.
+- Geen schemawijziging.
+
+## 28 dec 2026 — Ronde 77: assets met versiecode
 - Scripts en stijlbladen krijgen in `dist/` een versiecode, zodat een
   wijziging op datalabcoach.nl direct zichtbaar is.
 - Docs: datalabcoach.nl hangt nu aan `dlc-4-ag2-git`.
