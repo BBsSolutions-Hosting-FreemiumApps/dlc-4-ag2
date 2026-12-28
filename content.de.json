@@ -2657,6 +2657,7 @@
     "note": "Pflichtangaben sind dein Name, deine E-Mail-Adresse, was du bauen willst und deine Einwilligung.",
     "attach": "Das senden wir mit: {items}",
     "consent": "Ich willige ein, dass diese Daten gespeichert und verwendet werden, um auf meine Anfrage zu antworten.",
+    "followup": "Optional: Schreibt mir nach 3 und 7 Tagen eine E-Mail zu meiner Anfrage und zum Coaching-Angebot. Diese E-Mails sind auf Niederländisch. Abmelden geht in jeder E-Mail.",
     "privacyLink": "Datenschutzerklärung lesen",
     "sending": "Deine Anfrage wird gesendet.",
     "successTitle": "Deine Anfrage ist angekommen",
@@ -2678,7 +2679,7 @@
     }
   },
   "privacy": {
-    "version": "2026-12-28",
+    "version": "2026-12-28.2",
     "label": "Datenschutz",
     "headline": "Datenschutz. Was mit deinen Daten passiert.",
     "intro": "Hier liest du, welche Daten das Formular speichert, warum, wie lange und welche Rechte du hast.",
@@ -2691,15 +2692,15 @@
       },
       {
         "title": "Was wir speichern",
-        "text": "Deinen Namen, deine E-Mail-Adresse, den gewählten Start, die zwei Textfelder, deine Sprache, den Zeitpunkt und deine Einwilligung. Hast du die Wahlhilfe oder den Stack-Finder benutzt, dann auch deine Antworten, die Empfehlung und deine Filter. Über dem Sendeknopf siehst du, was zusätzlich mitgeht. Gib keine Passwörter oder andere sensible Daten ein. Nach deiner Anfrage können wir einen Status und kurze Notizen zu unserem Kontakt hinzufügen."
+        "text": "Deinen Namen, deine E-Mail-Adresse, den gewählten Start, die zwei Textfelder, deine Sprache, den Zeitpunkt und deine Einwilligung. Hast du die Wahlhilfe oder den Stack-Finder benutzt, dann auch deine Antworten, die Empfehlung und deine Filter. Über dem Sendeknopf siehst du, was zusätzlich mitgeht. Gib keine Passwörter oder andere sensible Daten ein. Nach deiner Anfrage können wir einen Status und kurze Notizen zu unserem Kontakt hinzufügen. Zu automatischen E-Mails speichern wir den Versandzeitpunkt, mögliche Fehler und deine Abmeldung."
       },
       {
         "title": "Warum wir das dürfen",
-        "text": "Wir verwenden deine Daten nur, um auf deine Anfrage zu antworten. Das tun wir mit deiner Einwilligung. Wir verkaufen sie nicht und verschicken keinen Newsletter."
+        "text": "Wir verwenden deine Daten, um auf deine Anfrage zu antworten. Nur wenn du das Kästchen ankreuzt, schreiben wir dir nach 3 und 7 Tagen auch eine E-Mail zu deiner Anfrage und unserem Angebot. Das tun wir mit deiner Einwilligung. Abmelden geht in jeder automatischen E-Mail. Wir verkaufen deine Daten nicht und verschicken keinen Newsletter."
       },
       {
         "title": "Wo die Daten liegen",
-        "text": "Die Daten liegen in einer Datenbank bei Cloudflare. Cloudflare betreibt die Website und den Speicher für uns und arbeitet weltweit. Eine Verarbeitung außerhalb der EU ist daher möglich."
+        "text": "Die Daten liegen in einer Datenbank bei Cloudflare. Cloudflare betreibt die Website und den Speicher für uns und arbeitet weltweit. Eine Verarbeitung außerhalb der EU ist daher möglich. Automatische E-Mails verschicken wir über Resend. Dieses Unternehmen verarbeitet dafür deinen Namen, deine E-Mail-Adresse, den gewählten Start und deine Antworten in der Wahlhilfe. Auch das kann außerhalb der EU geschehen."
       },
       {
         "title": "Schutz vor Missbrauch",

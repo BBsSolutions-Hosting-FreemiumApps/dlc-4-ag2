@@ -2658,6 +2658,7 @@
     "note": "Verplicht zijn je naam, e-mailadres, wat je wilt bouwen en je toestemming.",
     "attach": "Dit sturen we mee: {items}",
     "consent": "Ik geef toestemming om deze gegevens op te slaan en te gebruiken om op mijn aanvraag te reageren.",
+    "followup": "Optioneel: mail me na 3 en 7 dagen over mijn aanvraag en het coachingsaanbod. Afmelden kan in elke e-mail.",
     "privacyLink": "Lees de privacyverklaring",
     "sending": "Je aanvraag wordt verstuurd.",
     "successTitle": "Je aanvraag is binnen",
@@ -2679,7 +2680,7 @@
     }
   },
   "privacy": {
-    "version": "2026-12-28",
+    "version": "2026-12-28.2",
     "label": "Privacy",
     "headline": "Privacy. Wat er met je gegevens gebeurt.",
     "intro": "Je leest hier welke gegevens het formulier opslaat, waarom, hoe lang en wat je rechten zijn.",
@@ -2692,15 +2693,15 @@
       },
       {
         "title": "Wat we opslaan",
-        "text": "Je naam, e-mailadres, gekozen start, de twee tekstvelden, je taal, het tijdstip en je toestemming. Heb je de keuzehulp of stack-kiezer gebruikt, dan ook je antwoorden, het advies en je filters. Boven de verzendknop zie je wat er extra meegaat. Vul geen wachtwoorden of andere gevoelige gegevens in. Na je aanvraag kunnen we een status en korte notities over ons contact toevoegen."
+        "text": "Je naam, e-mailadres, gekozen start, de twee tekstvelden, je taal, het tijdstip en je toestemming. Heb je de keuzehulp of stack-kiezer gebruikt, dan ook je antwoorden, het advies en je filters. Boven de verzendknop zie je wat er extra meegaat. Vul geen wachtwoorden of andere gevoelige gegevens in. Na je aanvraag kunnen we een status en korte notities over ons contact toevoegen. Van automatische e-mails bewaren we het moment van verzending, een eventuele fout en je afmelding."
       },
       {
         "title": "Waarom we dat mogen",
-        "text": "We gebruiken je gegevens alleen om op je aanvraag te reageren. Dat doen we met jouw toestemming. We verkopen ze niet en sturen geen nieuwsbrief."
+        "text": "We gebruiken je gegevens om op je aanvraag te reageren. Alleen als je dat aanvinkt, sturen we na 3 en 7 dagen ook een e-mail over je aanvraag en ons aanbod. Dat doen we met jouw toestemming. Afmelden kan in elke automatische e-mail. We verkopen je gegevens niet en sturen geen nieuwsbrief."
       },
       {
         "title": "Waar het staat",
-        "text": "De gegevens staan in een database bij Cloudflare, die de site en de opslag voor ons verzorgt. Cloudflare werkt wereldwijd, dus verwerking buiten de EU is mogelijk."
+        "text": "De gegevens staan in een database bij Cloudflare, die de site en de opslag voor ons verzorgt. Cloudflare werkt wereldwijd, dus verwerking buiten de EU is mogelijk. Automatische e-mails gaan via Resend. Dat bedrijf verwerkt daarvoor je naam, e-mailadres, gekozen start en antwoorden in de keuzehulp. Ook dat kan buiten de EU gebeuren."
       },
       {
         "title": "Bescherming tegen misbruik",
@@ -2789,6 +2790,54 @@
       "note": "De notitie is niet opgeslagen. Je tekst staat er nog.",
       "noteEmpty": "Schrijf eerst een notitie.",
       "server": "Er ging iets mis. Probeer het opnieuw."
+    }
+  },
+  "emails": {
+    "fromName": "BENjamin Smit",
+    "greeting": "Hoi{name},",
+    "signature": "Groet, BENjamin Smit van BenBuilds Solutions",
+    "bevestiging": {
+      "subject": "Je aanvraag bij datalabcoach.nl is binnen",
+      "lines": [
+        "Bedankt voor je aanvraag. Je krijgt persoonlijk antwoord op dit e-mailadres.",
+        "Je koos: {choice}.",
+        "Wil je iets toevoegen? Beantwoord dan deze e-mail."
+      ]
+    },
+    "opvolg3": {
+      "subject": "Heb je nog een vraag over je aanvraag?",
+      "lines": [
+        "Een paar dagen geleden stuurde je een aanvraag via datalabcoach.nl. Je koos toen: {choice}.",
+        "Is er iets veranderd of loop je ergens op vast? Beantwoord deze e-mail en vertel kort waar je nu staat."
+      ]
+    },
+    "opvolg7": {
+      "subject": "Wil je verder met je aanvraag?",
+      "lines": [
+        "Dit is de laatste automatische e-mail over je aanvraag.",
+        "Wil je verder? Antwoord dan met een paar momenten die jou uitkomen voor een gratis intake van 20 minuten.",
+        "Heb je geen hulp meer nodig, dan hoef je niets te doen."
+      ]
+    },
+    "melding": {
+      "subject": "Nieuwe aanvraag van {name}",
+      "name": "Naam",
+      "email": "E-mail",
+      "choice": "Gekozen start",
+      "advice": "Advies keuzehulp",
+      "link": "Open het CRM"
+    },
+    "unsubscribe": {
+      "link": "Afmelden voor automatische e-mails",
+      "title": "Afmelden voor automatische e-mails?",
+      "text": "Je krijgt dan geen automatische e-mails meer over je aanvraag. We kunnen je aanvraag nog wel persoonlijk beantwoorden.",
+      "button": "Meld me af",
+      "doneTitle": "Je bent afgemeld",
+      "doneText": "Je krijgt geen automatische e-mails meer over je aanvraag.",
+      "invalidTitle": "Deze afmeldlink werkt niet",
+      "invalidText": "Open de link opnieuw vanuit de e-mail, of mail naar info@datalabcoach.nl.",
+      "errorTitle": "Afmelden lukt nu niet",
+      "errorText": "Probeer het later opnieuw, of mail naar info@datalabcoach.nl."
     }
   }
 }

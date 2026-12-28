@@ -56,8 +56,9 @@ zelf is altijd toegestaan.
 
 ## Leads bekijken en bijwerken
 
-Er gaat **geen melding** uit bij een nieuwe lead. Kijk dus elke werkdag
-in het mini-CRM op `/crm/`. Het kan ook in het dashboard (D1 >
+Bij een nieuwe lead krijg je een melding per e-mail, als dat hieronder is
+ingesteld. Kijk daarnaast elke werkdag in het mini-CRM op `/crm/`; een
+e-mail kan in de spam komen of mislukken. Het kan ook in het dashboard (D1 >
 `dlc-leads` > Console) of zo:
 
 ```
@@ -99,8 +100,73 @@ Wachtwoord kwijt of gelekt? Herhaal stap 2 tot en met 4. Alle open
 sessies stoppen dan meteen. Na 10 mislukte pogingen is inloggen vanaf dat
 IP-adres tot het volgende hele uur geblokkeerd.
 
+## E-mailopvolging instellen
+
+| E-mail | Naar | Wanneer |
+|---|---|---|
+| Bevestiging | lead | direct |
+| Melding | `ADMIN_NOTIFY_EMAIL` | direct |
+| Opvolging 1 en 2 | lead | na 3 en 7 dagen, alleen met het losse vakje |
+
+De opvolging stopt bij afmelden en zodra de status in het CRM niet meer
+`nieuw` is. Zonder deze stappen blijft het formulier gewoon werken.
+
+1. Voeg in Resend het domein van de afzender toe en zet de DNS-regels die
+   Resend toont. Zonder geverifieerd domein weigert Resend e-mail aan
+   anderen. Maak daarna een API-sleutel met alleen verzendrechten.
+
+2. Voer migratie 0003 uit, eerst op preview.
+
+   ```
+   npx wrangler d1 migrations apply dlc-leads-preview --remote -c leads/wrangler.toml
+   npx wrangler d1 migrations apply dlc-leads --remote -c leads/wrangler.toml
+   ```
+
+3. Zet de instellingen voor preview (`--env preview`) en productie.
+   Wrangler vraagt de waarde; zet die nooit in chat of in de repo.
+
+   ```
+   npx wrangler pages secret put RESEND_API_KEY --project-name dlc-4-ag2-git --env preview
+   npx wrangler pages secret put ADMIN_NOTIFY_EMAIL --project-name dlc-4-ag2-git --env preview
+   npx wrangler pages secret put EMAIL_CRON_SECRET --project-name dlc-4-ag2-git --env preview
+   ```
+
+   - `EMAIL_CRON_SECRET`: willekeurig, minimaal 32 tekens, per omgeving
+     anders.
+   - `ADMIN_NOTIFY_EMAIL` is optioneel; standaard `siteSettings.email`.
+   - `RESEND_FROM_EMAIL` is optioneel; standaard
+     `BENjamin Smit <info@datalabcoach.nl>`. Het domein moet hetzelfde
+     zijn als in stap 1.
+
+4. Zet de productiewaarde van `EMAIL_CRON_SECRET` ook in GitHub:
+   Settings > Secrets and variables > Actions. De taak
+   "E-mailopvolging" draait na de merge elk uur, alleen op productie.
+
+5. Start de deploy opnieuw en verstuur een testaanvraag op de preview.
+
+### Als iets misgaat
+
+- Een tijdelijke fout wordt later opnieuw geprobeerd, binnen een dag. Bij
+  een definitieve fout, of een probleem met sleutel of domein, faalt de
+  GitHub-taak. Zet meldingen voor mislukte Actions aan.
+- E-mails die meer dan 2 dagen te laat zijn, worden niet meer verstuurd.
+- GitHub schakelt de taak uit na 60 dagen zonder activiteit in deze
+  publieke repo. Zet hem dan weer aan onder Actions.
+- Eén adres krijgt maximaal 3 bevestigingen per dag.
+- Vervang je `LEAD_HASH_SALT`, dan werken oude afmeldlinks niet meer.
+
+Stand per e-mail bekijken:
+
+```
+npx wrangler d1 execute dlc-leads --remote -c leads/wrangler.toml --command "SELECT key, status, attempts, last_error FROM email_queue ORDER BY created_at DESC LIMIT 20"
+```
+
 ## AVG
 
+- Toestemming voor de opvolgmails staat in `followup_consent_at`. De ACM
+  vraagt dat je die tot 5 jaar na verzending kunt bewijzen, maar leads
+  worden na 365 dagen gewist. Kies hoe je dit bewijs bewaart.
+- Accepteer ook de verwerkersovereenkomst van Resend.
 - Bewaartermijn: 365 dagen, behalve bij status `klant`. Notities gaan
   mee met de lead. Haal je `klant` weg bij een lead die ouder is dan
   365 dagen, dan wordt die bij de volgende aanvraag gewist. Oude leads
@@ -132,6 +198,7 @@ Turnstile de volgende stap.
 ```
 node scripts/check-leads.mjs
 node scripts/check-crm.mjs
+node scripts/check-email.mjs
 node scripts/build-dist.mjs
 npx wrangler d1 migrations apply dlc-leads --local -c leads/wrangler.example.toml --persist-to .wrangler/state
 npx wrangler pages dev dist --d1 LEADS_DB=VUL-IN-PRODUCTIE-ID --binding LEAD_HASH_SALT=alleen-lokaal --persist-to .wrangler/state

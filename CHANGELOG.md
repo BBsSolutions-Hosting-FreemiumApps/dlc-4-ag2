@@ -1,5 +1,15 @@
 # CHANGELOG — datalabcoach.nl
 
+## 28 dec 2026 — Ronde 76: e-mailopvolging (stap 4)
+- Bevestiging naar de lead en melding naar Ben via Resend
+  (`leads/email.js`). Een storing blokkeert het opslaan niet.
+- Los vakje voor opvolging na 3 en 7 dagen, in vijf talen.
+- Migratie `0003_email.sql`, routes `/api/cron/emails` en
+  `/api/unsubscribe`, en een GitHub-taak die elk uur verwerkt.
+- E-mailteksten in content.json, sleutel `emails`.
+- Privacytekst noemt Resend en de opvolging (versie 2026-12-28.2).
+- Controle: `scripts/check-email.mjs`.
+
 ## 28 dec 2026 — Ronde 75: mini-CRM (stap 3)
 - Beveiligd beheerscherm op `/crm/` met leadlijst, zoeken, filter,
   status en notities. API in `functions/api/crm/[[path]].js`.
