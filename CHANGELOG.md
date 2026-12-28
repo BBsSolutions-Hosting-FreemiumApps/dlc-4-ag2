@@ -1,16 +1,6 @@
 # CHANGELOG — datalabcoach.nl
 
-## 28 dec 2026 — Ronde 78: intake plannen (/intake/)
-- Knop "Plan je gratis intake" op #contact gaat naar `/intake/`:
-  DataLab·COACH-kalender (embed, Europe/Amsterdam) plus formulier
-  met naam, e-mail, datum, tijdslot en optionele notitie.
-- Aanvraag via bestaande `POST /api/leads` (tier `intake`, nieuw
-  veld `slot`), komt in D1/CRM en in de Resend-melding.
-- Migratie `0004_intake.sql` (kolom `intake_slot`), CSP voor
-  `/intake/*` met alleen calendar.google.com als frame.
-- Instellingen in `content.json` > `intake`.
-
-## 28 dec 2026 — Ronde 77: assets met versiecode
+  ## 28 dec 2026 — Ronde 77: assets met versiecode
 - Scripts en stijlbladen krijgen in `dist/` een versiecode, zodat een
   wijziging op datalabcoach.nl direct zichtbaar is.
 - Docs: datalabcoach.nl hangt nu aan `dlc-4-ag2-git`.

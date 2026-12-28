@@ -84,8 +84,12 @@ const link = confirm.headers["List-Unsubscribe"].slice(1, -1);
 assert.ok(link.startsWith(`${site}/api/unsubscribe?lead=${a.id}&code=`) && confirm.text.includes(link));
 const [notice] = to("ben@example.com");
 assert.equal(notice.reply_to, "test@example.com");
-for (const part of ["Zoë Test", "test@example.com", "Kickstart", `${site}/crm/`, ...nl.funnel.quiz.questions.map((q) => q.options[0].label)]) assert.ok(notice.text.includes(part), part);
+for (const part of ["Zoë Test", "test@example.com", "Kickstart", "https://datalabcoach.nl/crm/", ...nl.funnel.quiz.questions.map((q) => q.options[0].label)]) assert.ok(notice.text.includes(part), part);
 assert.ok(!notice.headers);
+// Ook vanaf een pages.dev-adres wijst de melding naar het vaste CRM-adres.
+const { buildMessage } = await import("../leads/email.js");
+const previewNotice = await buildMessage(env, "melding", lead(a.id), "https://test.dlc-4-ag2-git.pages.dev");
+assert.ok(previewNotice.html.includes('href="https://datalabcoach.nl/crm/"') && !JSON.stringify(previewNotice).includes("pages.dev"));
 assert.equal(queue("opvolg3").length, 0);
 // Dubbel versturen geeft geen dubbele e-mail.
 await submit({ id: a.id });

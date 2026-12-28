@@ -2761,6 +2761,34 @@
     "noteSave": "Notiz speichern",
     "statusSaved": "Status gespeichert.",
     "noteSaved": "Notiz gespeichert.",
+    "followup": {
+      "title": "Nachfassen",
+      "none": "Nicht angefordert",
+      "unavailable": "Noch nicht eingerichtet",
+      "day": "Tag {n}",
+      "statuses": [
+        {
+          "id": "wacht",
+          "label": "geplant für {n}"
+        },
+        {
+          "id": "gepauzeerd",
+          "label": "geplant für {n}, wird übersprungen, solange der Status nicht Neu ist"
+        },
+        {
+          "id": "verzonden",
+          "label": "gesendet am {n}"
+        },
+        {
+          "id": "vervallen",
+          "label": "übersprungen, war geplant für {n}"
+        },
+        {
+          "id": "mislukt",
+          "label": "fehlgeschlagen, war geplant für {n}"
+        }
+      ]
+    },
     "statuses": [
       {
         "id": "nieuw",

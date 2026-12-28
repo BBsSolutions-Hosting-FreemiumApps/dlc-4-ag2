@@ -155,7 +155,13 @@ De opvolging stopt bij afmelden en zodra de status in het CRM niet meer
 - Eén adres krijgt maximaal 3 bevestigingen per dag.
 - Vervang je `LEAD_HASH_SALT`, dan werken oude afmeldlinks niet meer.
 
-Stand per e-mail bekijken:
+Het CRM toont per lead de opvolging na 3 en 7 dagen. Van overgeslagen en
+mislukte e-mails is alleen het geplande moment bekend. De CRM-link in de
+melding gaat altijd naar https://datalabcoach.nl/crm/, ook bij een
+testaanvraag op een preview. Die testlead staat alleen in het CRM van de
+preview.
+
+Stand van alle e-mails bekijken, met foutcode:
 
 ```
 npx wrangler d1 execute dlc-leads --remote -c leads/wrangler.toml --command "SELECT key, status, attempts, last_error FROM email_queue ORDER BY created_at DESC LIMIT 20"
