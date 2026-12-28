@@ -1,5 +1,26 @@
 {
-  "siteSettings": {
+  "intake": {
+    "path": "/intake/",
+    "calendarEmbedUrl": "https://calendar.google.com/calendar/embed?src=c_6aa86a79d7783fa9ed8b287c470b88b8f8a7a183e55f17bb44cbf7c903e55cfa%40group.calendar.google.com&ctz=Europe%2FAmsterdam&mode=WEEK&showTitle=0&showPrint=0&showCalendars=0",
+    "timezone": "Europe/Amsterdam",
+    "durationMinutes": 20,
+    "slotTimes": ["09:30", "10:30", "11:30", "13:30", "14:30", "15:30", "16:30"],
+    "weekdays": [1, 2, 3, 4, 5],
+    "daysAhead": 21,
+    "eyebrow": "Gratis intake · 20 minuten",
+    "headline": "Kies een moment voor je gratis intake.",
+    "intro": "Bekijk hieronder de DataLab·COACH-kalender. Bezette blokken zie je meteen. Kies een vrije dag en tijd, en ik bevestig binnen 1 werkdag per e-mail.",
+    "calendarTitle": "DataLab·COACH-kalender (Europe/Amsterdam)",
+    "calendarFallback": "Kalender niet zichtbaar? Open hem in een nieuw tabblad",
+    "date": "Datum",
+    "time": "Tijdslot",
+    "note": "Notitie (optioneel): wat wil je bouwen of waar loop je vast?",
+    "submit": "Vraag intake aan",
+    "sending": "Bezig met versturen…",
+    "done": "Gelukt. Je aanvraag staat erin; je krijgt binnen 1 werkdag een bevestiging met de link voor het gesprek.",
+    "defaultBuild": "Gratis intake aangevraagd via /intake/",
+    "back": "Terug naar de site"
+  },  "siteSettings": {
     "brandName": "datalab*coach",
     "domain": "datalabcoach.nl",
     "noindex": true,

@@ -19,7 +19,19 @@ const TIERS = [...content.pricingTiers].sort((a, b) => a.order - b.order).map((t
 const CHOICES = ["intake", ...TIERS, "onbekend"];
 const COSTS = ["all", ...content.funnel.stack.costs.map((x) => x.id)];
 const GOALS = ["all", ...content.funnel.stack.goals.map((x) => x.id)];
-const KEYS = ["id", "lang", "name", "email", "tier", "build", "stuck", "quiz", "stack", "consent", "followup", "trap", "elapsed"];
+const KEYS = ["id", "lang", "name", "email", "tier", "build", "stuck", "quiz", "stack", "consent", "followup", "trap", "elapsed", "slot"];
+// Gewenst intakemoment, lokale tijd Europe/Amsterdam, bv. "2027-01-12T10:30" (zie /intake/).
+const SLOT = /^(\d{4})-(\d{2})-(\d{2})T([01]\d|2[0-3]):([0-5]\d)$/;
+const SLOT_DAYS = 120;
+export function validSlot(v, now = Date.now()) {
+  const m = typeof v === "string" && SLOT.exec(v);
+  if (!m) return false;
+  const t = Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5]);
+  const d = new Date(t);
+  if (d.getUTCMonth() !== +m[2] - 1 || d.getUTCDate() !== +m[3]) return false;
+  // Ruime marge rond UTC+1/UTC+2: niet in het verleden, niet verder dan SLOT_DAYS.
+  return t > now - 2 * HOUR && t < now + SLOT_DAYS * 24 * HOUR;
+}
 
 export const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;
 const EMAIL = /^[^\s@<>"'(),;:\\[\]]+@[^\s@<>"'(),;:\\[\]]+\.[^\s@<>"'(),;:\\[\].]{2,}$/;
@@ -71,12 +83,14 @@ export function validate(body) {
   if (!CHOICES.includes(body.tier)) fields.tier = "invalid";
   if (body.consent !== true) fields.consent = "required";
   if (![true, false, undefined].includes(body.followup)) fields.followup = "invalid";
+  if (body.slot !== undefined && body.slot !== null && !validSlot(body.slot)) fields.slot = "invalid";
+  if (body.tier !== "intake" && body.slot) fields.slot = "invalid";
   if (!Number.isFinite(body.elapsed) || body.elapsed < 0) fields.elapsed = "invalid";
   if (body.quiz !== null && !validQuiz(body.quiz)) fields.quiz = "invalid";
   if (body.stack !== null && !(isObject(body.stack) && Object.keys(body.stack).length === 2
     && COSTS.includes(body.stack.cost) && GOALS.includes(body.stack.goal))) fields.stack = "invalid";
   if (Object.keys(fields).length) return { fields };
-  return { lead: { id: body.id, lang: body.lang, name, email, tier: body.tier, build, stuck, quiz: body.quiz, stack: body.stack } };
+  return { lead: { id: body.id, lang: body.lang, name, email, tier: body.tier, build, stuck, quiz: body.quiz, stack: body.stack, slot: body.slot || null } };
 }
 
 function allowedOrigin(request, env) {
@@ -137,12 +151,12 @@ async function store(request, env, lead) {
   if (rate.results[0].count > MAX_PER_HOUR) return false;
   // Zelfde id nogmaals (dubbelklik, nieuwe poging) geeft geen tweede lead.
   await db.prepare("INSERT INTO leads (id, created_at, lang, name, email, chosen_tier, advised_tier, "
-    + "build, stuck, quiz_answers, stack_choice, consent_at, privacy_version) "
-    + "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT (id) DO NOTHING")
+    + "build, stuck, quiz_answers, stack_choice, consent_at, privacy_version, intake_slot) "
+    + "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT (id) DO NOTHING")
     .bind(lead.id, new Date(now).toISOString(), lead.lang, lead.name, lead.email, lead.tier,
       lead.quiz ? advise(lead.quiz) : null, lead.build, lead.stuck || null,
       lead.quiz ? JSON.stringify(lead.quiz) : null, lead.stack ? JSON.stringify(lead.stack) : null,
-      new Date(now).toISOString(), content.privacy.version).run();
+      new Date(now).toISOString(), content.privacy.version, lead.slot).run();
   return true;
 }
 

@@ -1412,7 +1412,7 @@ var contact = '<section class="contact view" id="contact" data-view="contact" hi
 return '<li>'+esc(f.label)+' <span>'+esc(f.value)+'</span></li>';}).join('')
 + '</ul>'
 + (LEADS ? LEADS.render(C, lang, {esc:esc}) : '')
-+ '<a class="btn" href="'+esc(S.mailtoHref)+'">'+esc(H.contactSection.ctaLabel)
++ '<a class="btn" href="'+esc((C.intake&&C.intake.path)||S.mailtoHref)+'">'+esc(H.contactSection.ctaLabel)
 + ' <span aria-hidden="true">→</span></a></div>'
 + '</div></section>';
 document.getElementById('app').innerHTML = hero + werk + assistent + gloss + aanpak + tarief + contact + stack + toolViews + dienstViews + termViews + voorbeeldViews + stapViews + tariefViews

@@ -24,7 +24,7 @@ for (const l of ["en", "de", "fr", "es"]) assert.deepEqual(shape(read(`content.$
 assert.deepEqual(nl.statuses.map((s) => s.id), ["nieuw", "gesproken", "offerte", "klant"]);
 
 const sql = new DatabaseSync(":memory:");
-for (const f of ["0001_leads", "0002_crm"]) sql.exec(readFileSync(`leads/migrations/${f}.sql`, "utf8"));
+for (const f of ["0001_leads", "0002_crm", "0004_intake"]) sql.exec(readFileSync(`leads/migrations/${f}.sql`, "utf8"));
 const LEADS_DB = {
   prepare(q) {
     const make = (args) => ({ bind: (...a) => make(a), run: async () => ({ results: sql.prepare(q).all(...args) }) });

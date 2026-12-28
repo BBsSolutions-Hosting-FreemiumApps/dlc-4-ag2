@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Gratis intake plannen · DataLab·COACH</title>
+<meta name="description" content="Plan je gratis intake van 20 minuten met BENjamin Smit van BenBuilds Solutions.">
+<link rel="stylesheet" href="/assets/intake.css">
+</head>
+<body>
+<header class="it-top"><a class="it-mark" href="/">datalab<i>·</i>coach</a><a class="it-back" href="/#contact" id="itBack">Terug naar de site</a></header>
+<main class="it-main" id="intake">
+  <p class="it-eyebrow" id="itEyebrow">Gratis intake · 20 minuten</p>
+  <h1 id="itHeadline">Kies een moment voor je gratis intake.</h1>
+  <p class="it-intro" id="itIntro"></p>
+  <div class="it-grid">
+    <section class="it-cal" aria-labelledby="itCalTitle">
+      <h2 id="itCalTitle" class="it-h2">Kalender</h2>
+      <div class="it-frame"><iframe id="itFrame" title="DataLab·COACH-kalender" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+      <p class="it-small"><a id="itCalLink" target="_blank" rel="noopener">Open de kalender in een nieuw tabblad</a></p>
+    </section>
+    <section class="it-form-wrap" aria-label="Intake aanvragen">
+      <form id="itForm" class="it-form" novalidate>
+        <label>Je naam<input name="name" autocomplete="name" maxlength="100" required></label>
+        <label>Je e-mailadres<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+        <div class="it-row">
+          <label><span id="itDateL">Datum</span><select name="date" required></select></label>
+          <label><span id="itTimeL">Tijdslot</span><select name="time" required></select></label>
+        </div>
+        <label><span id="itNoteL">Notitie (optioneel)</span><textarea name="note" maxlength="2000" rows="3"></textarea></label>
+        <label class="it-check"><input type="checkbox" name="consent" required><span id="itConsent"></span></label>
+        <p class="it-small"><a href="/#privacy" id="itPrivacy">Lees de privacyverklaring</a></p>
+        <div class="it-trap" aria-hidden="true"><label>Laat leeg<input name="trap" tabindex="-1" autocomplete="off"></label></div>
+        <button class="it-btn" type="submit" id="itSubmit">Vraag intake aan</button>
+        <p id="itStatus" class="it-status" role="status" tabindex="-1"></p>
+      </form>
+    </section>
+  </div>
+</main>
+<script src="/assets/intake.js"></script>
+</body>
+</html>

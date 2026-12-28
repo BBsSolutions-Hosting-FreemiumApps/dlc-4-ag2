@@ -46,7 +46,7 @@ assert.notEqual(ipGroup("2001:db8:1:2::1"), ipGroup("2001:db8:1:3::1"));
 
 // D1 nagebootst op node:sqlite, met de echte migraties.
 const sql = new DatabaseSync(":memory:");
-for (const f of ["0001_leads", "0002_crm", "0003_email"]) sql.exec(readFileSync(`leads/migrations/${f}.sql`, "utf8"));
+for (const f of ["0001_leads", "0002_crm", "0003_email", "0004_intake"]) sql.exec(readFileSync(`leads/migrations/${f}.sql`, "utf8"));
 const LEADS_DB = {
   prepare(q) {
     const make = (args) => ({
@@ -78,6 +78,18 @@ async function send(body, { headers = {}, method = "POST", e = env, from = `198.
 }
 const count = () => sql.prepare("SELECT count(*) AS n FROM leads").get().n;
 
+// Intake met gewenst moment (/intake/): slot wordt opgeslagen; fout of verleden slot geweigerd.
+{
+  const d = new Date(Date.now() + 3 * 24 * 3_600_000).toISOString().slice(0, 10);
+  const ok = good({ tier: "intake", slot: `${d}T10:30` });
+  assert.equal((await send(ok)).status, 201);
+  assert.equal(sql.prepare("SELECT intake_slot FROM leads WHERE id = ?").get(ok.id).intake_slot, `${d}T10:30`);
+  for (const slot of ["2020-01-01T10:30", `${d}T25:00`, `${d} 10:30`, "2027-02-30T10:00", 5]) {
+    assert.equal((await send(good({ tier: "intake", slot }))).status, 422, String(slot));
+  }
+  assert.equal((await send(good({ tier: "kickstart", slot: `${d}T10:30` }))).status, 422);
+  sql.exec("DELETE FROM leads WHERE id = '" + ok.id + "'");
+}
 // Goede aanvraag, met keuzehulp en stackkeuze; dubbel versturen geeft één lead.
 const full = good({ quiz: combos[0], stack: { cost: "free", goal: "website" }, name: "  Zoë O'Neil '); DROP TABLE leads;-- " });
 assert.equal((await send(full)).status, 201);

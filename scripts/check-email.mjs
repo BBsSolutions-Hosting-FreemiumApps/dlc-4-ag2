@@ -38,7 +38,7 @@ globalThis.fetch = async (url, options) => {
 const good = () => ({ status: 200, body: { id: "re_1" } });
 const bad = (status, name) => () => ({ status, body: { name, message: "Fout bij test@example.com" } });
 
-function reset(migrations = ["0001_leads", "0002_crm", "0003_email"]) {
+function reset(migrations = ["0001_leads", "0002_crm", "0003_email", "0004_intake"]) {
   sql = new DatabaseSync(":memory:");
   for (const f of migrations) sql.exec(readFileSync(`leads/migrations/${f}.sql`, "utf8"));
   const LEADS_DB = {
@@ -133,7 +133,7 @@ assert.deepEqual([(await run()).status, queue("melding")[0].attempts], [502, 0])
 env.RESEND_API_KEY = "re_test";
 assert.equal((await run()).verzonden, 2);
 // Migratie 0003 nog niet gedraaid: de lead wordt toch opgeslagen.
-reset(["0001_leads", "0002_crm"]);
+reset(["0001_leads", "0002_crm", "0004_intake"]);
 const early = await submit({ followup: true });
 assert.deepEqual([early.status, Boolean(lead(early.id))], [201, true]);
 

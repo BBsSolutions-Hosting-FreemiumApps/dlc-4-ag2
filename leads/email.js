@@ -69,6 +69,7 @@ const tierName = (slug) => content.pricingTiers.find((t) => t.slug === slug)?.na
 function notificationLines(lead, origin) {
   const t = texts.melding;
   const lines = [`${t.name}: ${lead.name}`, `${t.email}: ${lead.email}`, `${t.choice}: ${tierName(lead.chosen_tier)}`];
+  if (lead.intake_slot) lines.push(`Gewenst intakemoment: ${lead.intake_slot.replace("T", " ")} (Europe/Amsterdam)`);
   if (lead.advised_tier) lines.push(`${t.advice}: ${tierName(lead.advised_tier)}`);
   const answers = JSON.parse(lead.quiz_answers) || {};
   for (const q of content.funnel.quiz.questions) {
