@@ -2679,7 +2679,7 @@
     }
   },
   "privacy": {
-    "version": "2026-12-29.1",
+    "version": "2026-12-29.2",
     "label": "Datenschutz",
     "headline": "Datenschutz. Was mit deinen Daten passiert.",
     "intro": "Hier liest du, welche Daten das Formular speichert, warum, wie lange und welche Rechte du hast.",
@@ -2696,11 +2696,11 @@
       },
       {
         "title": "Warum wir das dürfen",
-        "text": "Wir verwenden deine Daten, um auf deine Anfrage zu antworten. Nur wenn du das Kästchen ankreuzt, schreiben wir dir nach 3 und 7 Tagen auch eine E-Mail zu deiner Anfrage und unserem Angebot. Das tun wir mit deiner Einwilligung. Abmelden geht in jeder automatischen E-Mail. Wir verkaufen deine Daten nicht und verschicken keinen Newsletter."
+        "text": "Deine Anfrage verarbeiten wir auf Grundlage deiner Einwilligung. Die gibst du mit dem Kästchen am Formular. Wir verwenden deine Daten, um auf deine Anfrage zu antworten. Wählst du einen Termin für das Kennenlernen, dann auch, um diesen Termin zu planen und zu bestätigen. Nur wenn du das zusätzliche Kästchen ankreuzt, schreiben wir dir nach 3 und 7 Tagen auch eine E-Mail zu deiner Anfrage und unserem Angebot. Abmelden geht in jeder automatischen E-Mail. Wir verkaufen deine Daten nicht und verschicken keinen Newsletter."
       },
       {
         "title": "Wo die Daten liegen",
-        "text": "Die Daten liegen in einer Datenbank bei Cloudflare. Cloudflare betreibt die Website und den Speicher für uns und arbeitet weltweit. Eine Verarbeitung außerhalb der EU ist daher möglich. Automatische E-Mails verschicken wir über Resend. Dieses Unternehmen verarbeitet dafür deinen Namen, deine E-Mail-Adresse, den gewählten Start und deine Antworten in der Wahlhilfe. Auch das kann außerhalb der EU geschehen. Wählst du einen Termin für das Kennenlernen, tragen wir ihn in Google Kalender ein und erstellen einen Google-Meet-Link. Google verarbeitet dafür deinen Namen, deine E-Mail-Adresse und den gewählten Termin und schickt dir die Einladung. Das Gespräch selbst läuft über Google Meet. Auch bei Google ist eine Verarbeitung außerhalb der EU möglich."
+        "text": "Die Daten liegen in einer Datenbank bei Cloudflare. Cloudflare betreibt die Website und den Speicher für uns und arbeitet weltweit. Eine Verarbeitung außerhalb der EU ist daher möglich. Automatische E-Mails verschicken wir über Resend. Dieses Unternehmen verarbeitet dafür deinen Namen, deine E-Mail-Adresse, den gewählten Start und deine Antworten in der Wahlhilfe. Auch das kann außerhalb der EU geschehen. Wählst du einen Termin für das Kennenlernen, tragen wir ihn in Google Kalender ein und erstellen einen Google-Meet-Link. Google verarbeitet dafür deinen Namen, deine E-Mail-Adresse und den gewählten Termin und schickt dir die Einladung. Das Gespräch selbst läuft über Google Meet. Cloudflare, Resend und Google sind US-Unternehmen. Deine Daten können deshalb in den USA verarbeitet werden. Alle drei nehmen am EU-US Data Privacy Framework teil. Für teilnehmende Unternehmen hat die Europäische Kommission entschieden, dass der Schutz angemessen ist (Angemessenheitsbeschluss). Die Verträge mit Cloudflare und Resend enthalten außerdem die Standardvertragsklauseln der Europäischen Kommission. Eine Kopie kannst du bei uns anfordern."
       },
       {
         "title": "Schutz vor Missbrauch",
@@ -2708,7 +2708,7 @@
       },
       {
         "title": "Wie lange wir sie aufbewahren",
-        "text": "Wir bewahren deine Anfrage höchstens zwölf Monate auf. Wirst du Kunde, dann bewahren wir deine Daten so lange auf, wie es für die Zusammenarbeit und die gesetzliche Buchführung nötig ist."
+        "text": "Wir bewahren deine Anfrage höchstens zwölf Monate auf. Wirst du Kunde, dann bewahren wir deine Daten so lange auf, wie es für die Zusammenarbeit und die gesetzliche Buchführung nötig ist. Einen Kennenlern-Termin in Google Kalender löschen wir selbst, spätestens zwölf Monate nach dem Gespräch."
       },
       {
         "title": "In deinem Browser",

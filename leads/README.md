@@ -248,15 +248,29 @@ npx wrangler d1 execute dlc-leads --remote -c leads/wrangler.toml --command "SEL
 
 - Met Google Agenda aan gaan naam, e-mailadres en het gekozen moment
   van de deelnemer naar Google (agenda-item, uitnodiging en Meet). Dat
-  staat in de privacytekst sinds versie `2026-12-29.1`.
+  staat in de privacytekst sinds versie `2026-12-29.1`. `/intake/` laadt
+  zelf niets van Google: bezette momenten komen uit de eigen database.
 - Welke rol Google heeft, hangt af van het account. Met Google Workspace
   is Google verwerker: accepteer dan de Cloud Data Processing Addendum
   in de Admin-console (Account > Account settings > Legal and
   compliance). Voor een gewoon Gmail-account biedt Google geen
   verwerkersovereenkomst; Google is dan zelf verantwoordelijke.
-- Agenda-items worden niet automatisch gewist. De privacytekst noemt
-  maximaal twaalf maanden: verwijder oude intake-afspraken dus zelf uit
-  Google Agenda, en ook als je een lead wist.
+- Agenda-items worden niet automatisch gewist. De privacytekst belooft:
+  uiterlijk twaalf maanden na het gesprek weg. Doe daarom elke maand,
+  tegelijk met het opruimcommando hieronder, dit in Google Agenda: zoek
+  op `Intake Datalab Coach`, verwijder elke afspraak van meer dan twaalf
+  maanden geleden en leeg daarna de prullenbak van de agenda (anders
+  bewaart Google het item nog 30 dagen). Wis je een lead op verzoek,
+  verwijder dan ook meteen zijn afspraak.
+- Doorgifte: Cloudflare, Resend en Google zijn Amerikaanse bedrijven. De
+  privacytekst noemt als waarborg het EU-VS Data Privacy Framework
+  (adequaatheidsbesluit) en de standaardcontractbepalingen in de
+  overeenkomsten met Cloudflare en Resend. Controleer één keer per jaar
+  op dataprivacyframework.gov of alle drie nog op de lijst staan; valt
+  er één af of vervalt het besluit, pas dan de privacytekst aan.
+- Grondslag: toestemming via het vakje bij het formulier. `/intake/` heeft
+  een eigen tekst bij dat vakje (`intake.consent`) die Google Agenda en
+  de uitnodiging noemt.
 - Toestemming voor de opvolgmails staat in `followup_consent_at`. De ACM
   vraagt dat je die tot 5 jaar na verzending kunt bewijzen, maar leads
   worden na 365 dagen gewist. Kies hoe je dit bewijs bewaart.

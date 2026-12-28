@@ -1,5 +1,6 @@
-/* /intake/: kalender-embed + intake-aanvraag via POST /api/leads (tier "intake" + slot).
-   Alle teksten en de embed-URL komen uit content.json -> intake. Geen secrets hier. */
+/* /intake/: intake-aanvraag via POST /api/leads (tier "intake" + slot).
+   Bezette momenten komen van de eigen /api/intake/availability; er wordt niets van derden geladen.
+   Alle teksten komen uit content.json -> intake. Geen secrets hier. */
 (function(){
 'use strict';
 var $=function(id){return document.getElementById(id);};
@@ -78,10 +79,9 @@ function submit(e){
 }
 fetch('/content.json').then(function(r){return r.json();}).then(function(c){
   C=c; I=c.intake;
-  set('itEyebrow',I.eyebrow); set('itHeadline',I.headline); set('itIntro',I.intro); set('itCalTitle',I.calendarTitle);
-  set('itCalLink',I.calendarFallback); set('itDateL',I.date); set('itTimeL',I.time); set('itNoteL',I.note);
-  set('itSubmit',I.submit); set('itBack',I.back); set('itConsent',c.leadForm.consent); set('itPrivacy',c.leadForm.privacyLink);
-  $('itFrame').src=I.calendarEmbedUrl; $('itCalLink').href=I.calendarEmbedUrl;
+  set('itEyebrow',I.eyebrow); set('itHeadline',I.headline); set('itIntro',I.intro);
+  set('itDateL',I.date); set('itTimeL',I.time); set('itNoteL',I.note);
+  set('itSubmit',I.submit); set('itBack',I.back); set('itConsent',I.consent||c.leadForm.consent); set('itPrivacy',c.leadForm.privacyLink);
   load(); form.addEventListener('submit',submit);
 }).catch(function(){ say('Laden mislukt. Mail naar info@datalabcoach.nl.','err'); });
 })();

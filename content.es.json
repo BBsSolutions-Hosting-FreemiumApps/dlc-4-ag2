@@ -2679,7 +2679,7 @@
     }
   },
   "privacy": {
-    "version": "2026-12-29.1",
+    "version": "2026-12-29.2",
     "label": "Privacidad",
     "headline": "Privacidad. Qué pasa con tus datos.",
     "intro": "Aquí lees qué datos guarda el formulario, por qué, durante cuánto tiempo y cuáles son tus derechos.",
@@ -2696,11 +2696,11 @@
       },
       {
         "title": "Por qué podemos hacerlo",
-        "text": "Usamos tus datos para responder a tu solicitud. Solo si marcas la casilla, también te enviamos un correo a los 3 y a los 7 días sobre tu solicitud y nuestra oferta. Lo hacemos con tu consentimiento. Puedes darte de baja en cada correo automático. No vendemos tus datos ni enviamos boletines."
+        "text": "Tratamos tu solicitud sobre la base de tu consentimiento. Lo das con la casilla del formulario. Usamos tus datos para responder a tu solicitud. Si eliges un momento para la primera llamada, también para planificar y confirmar esa cita. Solo si marcas la casilla adicional, también te enviamos un correo a los 3 y a los 7 días sobre tu solicitud y nuestra oferta. Puedes darte de baja en cada correo automático. No vendemos tus datos ni enviamos boletines."
       },
       {
         "title": "Dónde están",
-        "text": "Los datos están en una base de datos de Cloudflare, que se ocupa del sitio y del almacenamiento por nosotros. Cloudflare trabaja en todo el mundo, así que es posible un tratamiento fuera de la UE. Los correos automáticos se envían a través de Resend. Para ello, esa empresa trata tu nombre, tu correo, el inicio elegido y tus respuestas en la guía de elección. Esto también puede ocurrir fuera de la UE. Si eliges un momento para la primera llamada, anotamos la cita en Google Calendar y creamos un enlace de Google Meet. Para ello, Google trata tu nombre, tu correo y el momento elegido, y te envía la invitación. La llamada se hace por Google Meet. También en Google es posible un tratamiento fuera de la UE."
+        "text": "Los datos están en una base de datos de Cloudflare, que se ocupa del sitio y del almacenamiento por nosotros. Cloudflare trabaja en todo el mundo, así que es posible un tratamiento fuera de la UE. Los correos automáticos se envían a través de Resend. Para ello, esa empresa trata tu nombre, tu correo, el inicio elegido y tus respuestas en la guía de elección. Esto también puede ocurrir fuera de la UE. Si eliges un momento para la primera llamada, anotamos la cita en Google Calendar y creamos un enlace de Google Meet. Para ello, Google trata tu nombre, tu correo y el momento elegido, y te envía la invitación. La llamada se hace por Google Meet. Cloudflare, Resend y Google son empresas estadounidenses. Por eso tus datos pueden tratarse en Estados Unidos. Las tres participan en el Marco de Privacidad de Datos UE-EE. UU. (Data Privacy Framework). Para las empresas que participan, la Comisión Europea ha decidido que la protección es adecuada (decisión de adecuación). Los contratos con Cloudflare y Resend incluyen además las cláusulas contractuales tipo de la Comisión Europea. Puedes pedirnos una copia."
       },
       {
         "title": "Protección contra abusos",
@@ -2708,7 +2708,7 @@
       },
       {
         "title": "Cuánto tiempo los guardamos",
-        "text": "Guardamos tu solicitud doce meses como máximo. Si te haces cliente, guardamos tus datos el tiempo necesario para la colaboración y la contabilidad que exige la ley."
+        "text": "Guardamos tu solicitud doce meses como máximo. Si te haces cliente, guardamos tus datos el tiempo necesario para la colaboración y la contabilidad que exige la ley. Una cita de primera llamada en Google Calendar la borramos nosotros mismos, como máximo doce meses después de la llamada."
       },
       {
         "title": "En tu navegador",

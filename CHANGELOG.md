@@ -24,6 +24,22 @@
   `privacy.version` is nu `2026-12-29.1`. `/intake/` belooft geen
   bevestiging "binnen 1 werkdag" meer, maar een directe bevestiging per
   e-mail (`intake.intro`, `intake.done`).
+- 29 dec, na de AVG-check (`privacy.version` nu `2026-12-29.2`):
+  - De ingesloten Google-kalender is van `/intake/` af (HTML, CSS, JS,
+    `frame-src` uit de CSP in `_headers`, drie sleutels uit
+    `content.json` > `intake`). De pagina laadt niets meer van Google;
+    bezette momenten komen al uit `/api/intake/availability`. Het
+    formulier staat nu in één kolom, naam en e-mailadres naast elkaar.
+  - Privacytekst, vijf talen: grondslag is toestemming via het vakje,
+    ook voor het plannen van de intake; doorgifte naar de Verenigde
+    Staten met als waarborg het EU-VS Data Privacy Framework
+    (Cloudflare, Resend, Google) en de standaardcontractbepalingen bij
+    Cloudflare en Resend; de intake-afspraak in Google Agenda wordt met
+    de hand verwijderd, uiterlijk twaalf maanden na het gesprek.
+  - `/intake/` heeft een eigen tekst bij het toestemmingsvakje
+    (`intake.consent`) die Google Agenda en de uitnodiging noemt.
+  - `leads/README.md`: maandelijkse opruimroutine voor Google Agenda en
+    jaarlijkse controle van de Data Privacy Framework-lijst.
 
 ## 28 dec 2026 — Ronde 82: agenda-uitnodiging (.ics) bij intake
 - Nieuw `leads/ics.js`: maakt een geldige VCALENDAR/VEVENT (RFC 5545)

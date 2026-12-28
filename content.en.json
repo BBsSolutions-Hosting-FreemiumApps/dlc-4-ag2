@@ -2679,7 +2679,7 @@
     }
   },
   "privacy": {
-    "version": "2026-12-29.1",
+    "version": "2026-12-29.2",
     "label": "Privacy",
     "headline": "Privacy. What happens to your details.",
     "intro": "Here you can read which details the form stores, why, for how long, and what your rights are.",
@@ -2696,11 +2696,11 @@
       },
       {
         "title": "Why we may do this",
-        "text": "We use your details to respond to your request. Only if you tick the box do we also email you after 3 and 7 days about your request and our offer. We do that with your consent. You can unsubscribe in every automatic email. We do not sell your details and do not send a newsletter."
+        "text": "We process your request on the basis of your consent. You give it with the checkbox on the form. We use your details to respond to your request. If you pick an intake time, we also use them to plan and confirm that appointment. Only if you tick the separate box do we also email you after 3 and 7 days about your request and our offer. You can unsubscribe in every automatic email. We do not sell your details and do not send a newsletter."
       },
       {
         "title": "Where it is kept",
-        "text": "The details are in a database at Cloudflare, which provides the site and storage for us. Cloudflare works worldwide, so processing outside the EU is possible. Automatic emails are sent through Resend. For this, that company processes your name, email address, chosen start and quiz answers. This can also happen outside the EU. If you pick an intake time, we put the appointment in Google Calendar and create a Google Meet link. For this, Google processes your name, email address and the chosen time, and sends you the invitation. The call itself runs on Google Meet. At Google, too, processing outside the EU is possible."
+        "text": "The details are in a database at Cloudflare, which provides the site and storage for us. Cloudflare works worldwide, so processing outside the EU is possible. Automatic emails are sent through Resend. For this, that company processes your name, email address, chosen start and quiz answers. This can also happen outside the EU. If you pick an intake time, we put the appointment in Google Calendar and create a Google Meet link. For this, Google processes your name, email address and the chosen time, and sends you the invitation. The call itself runs on Google Meet. Cloudflare, Resend and Google are US companies. Your details may therefore be processed in the United States. All three take part in the EU-US Data Privacy Framework. For companies that take part, the European Commission has decided that the protection is adequate (an adequacy decision). The agreements with Cloudflare and Resend also contain the European Commission's standard contractual clauses. You can ask us for a copy."
       },
       {
         "title": "Protection against abuse",
@@ -2708,7 +2708,7 @@
       },
       {
         "title": "How long we keep it",
-        "text": "We keep your request for up to twelve months. If you become a client, we keep your details for as long as needed for our work together and legally required records."
+        "text": "We keep your request for up to twelve months. If you become a client, we keep your details for as long as needed for our work together and legally required records. We delete an intake appointment from Google Calendar ourselves, no later than twelve months after the call."
       },
       {
         "title": "In your browser",
