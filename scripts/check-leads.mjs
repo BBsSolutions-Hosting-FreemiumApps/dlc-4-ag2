@@ -46,7 +46,7 @@ assert.notEqual(ipGroup("2001:db8:1:2::1"), ipGroup("2001:db8:1:3::1"));
 
 // D1 nagebootst op node:sqlite, met de echte migraties.
 const sql = new DatabaseSync(":memory:");
-for (const f of ["0001_leads", "0002_crm", "0003_email", "0004_intake"]) sql.exec(readFileSync(`leads/migrations/${f}.sql`, "utf8"));
+for (const f of ["0001_leads", "0002_crm", "0003_email", "0004_intake", "0005_intake_uniek"]) sql.exec(readFileSync(`leads/migrations/${f}.sql`, "utf8"));
 const LEADS_DB = {
   prepare(q) {
     const make = (args) => ({
@@ -78,18 +78,42 @@ async function send(body, { headers = {}, method = "POST", e = env, from = `198.
 }
 const count = () => sql.prepare("SELECT count(*) AS n FROM leads").get().n;
 
-// Intake met gewenst moment (/intake/): slot wordt opgeslagen; fout of verleden slot geweigerd.
+// Intake (/intake/): alleen 17:30-19:10 op werkdagen, één lead per moment, beschikbaarheid zonder PII.
 {
-  const d = new Date(Date.now() + 3 * 24 * 3_600_000).toISOString().slice(0, 10);
-  const ok = good({ tier: "intake", slot: `${d}T10:30` });
+  const { onRequest: availability } = await import("../functions/api/intake/availability.js");
+  const day = (n) => { const x = new Date(Date.now() + n * 24 * 3_600_000); while ([0, 6].includes(x.getUTCDay())) x.setUTCDate(x.getUTCDate() + 1); return x.toISOString().slice(0, 10); };
+  const d = day(3), sat = (() => { const x = new Date(d + "T12:00:00Z"); x.setUTCDate(x.getUTCDate() + ((6 - x.getUTCDay() + 7) % 7 || 7)); return x.toISOString().slice(0, 10); })();
+  const ok = good({ tier: "intake", slot: `${d}T17:30` });
   assert.equal((await send(ok)).status, 201);
-  assert.equal(sql.prepare("SELECT intake_slot FROM leads WHERE id = ?").get(ok.id).intake_slot, `${d}T10:30`);
-  for (const slot of ["2020-01-01T10:30", `${d}T25:00`, `${d} 10:30`, "2027-02-30T10:00", 5]) {
+  assert.equal((await send(ok)).status, 201, "zelfde id opnieuw is geen dubbele boeking");
+  assert.equal(sql.prepare("SELECT intake_slot FROM leads WHERE id = ?").get(ok.id).intake_slot, `${d}T17:30`);
+  // Dubbele boeking: ander id, zelfde moment.
+  const dup = await send(good({ tier: "intake", slot: `${d}T17:30` }));
+  assert.deepEqual([dup.status, dup.code, dup.fields], [409, "slot_taken", { slot: "taken" }]);
+  assert.equal(sql.prepare("SELECT count(*) AS n FROM leads WHERE intake_slot = ?").get(`${d}T17:30`).n, 1);
+  // Index vangt ook een gelijktijdige tweede insert.
+  assert.throws(() => sql.prepare("INSERT INTO leads (id, created_at, lang, name, email, chosen_tier, build, consent_at, privacy_version, intake_slot) VALUES ('x', '', 'nl', 'a', 'a@b.nl', 'intake', 'b', '', '1', ?)").run(`${d}T17:30`), /UNIQUE/);
+  // Alle vijf de slots in het venster zijn geldig.
+  for (const t of ["17:50", "18:10", "18:30", "18:50"]) assert.equal((await send(good({ tier: "intake", slot: `${d}T${t}` }))).status, 201, t);
+  // Buiten 17:30-19:10, niet op het raster, weekend, verleden of fout formaat: 422.
+  for (const slot of [`${d}T17:00`, `${d}T17:29`, `${d}T17:40`, `${d}T19:00`, `${d}T19:10`, `${d}T10:30`, `${sat}T17:30`,
+    "2020-01-06T17:30", `${d}T25:00`, `${d} 17:30`, "2027-02-30T17:30", 5]) {
     assert.equal((await send(good({ tier: "intake", slot }))).status, 422, String(slot));
   }
-  assert.equal((await send(good({ tier: "kickstart", slot: `${d}T10:30` }))).status, 422);
-  sql.exec("DELETE FROM leads WHERE id = '" + ok.id + "'");
+  assert.equal((await send(good({ tier: "kickstart", slot: `${d}T18:10` }))).status, 422);
+  // Gewone contactleads (NULL) botsen niet met elkaar.
+  assert.equal((await send(good())).status, 201);
+  assert.equal((await send(good())).status, 201);
+  // Beschikbaarheid: alleen momenten, geen namen of e-mail.
+  const res = await availability({ env, request: new Request(`${site}/api/intake/availability`) });
+  const body = await res.json();
+  assert.equal(res.status, 200);
+  assert.deepEqual(body.taken, ["17:30", "17:50", "18:10", "18:30", "18:50"].map((t) => `${d}T${t}`));
+  assert.ok(!/@|Test Persoon/.test(JSON.stringify(body)) && res.headers.get("Cache-Control") === "no-store");
+  assert.equal((await availability({ env, request: new Request(`${site}/api/intake/availability`, { method: "POST" }) })).status, 405);
+  sql.exec("DELETE FROM leads");
 }
+
 // Goede aanvraag, met keuzehulp en stackkeuze; dubbel versturen geeft één lead.
 const full = good({ quiz: combos[0], stack: { cost: "free", goal: "website" }, name: "  Zoë O'Neil '); DROP TABLE leads;-- " });
 assert.equal((await send(full)).status, 201);

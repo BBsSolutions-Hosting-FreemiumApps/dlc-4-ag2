@@ -1,6 +1,17 @@
 # CHANGELOG — datalabcoach.nl
 
-  ## 28 dec 2026 — Ronde 79: mails, afsluiter en intakemoment
+  ## 28 dec 2026 — Ronde 80: intake-beschikbaarheid
+- Intake alleen op werkdagen 17:30-19:10: slots 17:30, 17:50, 18:10,
+  18:30, 18:50 (20 min). In `content.json` > `intake` en server-side
+  gecontroleerd in `POST /api/leads` (lokale tijd Europe/Amsterdam).
+- Dubbele boeking geweigerd met 409 `slot_taken`; migratie
+  `0005_intake_uniek.sql` (unieke index, alleen waar `intake_slot`
+  gevuld is).
+- Nieuw `GET /api/intake/availability`: bezette momenten, zonder
+  persoonsgegevens. `/intake/` schakelt bezette slots uit, bij laden
+  en direct na een aanvraag.
+
+## 28 dec 2026 — Ronde 79: mails, afsluiter en intakemoment
 - Afzender en afsluiter van de mails: "Benjamin Smit" (was "BENjamin").
 - Bevestiging en melding noemen bij een intake het gekozen moment,
   bv. "dinsdag 12 januari 2027 om 10:30 (Europe/Amsterdam)". Zonder
