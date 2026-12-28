@@ -2,7 +2,8 @@
 // Allowlist, gelijk aan deploy-pages.mjs. Interne bestanden
 // (AGENTS.md, STATUS.md, CHANGELOG.md, stages/, _config/, scripts)
 // komen bewust NIET in dist/ terecht.
-import { cpSync, existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 
 const root = process.cwd();
@@ -47,6 +48,21 @@ for (const rel of optionalDirs) {
   }
 }
 
+// Versiecode achter elk script en stijlblad. Op datalabcoach.nl mag een browser
+// assets/ 4 uur bewaren; met een nieuw adres laadt een wijziging toch direct.
+let versioned = 0;
+for (const rel of ["index.html", "crm/index.html"]) {
+  const page = join(dist, rel);
+  const html = readFileSync(page, "utf8").replace(/((?:src|href)=")([^"?]*assets\/[^"?]+\.(?:js|css))"/g, (_, start, url) => {
+    const file = join(dist, url.startsWith("/") ? "" : dirname(rel), url);
+    const hash = createHash("sha256").update(readFileSync(file)).digest("hex").slice(0, 10);
+    versioned++;
+    return `${start}${url}?v=${hash}"`;
+  });
+  if (!html.includes("?v=")) throw new Error(`${rel}: geen assets met versiecode`);
+  writeFileSync(page, html);
+}
+
 // Alleen pagina/<slug>/index.html, niets anders uit pagina/
 const paginaDir = join(root, "pagina");
 if (existsSync(paginaDir)) {
@@ -71,4 +87,4 @@ writeFileSync(join(dist, "404.html"), `<!DOCTYPE html>
 `);
 count++;
 
-console.log(`dist/ gebouwd: ${count} bestanden`);
+console.log(`dist/ gebouwd: ${count} bestanden, ${versioned} assets met versiecode`);
