@@ -20,6 +20,7 @@ const files = [
   "robots.txt",
   "sitemap.xml",
   "crm/index.html",
+  "intake/index.html",
 ];
 
 // Optioneel publiek, alleen als ze bestaan:
@@ -51,7 +52,7 @@ for (const rel of optionalDirs) {
 // Versiecode achter elk script en stijlblad. Op datalabcoach.nl mag een browser
 // assets/ 4 uur bewaren; met een nieuw adres laadt een wijziging toch direct.
 let versioned = 0;
-for (const rel of ["index.html", "crm/index.html"]) {
+for (const rel of ["index.html", "crm/index.html", "intake/index.html"]) {
   const page = join(dist, rel);
   const html = readFileSync(page, "utf8").replace(/((?:src|href)=")([^"?]*assets\/[^"?]+\.(?:js|css))"/g, (_, start, url) => {
     const file = join(dist, url.startsWith("/") ? "" : dirname(rel), url);

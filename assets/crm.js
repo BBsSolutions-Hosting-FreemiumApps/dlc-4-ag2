@@ -162,6 +162,7 @@ function facts(lead){
   const rows=[[T.received,date(lead.created_at)],
     [T.email,el("a",{href:"mailto:"+encodeURIComponent(lead.email).replace("%40","@")},lead.email)],
     [T.chosen,tierName(lead.chosen_tier)],
+    lead.intake_slot&&['Intakemoment',lead.intake_slot.replace('T',' ')+' (Europe/Amsterdam)'],
     lead.advised_tier&&[T.advised,tierName(lead.advised_tier)],
     [T.build,lead.build],lead.stuck&&[T.stuck,lead.stuck],
     lead.quiz&&[T.quiz,quiz.questions.map(q=>{
