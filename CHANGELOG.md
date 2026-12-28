@@ -1,6 +1,18 @@
 # CHANGELOG — datalabcoach.nl
 
-  ## 28 dec 2026 — Ronde 80: intake-beschikbaarheid
+## 28 dec 2026 — Ronde 82: agenda-uitnodiging (.ics) bij intake
+- Nieuw `leads/ics.js`: maakt een geldige VCALENDAR/VEVENT (RFC 5545)
+  uit `intake_slot`, 20 minuten, TZID Europe/Amsterdam met VTIMEZONE,
+  naam en e-mail; regels gevouwen op 75 bytes. Geen Google Cloud nodig.
+- `leads/email.js`: alleen de bevestiging bij een intake met slot krijgt
+  `intake-datalabcoach.ics` (`text/calendar`) mee via Resend,
+  organisator/afzender Benjamin Smit. Gewone aanvragen en meldingen
+  zonder bijlage. Mislukt het opbouwen, dan gaat de mail zonder bijlage;
+  leadopslag en CRM-opvolging blijven ongemoeid.
+- `scripts/check-email.mjs`: test op BEGIN:VCALENDAR, DTSTART, DTEND,
+  SUMMARY, UID, vouwing, ongeldig slot en geen bijlage bij gewone leads.
+
+## 28 dec 2026 — Ronde 80: intake-beschikbaarheid
 - Intake alleen op werkdagen 17:30-19:30, blokken van 20 min intake
   + 10 min buffer: starttijden 17:30, 18:00, 18:30, 19:00. Centraal in
   `content.json` > `intake` en server-side gecontroleerd in
