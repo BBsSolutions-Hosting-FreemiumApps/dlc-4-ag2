@@ -1,6 +1,11 @@
 # CHANGELOG — datalabcoach.nl
 
-  ## 28 dec 2026 — Ronde 79: mails, afsluiter en intakemoment
+  ## 28 dec 2026 — Ronde 81: naam Benjamin Smit
+- Overal "BENjamin" → "Benjamin": `AGENTS.md`, `SPEC.md`, de vijf
+  content-bestanden, `index.html`, `intake/`, `llms.txt`, de
+  generators en de gegenereerde `pagina/`-routes. Alleen tekst.
+
+## 28 dec 2026 — Ronde 79: mails, afsluiter en intakemoment
 - Afzender en afsluiter van de mails: "Benjamin Smit" (was "BENjamin").
 - Bevestiging en melding noemen bij een intake het gekozen moment,
   bv. "dinsdag 12 januari 2027 om 10:30 (Europe/Amsterdam)". Zonder

@@ -70,7 +70,7 @@ naar `main` = automatische productie-deploy. Nooit direct naar
 - `content.json` is de enige inhoudsbron; `content.en.json` is de
   Engelse variant daarvan. Prijzen incl. btw: Kickstart €27,50,
   Boost €135–265, Op afstand €19,50, CMS·CRM €250–400.
-  Naam exact: BENjamin Smit van BenBuilds Solutions.
+  Naam exact: Benjamin Smit van BenBuilds Solutions.
 - Elke pagina één scherm, zo min mogelijk scrollen op
   tablet/desktop. Op mobiel (<768px) geen passend schalen:
   normaal scrollen op leesbare tekstgrootte. Tekstband vast
