@@ -2,6 +2,7 @@
 // Gebruikt door functions/api/leads.js, unsubscribe.js en cron/emails.js.
 // Alle teksten staan in content.json, sleutel `emails`. Instellingen: leads/README.md.
 import content from "../content.json";
+import { buildIcs, toBase64, ICS_FILENAME } from "./ics.js";
 
 const MINUTE = 60_000;
 const HOUR = 60 * MINUTE;
@@ -108,7 +109,24 @@ export async function buildMessage(env, kind, lead, origin) {
     + (link ? `<p>${anchor(link.url, link.label)}</p>` : "")
     + (stop ? `<p style="font-size:14px">${anchor(stop, texts.unsubscribe.link)}</p>` : "")
     + "</div></body></html>";
+  // Agenda-uitnodiging alleen bij een bevestiging met intakemoment. Lukt het
+  // opbouwen niet, dan gaat de mail gewoon zonder bijlage.
+  let attachments;
+  if (kind === "bevestiging" && slotLabel(lead)) {
+    try {
+      const ics = buildIcs({
+        uid: lead.id, slot: lead.intake_slot, name: name.trim(), email: lead.email,
+        organizerName: texts.fromName, organizerEmail: site.email,
+        summary: "Intake Datalab Coach met Benjamin Smit",
+        description: `${fill(texts.intakeSlot, values)}\n${fill(texts.signature, values)}`,
+      });
+      attachments = [{ filename: ICS_FILENAME, content: toBase64(ics), content_type: "text/calendar" }];
+    } catch {
+      console.error("ics niet gemaakt:", lead.id);
+    }
+  }
   return {
+    ...(attachments ? { attachments } : {}),
     from,
     to: [toLead ? lead.email : env.ADMIN_NOTIFY_EMAIL || site.email],
     reply_to: toLead ? site.email : lead.email,

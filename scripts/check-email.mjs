@@ -97,6 +97,31 @@ for (const kind of ["bevestiging", "melding"]) {
   assert.ok(m.text.includes("Gekozen intakemoment: dinsdag 12 januari 2027 om 10:30 (Europe/Amsterdam)"), kind);
   assert.ok(m.html.includes("dinsdag 12 januari 2027 om 10:30") && !/undefined|\{\w+\}/.test(m.text + m.html), kind);
 }
+// .ics-bijlage: alleen bij een bevestiging met slot, nooit bij gewone aanvragen of meldingen.
+assert.ok(!confirm.attachments && !notice.attachments, "gewone aanvraag: geen bijlage");
+{
+  const m = await buildMessage(env, "bevestiging", { ...lead(a.id), intake_slot: "2027-01-12T10:30" }, site);
+  assert.equal(m.attachments.length, 1);
+  const [att] = m.attachments;
+  assert.deepEqual([att.filename, att.content_type], ["intake-datalabcoach.ics", "text/calendar"]);
+  const ics = Buffer.from(att.content, "base64").toString("utf8");
+  assert.ok(ics.startsWith("BEGIN:VCALENDAR\r\n") && ics.trimEnd().endsWith("END:VCALENDAR"));
+  for (const part of ["BEGIN:VEVENT", "TZID:Europe/Amsterdam", "DTSTART;TZID=Europe/Amsterdam:20270112T103000",
+    "DTEND;TZID=Europe/Amsterdam:20270112T105000", "SUMMARY:Intake Datalab Coach met Benjamin Smit",
+    `UID:${a.id}@datalabcoach.nl`, "ORGANIZER;CN=Benjamin Smit:mailto:", "mailto:test@example.com"]) assert.ok(ics.includes(part), part);
+  assert.ok(ics.split("\r\n").every((l) => Buffer.byteLength(l) <= 75), "regels gevouwen");
+  assert.equal(m.from, `Benjamin Smit <${nl.siteSettings.email}>`);
+  assert.ok(m.text.includes("Benjamin Smit"));
+  // Ongeldig slot voor de agenda: mail gaat door, zonder bijlage.
+  const broken = await buildMessage(env, "bevestiging", { ...lead(a.id), intake_slot: "2027-02-31T10:30" }, site);
+  assert.ok(!broken.attachments && broken.text);
+  const melding = await buildMessage(env, "melding", { ...lead(a.id), intake_slot: "2027-01-12T10:30" }, site);
+  assert.ok(!melding.attachments);
+  // De helper weigert een ongeldig slot.
+  const { buildIcs } = await import("../leads/ics.js");
+  assert.throws(() => buildIcs({ uid: "x", slot: "geen", summary: "s", organizerName: "B", organizerEmail: "b@x" }));
+}
+log.length = 0;
 assert.ok(previewNotice.html.includes('href="https://datalabcoach.nl/crm/"') && !JSON.stringify(previewNotice).includes("pages.dev"));
 assert.equal(queue("opvolg3").length, 0);
 // Dubbel versturen geeft geen dubbele e-mail.
