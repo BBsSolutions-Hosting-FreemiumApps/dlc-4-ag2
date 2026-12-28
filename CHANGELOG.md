@@ -1,5 +1,25 @@
 # CHANGELOG — datalabcoach.nl
 
+## 28 dec 2026 — Ronde 83: Google Agenda met Meet-link bij intake
+- Nieuwe stap `agenda` in `email_queue` (migratie `0006_agenda.sql`):
+  na het vastleggen van het moment in D1 maakt `leads/agenda.js` via de
+  Google Calendar API een agenda-item (OAuth refresh token uit secrets),
+  met vast id op basis van het lead-id, Europe/Amsterdam, Google Meet
+  (`hangoutsMeet`) en `sendUpdates=all`. De Meet-status wordt
+  gecontroleerd en zo nodig teruggelezen; `google_event_id` en
+  `meet_url` staan bij de lead.
+- De bevestiging wacht op die stap. Lukt Google, dan bevat de mail de
+  Meet-link en geen `.ics`. Bij `invalid_grant`, een definitieve fout
+  of drie mislukte pogingen gaat de mail met `intake-datalabcoach.ics`
+  (`METHOD:PUBLISH`) en krijgt Ben de melding `agendafout`.
+- Zonder Google-secrets of zonder migratie 0006 blijft alles zoals in
+  ronde 82. De leadopslag hangt nergens van Google af.
+- Teksten in `content.json` > `emails` (`meetLink`, `googleInvite`,
+  `agenda`, `agendafout`). Instellen: `leads/README.md`.
+- `scripts/check-email.mjs`: Google nagebootst; tests voor 409 in D1,
+  409 bij Google (zelfde id), `invalid_grant`, tijdelijke storing,
+  Meet-status en ontbrekende migratie.
+
 ## 28 dec 2026 — Ronde 82: agenda-uitnodiging (.ics) bij intake
 - Nieuw `leads/ics.js`: maakt een geldige VCALENDAR/VEVENT (RFC 5545)
   uit `intake_slot`, 20 minuten, TZID Europe/Amsterdam met VTIMEZONE,

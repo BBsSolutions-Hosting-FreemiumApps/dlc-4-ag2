@@ -107,6 +107,7 @@ IP-adres tot het volgende hele uur geblokkeerd.
 | Bevestiging | lead | direct |
 | Melding | `ADMIN_NOTIFY_EMAIL` | direct |
 | Opvolging 1 en 2 | lead | na 3 en 7 dagen, alleen met het losse vakje |
+| Agenda-item niet gemaakt | `ADMIN_NOTIFY_EMAIL` | alleen als Google Agenda aan staat en het misgaat |
 
 De opvolging stopt bij afmelden en zodra de status in het CRM niet meer
 `nieuw` is. Zonder deze stappen blijft het formulier gewoon werken.
@@ -167,8 +168,88 @@ Stand van alle e-mails bekijken, met foutcode:
 npx wrangler d1 execute dlc-leads --remote -c leads/wrangler.toml --command "SELECT key, status, attempts, last_error FROM email_queue ORDER BY created_at DESC LIMIT 20"
 ```
 
+## Google Agenda instellen (optioneel)
+
+Bij een intake met een gekozen moment maakt de site een agenda-item in
+jouw Google Agenda, met een Google Meet-link. Google stuurt de deelnemer
+de uitnodiging, met de knoppen Ja en Nee. De bevestiging via Resend
+bevat dan de Meet-link en geen `.ics`-bijlage.
+
+Zonder deze stappen verandert er niets: de bevestiging gaat met de
+`.ics`-bijlage. Lees eerst het punt over Google onder AVG.
+
+1. Voer migratie 0006 uit, eerst op preview.
+
+   ```
+   npx wrangler d1 migrations apply dlc-leads-preview --remote -c leads/wrangler.toml
+   npx wrangler d1 migrations apply dlc-leads --remote -c leads/wrangler.toml
+   ```
+
+2. Google Cloud Console: maak een project en zet de Google Calendar API
+   aan. Stel het toestemmingsscherm (OAuth consent screen) in met scope
+   `https://www.googleapis.com/auth/calendar.events`. Zet de
+   publicatiestatus op "In production". Bij "Testing" verloopt het
+   refresh token na 7 dagen.
+
+3. Maak een OAuth-client van het type "Web application" met precies deze
+   redirect-URI, zonder schuine streep aan het eind:
+   `https://developers.google.com/oauthplayground`
+
+4. Haal het refresh token op in de OAuth 2.0 Playground
+   (https://developers.google.com/oauthplayground): tandwiel >
+   "Use your own OAuth credentials" > client-ID en client-secret
+   invullen. Vul bij stap 1 de scope uit punt 2 in, klik "Authorize
+   APIs" en log in met het account van de agenda. Klik bij stap 2 op
+   "Exchange authorization code for tokens" en kopieer het refresh
+   token naar je wachtwoordkluis. Niet in chat of in de repo.
+
+5. Zet de drie secrets, voor preview (`--env preview`) en productie.
+
+   ```
+   npx wrangler pages secret put GOOGLE_CLIENT_ID --project-name dlc-4-ag2-git --env preview
+   npx wrangler pages secret put GOOGLE_CLIENT_SECRET --project-name dlc-4-ag2-git --env preview
+   npx wrangler pages secret put GOOGLE_REFRESH_TOKEN --project-name dlc-4-ag2-git --env preview
+   ```
+
+   `GOOGLE_CALENDAR_ID` is optioneel; standaard de hoofdagenda
+   (`primary`) van het account uit stap 4.
+
+6. Start de deploy opnieuw en vraag op de preview een intake aan met je
+   eigen adres. Let op: ook de preview maakt een echt agenda-item en
+   Google stuurt een echte uitnodiging. Verwijder het daarna zelf.
+
+### Als iets misgaat
+
+- Je krijgt een e-mail "Agenda-item niet gemaakt" met de foutcode. De
+  deelnemer kreeg dan de bevestiging met `.ics`, zonder Meet-link. Maak
+  het agenda-item zelf aan en stuur de link na.
+- `invalid_grant`: de toegang is verlopen of ingetrokken. Herhaal stap 4
+  en 5. Een refresh token vervalt ook na 6 maanden zonder gebruik.
+- Tijdelijke storing bij Google: hoogstens drie pogingen (direct, na 10
+  en na 30 minuten). De bevestiging wacht daarop. Omdat de geplande taak
+  elk uur draait, kan dat tot ongeveer 2 uur duren. Op een preview draait
+  geen geplande taak; daar blijft de bevestiging dan wachten.
+- Lukt het agenda-item wel maar de Meet-link niet, dan krijg je de
+  e-mail "Agenda-item zonder Meet-link". Er gaat dan geen `.ics` mee,
+  anders staat de afspraak dubbel in de agenda van de deelnemer.
+- Dezelfde lead geeft nooit een tweede agenda-item: het id is vast
+  (`dlc` plus het lead-id zonder streepjes).
+- Verwijder je een agenda-item in Google, dan blijft het moment in D1
+  bezet. Verwijder je een lead in D1, dan blijft het agenda-item staan.
+  Doe bij afzeggen dus allebei.
+
+Stand van de agenda-stappen bekijken:
+
+```
+npx wrangler d1 execute dlc-leads --remote -c leads/wrangler.toml --command "SELECT key, status, attempts, last_error FROM email_queue WHERE kind IN ('agenda', 'agendafout') ORDER BY created_at DESC LIMIT 20"
+```
+
 ## AVG
 
+- Met Google Agenda aan gaan naam en e-mailadres van de deelnemer naar
+  Google (agenda-item en uitnodiging). Zet dat in de privacytekst en
+  pas `privacy.version` aan vóór je de secrets op productie zet.
+- Wis je een lead, verwijder dan ook het agenda-item in Google Agenda.
 - Toestemming voor de opvolgmails staat in `followup_consent_at`. De ACM
   vraagt dat je die tot 5 jaar na verzending kunt bewijzen, maar leads
   worden na 365 dagen gewist. Kies hoe je dit bewijs bewaart.

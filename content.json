@@ -2853,6 +2853,12 @@
     "greeting": "Hoi{name},",
     "signature": "Groet, Benjamin Smit van BenBuilds Solutions",
     "intakeSlot": "Gekozen intakemoment: {slot} (Europe/Amsterdam)",
+    "meetLink": "Google Meet-link voor het gesprek",
+    "googleInvite": "Je krijgt ook een uitnodiging van Google Agenda. Daarin kun je met Ja of Nee laten weten of je komt.",
+    "agenda": {
+      "summary": "Intake Datalab Coach met Benjamin Smit",
+      "description": "Gratis intake van 20 minuten via Google Meet. Verzetten of afzeggen? Mail naar info@datalabcoach.nl."
+    },
     "bevestiging": {
       "subject": "Je aanvraag bij datalabcoach.nl is binnen",
       "lines": [
@@ -2882,6 +2888,17 @@
       "email": "E-mail",
       "choice": "Gekozen start",
       "advice": "Advies keuzehulp",
+      "link": "Open het CRM"
+    },
+    "agendafout": {
+      "subject": "Agenda-item niet gemaakt voor {name}",
+      "subjectNoMeet": "Agenda-item zonder Meet-link voor {name}",
+      "intro": "Het agenda-item in Google Agenda is niet automatisch gemaakt.",
+      "introNoMeet": "Het agenda-item staat in Google Agenda, maar zonder Meet-link.",
+      "todo": "De deelnemer kreeg de bevestiging met een .ics-bijlage, zonder Meet-link. Maak het agenda-item zelf aan en stuur de Meet-link na.",
+      "todoNoMeet": "De deelnemer kreeg de uitnodiging van Google, zonder Meet-link. Voeg in Google Agenda een Meet-link toe en stuur die na.",
+      "reason": "Foutcode",
+      "token": "De toegang tot Google is verlopen of ingetrokken. Maak een nieuw refresh token; de stappen staan in leads/README.md.",
       "link": "Open het CRM"
     },
     "unsubscribe": {

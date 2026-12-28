@@ -46,7 +46,7 @@ assert.notEqual(ipGroup("2001:db8:1:2::1"), ipGroup("2001:db8:1:3::1"));
 
 // D1 nagebootst op node:sqlite, met de echte migraties.
 const sql = new DatabaseSync(":memory:");
-for (const f of ["0001_leads", "0002_crm", "0003_email", "0004_intake", "0005_intake_uniek"]) sql.exec(readFileSync(`leads/migrations/${f}.sql`, "utf8"));
+for (const f of ["0001_leads", "0002_crm", "0003_email", "0004_intake", "0005_intake_uniek", "0006_agenda"]) sql.exec(readFileSync(`leads/migrations/${f}.sql`, "utf8"));
 const LEADS_DB = {
   prepare(q) {
     const make = (args) => ({
