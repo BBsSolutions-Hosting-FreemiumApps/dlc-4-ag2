@@ -24,7 +24,7 @@ page_descriptions = {
 lines = [
 "# datalabcoach.nl",
 "",
-"> 1-op-1 coaching om zelf je website, hosting, CMS en persoonlijke AI-assistent te bouwen en te beheren. Doe het zelf, ik zit ernaast. Geen bureau en geen verplicht abonnement: accounts, code en kennis blijven van de klant. Coach: BENjamin Smit van BenBuilds Solutions. Start met een gratis intake van 20 minuten via info@datalabcoach.nl.",
+"> 1-op-1 coaching om zelf je website, hosting, CMS en persoonlijke AI-assistent te bouwen en te beheren. Doe het zelf, ik zit ernaast. Geen bureau en geen verplicht abonnement: accounts, code en kennis blijven van de klant. Coach: Benjamin Smit van BenBuilds Solutions. Start met een gratis intake van 20 minuten via info@datalabcoach.nl.",
 "",
 "Deze tekst is de kale versie voor AI-assistenten en taalmodellen. De menselijke versie staat op de Stack-pagina van de website; elke tool hieronder heeft ook een eigen uitlegpagina op de site (submenu onder Stack, niet in het hoofdmenu). De site staat op " + site + status + ".",
 "",

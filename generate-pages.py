@@ -24,7 +24,7 @@ def page(slug,title,desc,body,ld=None):
 </head><body><p><a href="{base}/">← datalabcoach.nl</a></p>
 <h1>{html.escape(title)}</h1>{body}
 <p><a href="{base}/#contact">Plan gratis intake (20 min)</a> ·
-BENjamin Smit van BenBuilds Solutions</p></body></html>''')
+Benjamin Smit van BenBuilds Solutions</p></body></html>''')
     pages.append(slug)
 def paras(*ts): return ''.join(f'<p>{html.escape(t)}</p>' for t in ts if t)
 for s_ in c['services']:
