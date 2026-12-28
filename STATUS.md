@@ -1,6 +1,6 @@
 # STATUS — dlc-4-ag2, Antigravity-variant van datalabcoach
 
-Laatst bijgewerkt: 28 december 2026, ronde 76 e-mailopvolging
+Laatst bijgewerkt: 28 december 2026, ronde 77 assets met versiecode
 
 ## Actuele stage
 Actuele stage: 4 Audit — Fase 1 audit-fixes (S-01, S-02, S-03, S-05,
@@ -32,7 +32,8 @@ Een nieuwe ronde krijgt eerst hier een regel, dan pas bouwen.
 | Ronde 73 leadopslag (stap 2) | PR #80 gemerged (main 5c56572), productie-deploy geslaagd | 5 Live | testaanvraag op productie |
 | Ronde 74 restpunten (noindex, llms.txt, mailadres) | gemerged met PR #80 (main 5c56572) | 5 Live | - |
 | Ronde 75 mini-CRM (stap 3) | PR #81 gemerged (main 30b5d36), productie vraagt om login | 5 Live | inloggen en testlead op productie |
-| Ronde 76 e-mailopvolging (stap 4) | gebouwd en lokaal getest, PR open vanaf feat/resend-opvolging | 3 Fase 0 | Resend-domein, instellingen, teksten en Bens merge-go |
+| Ronde 76 e-mailopvolging (stap 4) | PR #82 gemerged (main d20f8ef), vakje zichtbaar op datalabcoach.nl | 5 Live | testaanvraag met echte e-mail, eerste geplande run |
+| Ronde 77 assets met versiecode | fix/assets-versie, go van Ben op 28 dec 2026 | 5 Live | - |
 
 Afgerond in stage 5: t/m ronde 62 plus Fase 1, PR #66 en PR #67
 (docs Git-workflow), live
@@ -101,9 +102,16 @@ Controle 27 dec 2026:
   van scherm, breedte, taal en tekstgrootte). Laagste gemeten contrast
   4,57:1 in 5 thema's. Geen onverwachte console-fouten.
 
+## Ronde 77 — Assets met versiecode (28 dec 2026)
+- [x] Oorzaak: op datalabcoach.nl kregen scripts en stijlbladen
+      `max-age=14400` mee, op pages.dev `max-age=0`. Een browser kon
+      het oude `leads.js` dus tot 4 uur blijven gebruiken, zonder het
+      vakje voor opvolgmails.
+- [x] `build-dist.mjs` zet een versiecode achter elk script en
+      stijlblad in `dist/`. De bronbestanden veranderen niet.
+
 ## Stap 4 — E-mailopvolging (ronde 76, 28 dec 2026)
-Status: gebouwd en lokaal getest op feat/resend-opvolging, PR open,
-niet gemerged. Er is nog geen echte e-mail verstuurd.
+Status: gemerged (PR #82, main d20f8ef), live op datalabcoach.nl.
 - [x] Bevestiging naar de lead en melding naar Ben, direct na opslag.
 - [x] Opvolging na 3 en 7 dagen, alleen met het losse, niet
       aangevinkte vakje en zolang de status `nieuw` is.
@@ -181,8 +189,8 @@ geoefend: de sitemap en robots.txt zijn dan gelijk aan die van vóór
 deze ronde.
 
 ## Stand
-- Hoofdbron/live blijft `datalabcoach` variant 004
-  (datalabcoach.nl, noindex). Deze repo is de Antigravity-variant
+- Live op datalabcoach.nl staat deze repo (vastgesteld 28 dec 2026)
+  (noindex), niet meer `datalabcoach` variant 004. Antigravity-variant
   met Git-gekoppeld Cloudflare Pages-project `dlc-4-ag2-git`:
   branch/PR = automatische preview, merge naar `main` =
   automatische productie-deploy (dlc-4-ag2-git.pages.dev,

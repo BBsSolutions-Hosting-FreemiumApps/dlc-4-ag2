@@ -13,15 +13,16 @@ naar `main` = automatische productie-deploy. Nooit direct naar
 `main` pushen; mergen alleen na Bens go.
 
 ## Varianten, niet door elkaar halen
-- `datalabcoach` = hoofdbron/live, variant 004. Privé repo
+- `datalabcoach` = variant 004. Privé repo
   `BBsSolutions-Hosting-FreemiumApps/datalabcoach`, Cloudflare Pages
-  `datalab-museai` (direct upload), live op datalabcoach.nl,
-  noindex tot Ben "openbaar" zegt.
+  `datalab-museai` (direct upload), op datalab-museai.pages.dev.
+  Staat niet meer op datalabcoach.nl (vastgesteld 28 dec 2026).
 - `dlc-4-ag2` = deze repo, de Antigravity-variant. Repo
   `BBsSolutions-Hosting-FreemiumApps/dlc-4-ag2` (nu publiek, zie
   STATUS), branch `main`. Cloudflare Pages-project
   `dlc-4-ag2-git` is Git-gekoppeld aan deze repo: preview per
-  branch/PR, productie op dlc-4-ag2-git.pages.dev, noindex.
+  branch/PR, productie op datalabcoach.nl (vastgesteld 28 dec
+  2026) en dlc-4-ag2-git.pages.dev, noindex tot Ben "openbaar" zegt.
   Het oude Direct Upload-project `dlc-4-ag2`
   (dlc-4-ag2.bbss.pro) blijft staan maar wordt niet aangeraakt.
 - `dlc2` = aparte ICM-testworkspace. Daaruit wordt niets gedeployd.

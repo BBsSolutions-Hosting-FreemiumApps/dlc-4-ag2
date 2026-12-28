@@ -1,5 +1,10 @@
 # CHANGELOG — datalabcoach.nl
 
+## 28 dec 2026 — Ronde 77: assets met versiecode
+- Scripts en stijlbladen krijgen in `dist/` een versiecode, zodat een
+  wijziging op datalabcoach.nl direct zichtbaar is.
+- Docs: datalabcoach.nl hangt nu aan `dlc-4-ag2-git`.
+
 ## 28 dec 2026 — Ronde 76: e-mailopvolging (stap 4)
 - Bevestiging naar de lead en melding naar Ben via Resend
   (`leads/email.js`). Een storing blokkeert het opslaan niet.

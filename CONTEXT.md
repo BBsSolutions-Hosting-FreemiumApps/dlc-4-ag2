@@ -20,7 +20,8 @@ niet de bouwroute van deze site.
 | 4 Audit | `stages/04-audit/` | AI die niet gebouwd heeft | fix pas na Bens ja |
 | 5 Live | `stages/05-live/` | Ben geeft go | live gecontroleerd |
 
-Hoofdbron voor live blijft `datalabcoach` (variant 004).
+Live op datalabcoach.nl staat deze repo (vastgesteld 28 dec 2026), niet
+`datalabcoach` (variant 004).
 dlc-4-ag2 is de Antigravity-variant met Git-gekoppeld
 Pages-project `dlc-4-ag2-git` (productie dlc-4-ag2-git.pages.dev).
 Niet parallel bouwen met de hoofdbron-chat, één bouwer tegelijk.
