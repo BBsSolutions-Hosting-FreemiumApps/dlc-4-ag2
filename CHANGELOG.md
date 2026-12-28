@@ -1,5 +1,16 @@
 # CHANGELOG — datalabcoach.nl
 
+  ## 28 dec 2026 — Ronde 80: intake-beschikbaarheid
+- Intake alleen op werkdagen 17:30-19:30, blokken van 20 min intake
+  + 10 min buffer: starttijden 17:30, 18:00, 18:30, 19:00. Centraal in
+  `content.json` > `intake` en server-side gecontroleerd in
+  `POST /api/leads` (lokale tijd Europe/Amsterdam).
+- Dubbele boeking of bufferoverlap geweigerd met 409 `slot_taken`
+  (geen 500); migratie `0005_intake_uniek.sql` (unieke index, alleen
+  waar `intake_slot` gevuld is).
+- Nieuw `GET /api/intake/availability`: bezette momenten, zonder
+  persoonsgegevens. `/intake/` schakelt bezette en overlappende slots
+  uit, bij laden en direct na een aanvraag. Labels tonen 20 + 10 min.
   ## 28 dec 2026 — Ronde 81: naam Benjamin Smit
 - Overal "BENjamin" → "Benjamin": `AGENTS.md`, `SPEC.md`, de vijf
   content-bestanden, `index.html`, `intake/`, `llms.txt`, de

@@ -20,15 +20,27 @@ const CHOICES = ["intake", ...TIERS, "onbekend"];
 const COSTS = ["all", ...content.funnel.stack.costs.map((x) => x.id)];
 const GOALS = ["all", ...content.funnel.stack.goals.map((x) => x.id)];
 const KEYS = ["id", "lang", "name", "email", "tier", "build", "stuck", "quiz", "stack", "consent", "followup", "trap", "elapsed", "slot"];
-// Gewenst intakemoment, lokale tijd Europe/Amsterdam, bv. "2027-01-12T10:30" (zie /intake/).
+// Gewenst intakemoment, lokale tijd Europe/Amsterdam, bv. "2027-01-12T17:30" (zie /intake/).
+// Alleen tijden uit content.intake.slotTimes, binnen windowStart-windowEnd, op intake.weekdays.
+const INTAKE = content.intake;
 const SLOT = /^(\d{4})-(\d{2})-(\d{2})T([01]\d|2[0-3]):([0-5]\d)$/;
 const SLOT_DAYS = 120;
+const toMin = (hhmm) => +hhmm.slice(0, 2) * 60 + +hhmm.slice(3, 5);
+// Blok = intake + buffer. Slot moet in de lijst staan en het blok moet uiterlijk op windowEnd eindigen.
+export const BLOCK = INTAKE.durationMinutes + (INTAKE.bufferMinutes || 0);
+export function inWindow(hhmm) {
+  return INTAKE.slotTimes.includes(hhmm) && toMin(hhmm) >= toMin(INTAKE.windowStart)
+    && toMin(hhmm) + BLOCK <= toMin(INTAKE.windowEnd);
+}
+// Twee slots op dezelfde dag overlappen als hun blokken (intake + buffer) elkaar raken.
+export const overlaps = (a, b) => a.slice(0, 10) === b.slice(0, 10) && Math.abs(toMin(a.slice(11)) - toMin(b.slice(11))) < BLOCK;
 export function validSlot(v, now = Date.now()) {
   const m = typeof v === "string" && SLOT.exec(v);
   if (!m) return false;
   const t = Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5]);
   const d = new Date(t);
   if (d.getUTCMonth() !== +m[2] - 1 || d.getUTCDate() !== +m[3]) return false;
+  if (!inWindow(`${m[4]}:${m[5]}`) || !INTAKE.weekdays.includes(d.getUTCDay() || 7)) return false;
   // Ruime marge rond UTC+1/UTC+2: niet in het verleden, niet verder dan SLOT_DAYS.
   return t > now - 2 * HOUR && t < now + SLOT_DAYS * 24 * HOUR;
 }
@@ -149,15 +161,22 @@ async function store(request, env, lead) {
       + "ON CONFLICT (key) DO UPDATE SET count = count + 1 RETURNING count").bind(key, hour),
   ]);
   if (rate.results[0].count > MAX_PER_HOUR) return false;
+  // Slot al bezet door een andere lead: weigeren. De unieke index (0005) vangt gelijktijdige aanvragen.
+  if (lead.slot) {
+    const { results } = await db.prepare("SELECT intake_slot AS slot FROM leads WHERE substr(intake_slot, 1, 10) = ? AND id <> ?")
+      .bind(lead.slot.slice(0, 10), lead.id).run();
+    if (results.some((r) => overlaps(r.slot, lead.slot))) return "taken";
+  }
   // Zelfde id nogmaals (dubbelklik, nieuwe poging) geeft geen tweede lead.
-  await db.prepare("INSERT INTO leads (id, created_at, lang, name, email, chosen_tier, advised_tier, "
+  const inserted = await db.prepare("INSERT INTO leads (id, created_at, lang, name, email, chosen_tier, advised_tier, "
     + "build, stuck, quiz_answers, stack_choice, consent_at, privacy_version, intake_slot) "
     + "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT (id) DO NOTHING")
     .bind(lead.id, new Date(now).toISOString(), lead.lang, lead.name, lead.email, lead.tier,
       lead.quiz ? advise(lead.quiz) : null, lead.build, lead.stuck || null,
       lead.quiz ? JSON.stringify(lead.quiz) : null, lead.stack ? JSON.stringify(lead.stack) : null,
-      new Date(now).toISOString(), content.privacy.version, lead.slot).run();
-  return true;
+      new Date(now).toISOString(), content.privacy.version, lead.slot).run()
+    .catch((error) => { if (lead.slot && /UNIQUE/i.test(String(error && error.message))) return "taken"; throw error; });
+  return inserted === "taken" ? "taken" : true;
 }
 
 // De lead staat al in D1. Een fout hier, ook een ontbrekende migratie of een
@@ -209,7 +228,9 @@ export async function onRequest(context) {
     const { lead, fields } = validate(body);
     if (fields) return fail(422, "invalid", {}, fields);
     if (body.elapsed < MIN_FILL_MS) return fail(422, "too_fast");
-    if (!(await store(request, env, lead))) return fail(429, "rate", { "Retry-After": "3600" });
+    const stored = await store(request, env, lead);
+    if (stored === "taken") return fail(409, "slot_taken", {}, { slot: "taken" });
+    if (!stored) return fail(429, "rate", { "Retry-After": "3600" });
     await mail(context, lead, body.followup === true);
     return reply(201, { ok: true });
   } catch (error) {
